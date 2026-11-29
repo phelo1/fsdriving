@@ -1,13 +1,20 @@
 {
  "source": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs",
- "checkedAt": "2026-11-28T08:56:36+03:00",
- "totalJobs": 352,
+ "checkedAt": "2026-11-29T08:51:33+03:00",
+ "totalJobs": 353,
  "skippedRemoteOrCatchAll": 6,
  "metros": {
   "bay-area": {
-   "count": 255,
+   "count": 256,
    "firstPublished": "2025-01-23",
    "examples": [
+    {
+     "id": 8422771,
+     "title": "Senior Systems Engineer, Vehicle Security",
+     "location": "Mountain View, CA, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8422771",
+     "firstPublished": "2026-11-28"
+    },
     {
      "id": 8415223,
      "title": "2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation",
@@ -28,13 +35,6 @@
      "location": "Mountain View, CA, USA",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8354601",
      "firstPublished": "2026-11-25"
-    },
-    {
-     "id": 8393471,
-     "title": "Director of Construction & Project Delivery",
-     "location": "Mountain View, CA, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8393471",
-     "firstPublished": "2026-11-24"
     }
    ]
   },
@@ -297,7 +297,7 @@
    ]
   },
   "new-york": {
-   "count": 18,
+   "count": 19,
    "firstPublished": "2025-12-10",
    "examples": [
     {
