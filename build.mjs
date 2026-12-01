@@ -217,11 +217,32 @@ const fl = (() => {
 })();
 if (FT.txdmvTotal !== fl.end.n) { console.error('fleet: newest point', fl.end.n, 'differs from TxDMV total', FT.txdmvTotal); process.exit(1); }
 const fleetChart = { tesla: fl.T.map(p => [p.t, p.n]), waymo: fl.Wy.map(p => [p.t, p.n]), fit: { t0: fl.t0, a: fl.a, b: fl.b }, end: Date.parse(fleetSrc.checkedAt) };
+// Derived fleet forecast. Rates are computed from the live Texas DMV series on every build
+// (so a daily refresh automatically updates the growth rate and all three milestone projections).
+// No forecast number is hardcoded. Default model is the trailing ~30-day linear pace (most grounded
+// over a 13-month horizon); compound 30-day and all-history compound are available as toggles.
+const fc = (() => {
+  const D = 864e5, m30 = fl.m30, ratePerDay = (fl.end.n - m30.from.n) / m30.days;
+  const b30 = Math.log(fl.end.n / m30.from.n) / m30.days;
+  return {
+    asOf: fl.end.t, asOfN: fl.end.n, teslaDmvUrl: FT.dmvUrl, defaultModel: 'lin30',
+    milestones: [
+      { id: 'eoy2026', label: 'End of 2026', short: "End '26", date: '2026-12-31' },
+      { id: 'mid2027', label: 'Mid-2027', short: "Mid '27", date: '2027-06-30' },
+      { id: 'eoy2027', label: 'End of 2027', short: "End '27", date: '2027-12-31' }
+    ],
+    models: {
+      lin30: { id: 'lin30', kind: 'linear', name: 'Linear, last 30 days', ratePerDay, wow: m30.wow, fromT: m30.from.t, fromN: m30.from.n, days: m30.days },
+      cmp30: { id: 'cmp30', kind: 'compound', name: 'Compound, last 30 days', b: b30, wow: m30.wow, dbl: m30.dbl, fromT: m30.from.t, fromN: m30.from.n, days: m30.days },
+      cmpAll: { id: 'cmpAll', kind: 'compound', name: 'Compound, all readings', b: fl.b, wow: fl.wow, dbl: fl.dbl, r2: fl.r2, readings: fl.T.length, fromT: fl.T[0].t, fromN: fl.T[0].n, days: (fl.end.t - fl.T[0].t) / D }
+    }
+  };
+})();
 const cvin = FT.cybercabVin ? { highestSerial: FT.cybercabVin.highestSerial, bucketSize: FT.cybercabVin.bucketSize, buckets: FT.cybercabVin.buckets } : null;
-const payload = { fleet: fleetChart, cvin, footprint, S, hero, places, mapMeta, compare, curve, history, launches, avgLead, leadN: leadVals.length, trackingStart, last, prev, firstRun: runs.length <= 1, runs: runs.length, jobs, roles: content.roles };
+const payload = { fleet: fleetChart, forecast: fc, cvin, footprint, S, hero, places, mapMeta, compare, curve, history, launches, avgLead, leadN: leadVals.length, trackingStart, last, prev, firstRun: runs.length <= 1, runs: runs.length, jobs, roles: content.roles };
 
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
-const js = fs.readFileSync(path.join(root, 'src/map.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/app.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/cities.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/fleet.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/cybercab.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/hero.js'), 'utf8');
+const js = fs.readFileSync(path.join(root, 'src/map.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/app.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/cities.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/fleet.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/forecast.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/cybercab.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/hero.js'), 'utf8');
 const desc = `Live Tesla Robotaxi tracker: ${S.live} live markets, ${S.soon} coming soon, ${S.sup} open Robotaxi supervisor roles in ${S.supCities} cities, plus FSD versions, competitors and fact-checked news. Every number sourced.`;
 const title = `${cfg.name} | Tesla Robotaxi, FSD & Autonomous Driving Tracker`;
 const ogImg = cfg.url.replace(/\/$/, '') + '/og.png?v=' + (last || '').slice(0, 10);
@@ -287,6 +308,7 @@ ${fleetHtml()}
 <h4>Supervisor cities over time</h4><p id="cvnote"></p>
 <h4>Lead times</h4><p>Hiring-to-launch gaps use the earliest fleet support or Robotaxi ops hiring signal we can date. Archives are incomplete, so these are minimum observed intervals, not original posting dates, and not forecasts. Autopilot test-driver hints are excluded.</p>
 <h4>Fleet growth</h4><p>Each point is a dated count of vehicles on an operator's Texas DMV automated motor vehicle list (public TxMCCS lookup). TxDMV shows only today's list, so the history comes from Texas AV Tracker, which snapshots the same list and logs every change; we add our own TxDMV reading on each daily check. The chart steps between real readings and never interpolates. Growth per week and doubling time come from a least-squares fit of ln(count) over all ${fl.T.length} Tesla readings (R&sup2; ${fl.r2.toFixed(2)}); the last-30-day figures compare the newest reading with the last reading at least 30 days earlier (${n0(fl.m30.from.n)} on ${esc(fmtDay(new Date(fl.m30.from.t).toISOString()))}). Registrations are statewide and include vehicles that are parked, charging or not yet in service. The model split is Texas AV Tracker's classification by VIN prefix. Waymo's US benchmark is the recall population in its latest NHTSA Part 573 report, which covers every Waymo vehicle able to drive without a driver.</p>
+<h4>Fleet forecast</h4><p>The <a href="#forecast">forecast chart</a> is a derived projection of the same Texas registration series, not an official Tesla forecast and not a national fleet count. Nothing is hardcoded: on every daily refresh we recompute the live growth rate from the latest readings and project to 31 Dec 2026, 30 Jun 2027 and 31 Dec 2027. The default model holds the trailing 30-day vehicles-per-day pace constant (the last reading at least 30 days earlier compared with today). Compound 30-day uses that same window's weekly growth rate, compounded. All-history compound uses the least-squares ln(count) fit already shown above, starting from today's registered count. Linear is the default because a multi-month exponential at the current rate is unlikely to hold. Switch the model to see the other projections. Past milestones show the last actual reading on or before that date, labelled Actual.</p>
 <h4>Tesla vs Waymo</h4><p>Waymo statuses come from waymo.com (checked ${esc(fmtDay(compare.checkedAt))}); Waymo hiring is metros named in its open job ads${compare.waymoJobs.total ? ` (${compare.waymoJobs.total} jobs)` : ''}. The two companies hire very differently, so hiring is a signal, not a like-for-like count.</p>
 <p class="muted">Not affiliated with Tesla or Waymo. Raw data: <a href="/data.json">data.json</a> (every job with first and last seen), <a href="/launches.json">launches.json</a> (launch sources), <a href="/history.json">history.json</a>. ${runs.length} daily checks so far.</p>
 </div></details></section>
@@ -469,7 +491,32 @@ ${B ? `<div class="fk w" title="${esc(B.note)}"><b>${n(B.n)}</b><span>Waymo benc
 </div>
 <div class="flwrap"><svg id="flsvg" role="img" aria-label="Step chart of Tesla Robotaxi vehicles registered in Texas, ${n(fl.T[0].n)} on ${esc(fmtDay(first))} to ${n(fl.end.n)} now, with Waymo's Texas registrations for comparison"></svg><div class="fltip" id="fltip" hidden></div></div>
 <div class="fllegend"><span><i class="t"></i>Tesla registered (TX)</span><span><i class="w"></i>Waymo registered (TX)</span><span><i class="f"></i>Exponential fit, ${pct(fl.wow)} a week</span></div>
-<p class="muted tlnote">Registered vehicles in Texas, not all on the road at the same time, and not a count of cars giving rides. Counts: <a href="${esc(FT.dmvUrl)}" target="_blank" rel="noopener">Texas DMV, Tesla Robotaxi LLC</a> and <a href="${esc(FW.dmvUrl)}" target="_blank" rel="noopener">Waymo LLC</a>, checked ${esc(fmtDay(fleetSrc.checkedAt))}; history: <a href="https://texasavtracker.com/tesla" target="_blank" rel="noopener">Texas AV Tracker</a> snapshots of the same list. <a href="#method">How we count</a></p>${cvinHtml()}</section>`;
+<p class="muted tlnote">Registered vehicles in Texas, not all on the road at the same time, and not a count of cars giving rides. Counts: <a href="${esc(FT.dmvUrl)}" target="_blank" rel="noopener">Texas DMV, Tesla Robotaxi LLC</a> and <a href="${esc(FW.dmvUrl)}" target="_blank" rel="noopener">Waymo LLC</a>, checked ${esc(fmtDay(fleetSrc.checkedAt))}; history: <a href="https://texasavtracker.com/tesla" target="_blank" rel="noopener">Texas AV Tracker</a> snapshots of the same list. <a href="#forecast">Fleet forecast</a> · <a href="#method">How we count</a></p>${forecastHtml()}${cvinHtml()}</section>`;
+}
+function forecastHtml() {
+  const n = v => Math.round(v).toLocaleString('en-US');
+  const pct = v => (Math.round(v * 1000) / 10).toFixed(1) + '%';
+  const rate = v => (Math.round(v * 10) / 10).toFixed(1);
+  const m = fc.models[fc.defaultModel], D = 864e5;
+  const fmt = t => fmtDay(new Date(t).toISOString());
+  const proj = (model, t) => { const dt = (t - fc.asOf) / D; return dt <= 0 ? fc.asOfN : (model.kind === 'linear' ? fc.asOfN + model.ratePerDay * dt : fc.asOfN * Math.exp(model.b * dt)); };
+  const at = t => { let r = null; for (const p of fl.T) { if (p.t <= t) r = p; else break; } return r; };
+  const cards = fc.milestones.map(ms => {
+    const t = Date.parse(ms.date + 'T23:59:59Z'), future = t > fc.asOf, val = future ? proj(m, t) : (at(t) || fl.end).n;
+    const days = Math.round((t - fc.asOf) / D), delta = Math.round(val - fc.asOfN);
+    const sub = future ? `${fmt(t)} · ${days} day${days === 1 ? '' : 's'} ahead · ${delta >= 0 ? '+' : ''}${n(delta)} from today` : `${fmt(t)} · last reading on or before this date`;
+    return `<div class="fc-card${future ? '' : ' actual'}" data-ms="${ms.id}"><span class="fc-tag">${future ? 'Derived projection' : 'Actual'}</span><b>${future ? '~' : ''}${n(val)}</b><span>${esc(ms.label)}<small>${sub}</small></span></div>`;
+  }).join('');
+  const badge = `<span class="fc-live">Live growth rate</span><b>+${rate(m.ratePerDay)} vehicles a day</b><small>from ${n(m.fromN)} on ${fmt(m.fromT)} to ${n(fc.asOfN)} on ${fmt(fc.asOf)} (${Math.round(m.days)} days). Updates on every refresh.</small>`;
+  const note = `Derived projection, not an official Tesla forecast and not a count of cars giving rides. Projected count = ${n(fc.asOfN)} + ${rate(m.ratePerDay)} × days ahead. These figures are Texas DMV registrations only (parked, charging or not yet in service are included) and are recomputed from the latest readings on each daily refresh, so they move when the growth rate changes. Sources: <a href="${esc(FT.dmvUrl)}" target="_blank" rel="noopener">Texas DMV, Tesla Robotaxi LLC</a> and <a href="https://texasavtracker.com/tesla" target="_blank" rel="noopener">Texas AV Tracker</a>. <a href="#method">How we count</a>`;
+  return `<div class="forecast" id="forecast"><div class="sec-h rv"><div><h2>Fleet forecast</h2><p class="muted">Derived projection of Tesla Robotaxi vehicles registered in Texas, to the end of 2026, mid-2027 and the end of 2027. Not an official Tesla forecast. The growth rate is taken from the live series and the numbers update automatically on every refresh.</p></div></div>
+<div class="fc-ctl"><div class="filters fc-model" role="radiogroup" aria-label="Projection model"><button class="on" data-m="lin30" aria-pressed="true">Linear 30d</button><button data-m="cmp30" aria-pressed="false">Compound 30d</button><button data-m="cmpAll" aria-pressed="false">All-history</button></div>
+<div class="filters fc-sc" role="group" aria-label="Scale"><button class="on" data-sc="lin" aria-pressed="true">Linear</button><button data-sc="log" aria-pressed="false">Log</button></div></div>
+<div class="fc-badge" id="fcbadge">${badge}</div>
+<div class="fckpi" id="fccards">${cards}</div>
+<div class="flwrap fcwrap"><svg id="fcsvg" role="img" aria-label="Forecast of Tesla Robotaxi vehicles registered in Texas: actual counts through ${esc(fmt(fc.asOf))} and a derived projection to 31 Dec 2027"></svg><div class="fctip" id="fctip" hidden></div></div>
+<div class="fclegend"><span><i class="act"></i>Actual registered (TX)</span><span><i class="proj"></i>Derived projection</span><span><i class="ms"></i>Milestone</span></div>
+<p class="muted tlnote" id="fcnote">${note}</p></div>`;
 }
 function cvinHtml() {
   const C = FT.cybercabVin, M = FT.txdmvModels; if (!C || !M) return '';

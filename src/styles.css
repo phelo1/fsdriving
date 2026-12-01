@@ -603,6 +603,50 @@ footer p{margin:6px 0}footer a{color:var(--ink)}
 @media (max-width:900px){.flkpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.fleet .sec-h{align-items:flex-start}.fk{padding:10px 12px}.fk b{font-size:24px}}
 
+/* Fleet forecast (Texas DMV vehicle counts, derived projection) */
+.forecast{margin-top:36px;padding-top:28px;border-top:1px solid var(--line);scroll-margin-top:110px}
+.forecast .sec-h{align-items:flex-end;margin-bottom:10px}
+.forecast .sec-h h2{margin-bottom:4px}
+.forecast .sec-h p{max-width:62ch;color:#aeb4c3;font-size:14.5px}
+.fc-ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 14px}
+.fc-ctl .filters{margin:0}
+.fc-badge{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin:0 0 14px;padding:10px 14px;border:1px solid rgba(255,215,140,.22);border-radius:14px;background:linear-gradient(180deg,rgba(255,215,140,.08),rgba(255,255,255,.02));font-size:13.5px;color:#e8e4d4}
+.fc-badge .fc-live{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:#ffd78c}
+.fc-badge b{color:#fff;font-variant-numeric:tabular-nums}
+.fc-badge small{color:#8a91a3}
+.fckpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.fc-card{position:relative;padding:16px 16px 14px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,rgba(255,215,140,.07),rgba(255,255,255,.02) 55%);overflow:hidden}
+.fc-card .fc-tag{display:inline-block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;padding:3px 7px;border-radius:6px;background:rgba(255,215,140,.16);color:#ffd78c;margin-bottom:10px}
+.fc-card.actual .fc-tag{background:rgba(61,220,151,.16);color:#3ddc97}
+.fc-card b{display:block;font-size:clamp(28px,3vw,40px);font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:#ffe08a;text-shadow:0 0 22px rgba(245,197,66,.28)}
+.fc-card span{display:block;margin-top:8px;font-size:13.5px;color:#e8e4d4;font-weight:600}
+.fc-card small{display:block;margin-top:3px;font-size:12px;color:#8a91a3;font-weight:400;line-height:1.4}
+.fcwrap{position:relative;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,.01));padding:6px 4px 0;overflow:hidden}
+#fcsvg{display:block;width:100%;height:auto;touch-action:pan-y}
+.fcax line{stroke:rgba(255,255,255,.07)}.fcax text{fill:#7d8496;font-size:11px;font-variant-numeric:tabular-nums}
+.fcline{fill:none;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.fcline.act{stroke:#ff4a3d;filter:drop-shadow(0 0 6px rgba(255,59,59,.45))}
+.fcline.proj{stroke:#ffd78c;stroke-width:2;stroke-dasharray:6 5;opacity:.95}
+.fcdot{fill:#ff8a7a;stroke:#07080c;stroke-width:1}.fcnow{fill:#ff3b3b;stroke:#fff;stroke-width:1.5}
+.fcms{fill:#ffd78c;stroke:#07080c;stroke-width:1.6}
+.fcguide{stroke:rgba(255,255,255,.35);stroke-dasharray:3 3}
+.fchov.act{fill:#ff3b3d;stroke:#fff;stroke-width:1.5}.fchov.proj{fill:#ffd78c;stroke:#fff;stroke-width:1.4}
+.fchit{fill:transparent;cursor:crosshair}
+.fctoday{stroke:rgba(255,255,255,.35);stroke-width:1;stroke-dasharray:3 4}
+.fctoday-l,.fcms-l,.fcms-n{fill:#c9cedb;font-size:10.5px;font-weight:600}
+.fcms-l{fill:#ffd78c}.fcms-n{fill:#ffe08a;font-variant-numeric:tabular-nums;font-size:11px;font-weight:800}
+.fcms-v{stroke:rgba(255,215,140,.28);stroke-width:1;stroke-dasharray:3 4}
+.fcarea{fill:url(#fcag)}.fcparea{fill:url(#fcpg)}
+.fctip{position:absolute;z-index:3;pointer-events:none;min-width:170px;padding:9px 11px;border-radius:12px;background:rgba(10,12,20,.95);border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 30px rgba(0,0,0,.5);font-size:12.5px;display:flex;flex-direction:column;gap:3px}
+.fctip[hidden]{display:none}
+.fctip b{font-size:13px}.fctip span{display:flex;align-items:center;gap:6px;color:#c9cedb;flex-wrap:wrap}.fctip em{font-style:normal;font-weight:800;color:#fff}.fctip small{color:var(--mut)}
+.fctip i{width:8px;height:8px;border-radius:50%}.fctip .act i{background:#ff3b3b}.fctip .proj{color:#ffd78c}
+.fctip .tag{display:inline-block;font-size:10px;letter-spacing:.06em;text-transform:uppercase;font-weight:800;color:#ffd78c}
+.fclegend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:9px 4px 0;font-size:12px;color:#c9cedb}.fclegend span{display:inline-flex;align-items:center;gap:7px}
+.fclegend i{width:16px;height:3px;border-radius:2px}.fclegend i.act{background:#ff4a3d}.fclegend i.proj{background:repeating-linear-gradient(90deg,#ffd78c 0 5px,transparent 5px 9px)}.fclegend i.ms{width:8px;height:8px;border-radius:50%;background:#ffd78c}
+@media (max-width:900px){.fckpi{grid-template-columns:1fr}.fc-card b{font-size:32px}.forecast .sec-h{align-items:flex-start}}
+@media (max-width:640px){.forecast{margin-top:28px;padding-top:22px}.fc-badge{font-size:12.5px;padding:9px 12px}.fc-ctl{flex-direction:column;align-items:flex-start;gap:8px}.fc-ctl .filters button{padding:8px 10px;font-size:12.5px}}
+
 /* ===== Nav short labels (5 tabs) ===== */
 .tnav .ns{display:none}
 @media (max-width:640px){.tnav .nl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.tnav .ns{display:inline}.tnav a{padding:5px 7px}}
