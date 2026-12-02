@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "about": "Tesla Robotaxi service launches by metro, plus the earliest dated hiring signal we could source for each. Dates are as reported; 'reported-by' means the posting existed by that date (it may have gone up earlier), so lead times are minimums. Nothing here is guessed: if no credible date was found the field is null and the site says so.",
   "signalKinds": {
     "fleet-support": "A Robotaxi (or Rideshare) Fleet Support role, the same family this site tracks",
@@ -302,7 +302,7 @@
       "radiusMi": 20,
       "status": "live",
       "currentMode": "driverless",
-      "currentModeNote": "Reported as driverless Model Ys only. Tesla hasn't said whether every car is unsupervised.",
+      "currentModeNote": "Reported as driverless Model Ys only so far. Tesla's official Robotaxi account announced Cybercab for 10 Dec 2026; it is not live yet. Tesla hasn't said whether every Model Y is unsupervised.",
       "uncertain": "Driverless status is from reporting, not a Tesla statement.",
       "launch": {
         "date": "2026-07-03",
@@ -322,7 +322,29 @@
           }
         ]
       },
-      "milestones": [],
+      "milestones": [
+        {
+          "date": "2026-12-02",
+          "text": "Officially announced: Cybercab in Miami on 10 Dec 2026. Tesla's @robotaxi account posted \"12/10\" with a teaser video showing \"CYBERCAB\" and \"MIAMI\". Cybercab rides are not live in Miami yet.",
+          "sources": [
+            {
+              "publisher": "Tesla Robotaxi on X (@robotaxi)",
+              "title": "12/10, official Cybercab Miami teaser video",
+              "url": "https://x.com/robotaxi/status/2127949844925026805"
+            },
+            {
+              "publisher": "Sawyer Merritt on X",
+              "title": "Tesla has just officially announced that Cybercab rides for the public will launch in Miami on December 10th",
+              "url": "https://x.com/SawyerMerritt/status/2127950410954494118"
+            },
+            {
+              "publisher": "Teslarati on X",
+              "title": "Tesla Cybercab is coming to the Miami Robotaxi platform on December 10",
+              "url": "https://x.com/Teslarati/status/2127950660587143334"
+            }
+          ]
+        }
+      ],
       "hiringSignals": [
         {
           "date": "2025-11-01",
