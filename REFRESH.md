@@ -305,7 +305,10 @@ errors; writes shots/{desktop,mobile}-map-*.png). Deep links: `/#place=<id>` (e.
 - Analytics: Cloudflare Web Analytics (RUM) site on the fsdriving.com zone, auto_install on (site_tag
   in OPS.local.md). Cloudflare injects the beacon at the edge; nothing in the build. Only
   fsdriving.com traffic is measured (robotaxi-hiring.pages.dev hits are not). Check: page HTML contains
-  static.cloudflareinsights.com/beacon.min.js and the browser POSTs /cdn-cgi/rum (204).
+  static.cloudflareinsights.com/beacon.min.js and the browser POSTs /cdn-cgi/rum (204). Leave this
+  edge install untouched.
+- Google Tag Manager: container GTM-TW2C35PZ is inlined in `<head>` via `gtmTags` in `build.mjs`
+  (`headTags` on every content page, and `404.html`). Do not remove or rewrite the snippet.
 - Box DNS note: the box resolver may cache stale answers; verify with DoH plus curl --resolve fsdriving.com:443:<IP>.
 
 ## Hero (live Tesla map) and favicon

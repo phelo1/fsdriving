@@ -253,12 +253,19 @@ const roleCards = Object.entries(content.roles).map(([k, r]) => `
   <article class="role rv" data-role="${k}"><div class="role-tag ${k}">${esc(r.short)}</div><h3>${esc(r.label)}</h3><p class="role-blurb">${esc(r.blurb)}</p>
   <ul>${r.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul></article>`).join('');
 
+const gtmTags = `<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TW2C35PZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>`;
 const headTags = ({ title, desc, path: pth }) => { const url = cfg.url + (pth || ''); return `<title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}"><meta name="theme-color" content="#07080c">
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}">
 <meta property="og:site_name" content="${esc(cfg.name)}"><meta property="og:image" content="${ogImg}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(ogAlt)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${ogImg}"><meta name="twitter:image:alt" content="${esc(ogAlt)}">
-<link rel="alternate" type="application/rss+xml" title="FSDriving updates" href="/rss.xml"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png">`; };
+<link rel="alternate" type="application/rss+xml" title="FSDriving updates" href="/rss.xml"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+${gtmTags}`; };
 const utcLabel = iso => new Date(iso).toLocaleString('en-GB', { timeZone: 'UTC', day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }) + ' UTC';
 const relScript = `<script>(()=>{const f=()=>document.querySelectorAll('time[data-rel]').forEach(t=>{const d=new Date(t.dateTime),s=(Date.now()-d)/1e3,v=t.querySelector('.rv-t')||t;
 v.textContent=s<90?'just now':s<3600?Math.round(s/60)+' min ago':s<86400?Math.round(s/3600)+'h ago':Math.round(s/86400)+'d ago';t.title=d.toLocaleString([],{dateStyle:'medium',timeStyle:'short'})+' your time'});f();document.addEventListener('DOMContentLoaded',f);setInterval(f,6e4)})()</script>`;
@@ -397,7 +404,7 @@ fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nSitema
   fs.writeFileSync(path.join(dist, 'rss.xml'), rss);
   console.log('sitemap.xml + rss.xml:', feed.length, 'feed items');
 }
-fs.writeFileSync(path.join(dist, '404.html'), `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Not found | ${cfg.name}</title><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${cfg.url}"><meta property="og:image" content="${ogImg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${ogImg}"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#07080c;color:#e9ecf2;font:16px/1.5 system-ui,sans-serif;text-align:center}a{color:#ff5a4f}</style></head><body><div><h1>Nothing parked here</h1><p><a href="/">Back to the map</a></p></div></body></html>`);
+fs.writeFileSync(path.join(dist, '404.html'), `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Not found | ${cfg.name}</title><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${cfg.url}"><meta property="og:image" content="${ogImg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${ogImg}"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#07080c;color:#e9ecf2;font:16px/1.5 system-ui,sans-serif;text-align:center}a{color:#ff5a4f}</style>${gtmTags}</head><body><div><h1>Nothing parked here</h1><p><a href="/">Back to the map</a></p></div></body></html>`);
 { // site-wide em dash guard: every text file in dist
   const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
   const bad = walk(dist).filter(f => /\.(html|xml|json|txt|js)$/.test(f) && /\u2014/.test(fs.readFileSync(f, 'utf8')));
