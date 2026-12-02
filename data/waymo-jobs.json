@@ -1,13 +1,20 @@
 {
  "source": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs",
- "checkedAt": "2026-12-01T08:46:44+03:00",
+ "checkedAt": "2026-12-02T08:52:04+03:00",
  "totalJobs": 353,
  "skippedRemoteOrCatchAll": 5,
  "metros": {
   "bay-area": {
-   "count": 258,
+   "count": 256,
    "firstPublished": "2025-01-23",
    "examples": [
+    {
+     "id": 8435392,
+     "title": "Machine Learning Engineer, DRV, Scenes",
+     "location": "Mountain View, California, United States, San Francisco, California, United States",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8435392",
+     "firstPublished": "2026-12-01"
+    },
     {
      "id": 8414710,
      "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
@@ -27,13 +34,6 @@
      "title": "Corporate FP&A Manager",
      "location": "Mountain View, CA, USA",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8373704",
-     "firstPublished": "2026-11-30"
-    },
-    {
-     "id": 8413071,
-     "title": "Program Manager, Fleet Compliance",
-     "location": "Mountain View, CA, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8413071",
      "firstPublished": "2026-11-30"
     }
    ]
@@ -270,7 +270,7 @@
    ]
   },
   "new-york": {
-   "count": 18,
+   "count": 17,
    "firstPublished": "2025-12-10",
    "examples": [
     {
@@ -295,10 +295,10 @@
      "firstPublished": "2026-11-06"
     },
     {
-     "id": 8354804,
-     "title": "Staff Machine Learning Engineer, AI Infrastructure",
-     "location": "Mountain View, CA, USA; San Francisco, CA, USA;  New York, NY, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8354804",
+     "id": 8351324,
+     "title": "Zoning Manager, US",
+     "location": "New York City, NY, USA; Washington, D.C., USA; Mountain View, CA, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8351324",
      "firstPublished": "2026-11-05"
     }
    ]
@@ -338,9 +338,23 @@
    ]
   },
   "tokyo": {
-   "count": 5,
+   "count": 7,
    "firstPublished": "2026-08-10",
    "examples": [
+    {
+     "id": 8353955,
+     "title": "不動産マネージャー（日本） / Real Estate Manager, Japan",
+     "location": "Tokyo, Japan",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8353955",
+     "firstPublished": "2026-12-01"
+    },
+    {
+     "id": 8407495,
+     "title": "建設プロジェクトスペシャリスト（日本）/ Construction Project Specialist, Japan",
+     "location": "Tokyo, Japan",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8407495",
+     "firstPublished": "2026-12-01"
+    },
     {
      "id": 8329360,
      "title": "Operations Rider-Only Readiness Manager, Japan / ライダー オンリー（完全無人運転）運用準備マネージャー（オペレーション部門、日本）",
@@ -354,20 +368,6 @@
      "location": "Tokyo, Japan",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8383986",
      "firstPublished": "2026-11-13"
-    },
-    {
-     "id": 8314165,
-     "title": "Indirect Procurement Category Manager | 間接購買カテゴリマネージャ",
-     "location": "Tokyo, Japan",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8314165",
-     "firstPublished": "2026-11-09"
-    },
-    {
-     "id": 8329325,
-     "title": "Safety Assurance Manager / 安全性保証マネージャー",
-     "location": "Tokyo, Japan",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8329325",
-     "firstPublished": "2026-11-09"
     }
    ]
   },
