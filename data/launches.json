@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "about": "Tesla Robotaxi service launches by metro, plus the earliest dated hiring signal we could source for each. Dates are as reported; 'reported-by' means the posting existed by that date (it may have gone up earlier), so lead times are minimums. Nothing here is guessed: if no credible date was found the field is null and the site says so.",
   "signalKinds": {
     "fleet-support": "A Robotaxi (or Rideshare) Fleet Support role, the same family this site tracks",
@@ -15,7 +15,7 @@
       "radiusMi": 30,
       "status": "live",
       "currentMode": "driverless",
-      "currentModeNote": "Mix: some cars with no safety monitor since 22 Jan 2026, others still carry one (reported).",
+      "currentModeNote": "Mix: some cars with no safety monitor since 22 Jan 2026, others still carry one (reported). Official @robotaxi map on 2 Dec 2026 expanded the service area north to Round Rock, Cedar Park, Pflugerville and Leander.",
       "launch": {
         "date": "2025-06-22",
         "mode": "safety-monitor",
@@ -59,6 +59,22 @@
               "publisher": "Teslarati",
               "title": "Tesla Cybercab without steering wheel and pedals expands public rides to Dallas",
               "url": "https://www.teslarati.com/tesla-cybercab-without-steering-wheel-pedals-expands-public-rides-dallas/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Official @robotaxi map shows a large northern expansion of the Austin service area. The new geofence includes Round Rock, Cedar Park, Leander and Pflugerville, and extends north toward Georgetown and east toward Hutto and TX 130 Toll. Tesla did not state a square-mileage figure.",
+          "sources": [
+            {
+              "publisher": "Tesla Robotaxi on X (@robotaxi)",
+              "title": "Getting even bigger in Austin, official old vs new geofence map",
+              "url": "https://x.com/robotaxi/status/2128238271448973561"
+            },
+            {
+              "publisher": "KVUE",
+              "title": "Tesla Robotaxis expanding into Austin's suburbs",
+              "url": "https://www.kvue.com/article/money/cars/tesla-robotaxis-expanding-austin-suburbs/269-223ea020-cbae-4ea2-9326-db0d07435b6d"
             }
           ]
         }

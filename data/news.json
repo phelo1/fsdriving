@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-03",
   "about": "Hand-checked Tesla FSD, Robotaxi and Cybercab news. Every item links to its source. Status labels: Confirmed (happened, on the record), Pending (scheduled or officially planned, not done), Rumour (reported or hoped for, not confirmed), Debunked (claim shown false by the sources), Under review (disputed or under investigation).",
   "lead": {
     "id": "eu-tcmv-dec15",
@@ -45,6 +45,69 @@
     ]
   },
   "items": [
+    {
+      "id": "austin-expansion-dec2026",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-02",
+      "title": "Tesla expands Austin Robotaxi service area north to Round Rock, Cedar Park and Leander",
+      "summary": "Tesla's official @robotaxi account posted \"Getting even bigger in Austin\" with a map of the old and new geofences. The new boundary includes Round Rock, Cedar Park, Leander and Pflugerville, and extends north toward Georgetown and east toward Hutto and TX 130 Toll. The old line had stopped near Pflugerville and Manor. Tesla did not publish a square-mileage figure. KVUE, working from that official map, put the expanded area at about 690 square miles.",
+      "sources": [
+        {
+          "label": "Tesla Robotaxi on X (@robotaxi)",
+          "url": "https://x.com/robotaxi/status/2128238271448973561",
+          "primary": true
+        },
+        {
+          "label": "KVUE: Tesla Robotaxis expanding into Austin's suburbs",
+          "url": "https://www.kvue.com/article/money/cars/tesla-robotaxis-expanding-austin-suburbs/269-223ea020-cbae-4ea2-9326-db0d07435b6d"
+        }
+      ],
+      "link": "/#launch-austin"
+    },
+    {
+      "id": "nhtsa-ads-workshop-rules",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-01",
+      "title": "NHTSA says final rules for vehicles without steering wheels or pedals are coming soon",
+      "summary": "In prepared remarks for NHTSA's Automated Driving Systems workshop on 1 Dec 2026, held from 1:30 to 4:30 p.m. ET in the West Atrium of DOT headquarters in Washington, Administrator Jonathan Morrison said the agency's engineers and lawyers are working to deliver final rules \"in the near future,\" and \"hopefully very near.\" Those updates would change safety standards written for cars with manual controls. Morrison said NHTSA has already \"proposed amendments to six critical FMVSS\" that would enable novel vehicle designs, with \"many more coming,\" and that draft AV guidance is \"moving along\" and \"we hope to have portions ready to share with you soon.\" The remarks are not a final rule; current standards still apply until the proposals are finalized. The six 2026 Federal Register proposals cover FMVSS Nos. 102 (transmission shifting), 103 and 104 (windshield defrosting and wiping), 110 (tire placards), 135 (brake systems for vehicles with and without manual controls, while keeping stopping-distance requirements), and 108 (lighting, including optional cyan ADS marker lamps). Morrison also pointed to a new public list of AV exemption letters at NHTSA.gov/AVexemptions, and said NHTSA is developing its first ADS performance standard through the ASCEND partnership with SAE's Industry Technologies Consortia.",
+      "sources": [
+        {
+          "label": "NHTSA: ADS Workshop prepared remarks, Jonathan Morrison, 1 Dec 2026",
+          "url": "https://www.nhtsa.gov/speeches-presentations/ads-workshop",
+          "primary": true
+        },
+        {
+          "label": "Federal Register notice: ADS Workshop, West Atrium, DOT headquarters, afternoon of 1 Dec 2026 (91 FR 64222)",
+          "url": "https://www.federalregister.gov/documents/2026/10/07/2026-20516/nhtsa-safety-research-portfolio-public-meeting-fall-2026-and-automated-driving-systems-workshop"
+        },
+        {
+          "label": "NHTSA event page: ADS Workshop agenda, 1:30 to 4:30 p.m. ET",
+          "url": "https://www.nhtsa.gov/events/nhtsa-safety-research-portfolio-public-meeting-fall-2026"
+        },
+        {
+          "label": "NHTSA, 30 Jul 2026: proposed FMVSS 102, 103/104, 110 and 135 updates",
+          "url": "https://www.nhtsa.gov/press-releases/cutting-red-tape-safely-fast-track-automated-vehicle"
+        },
+        {
+          "label": "Federal Register: FMVSS No. 108 lighting NPRM, 26 Oct 2026",
+          "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21794/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped"
+        },
+        {
+          "label": "Federal Register: FMVSS No. 135 brake-systems NPRM, 26 Jun 2026",
+          "url": "https://www.federalregister.gov/documents/2026/06/26/2026-12981/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-135-to-accommodate-ads-equipped"
+        },
+        {
+          "label": "NHTSA Automated Vehicle Exemption Program page",
+          "url": "https://www.nhtsa.gov/AVexemptions"
+        },
+        {
+          "label": "Sawyer Merritt on X (public report of the remarks)",
+          "url": "https://x.com/SawyerMerritt/status/2128242169328648414"
+        }
+      ]
+    },
     {
       "id": "miami-cybercab",
       "kind": "rumour",
