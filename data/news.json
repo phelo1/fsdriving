@@ -46,6 +46,30 @@
   },
   "items": [
     {
+      "id": "austin-highway-ops-dec2026",
+      "kind": "rumour",
+      "status": "Pending",
+      "date": "2026-12-03",
+      "title": "Elon Musk says Austin Robotaxi highway operations are coming soon",
+      "summary": "On 3 Dec 2026, Elon Musk quoted Sawyer Merritt's post about Tesla's Austin Robotaxi service-area expansion and wrote: 'Highway operations coming soon.' That is an Elon Musk statement, not a launch. Highway operations are not live yet, and he did not give a date. The 2 Dec expansion itself is confirmed on the official @robotaxi map.",
+      "sources": [
+        {
+          "label": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2128358917470318873",
+          "primary": true
+        },
+        {
+          "label": "Sawyer Merritt on X (quoted post on the Austin expansion)",
+          "url": "https://x.com/SawyerMerritt/status/2128230550578053521"
+        },
+        {
+          "label": "Tesla Robotaxi on X (@robotaxi)",
+          "url": "https://x.com/robotaxi/status/2128238271448973561"
+        }
+      ],
+      "link": "/#launch-austin"
+    },
+    {
       "id": "tesla-txdmv-1958-dec2026",
       "kind": "confirmed",
       "status": "Confirmed",
@@ -75,7 +99,7 @@
       "status": "Confirmed",
       "date": "2026-12-02",
       "title": "Tesla expands Austin Robotaxi service area north to Round Rock, Cedar Park and Leander",
-      "summary": "Tesla's official @robotaxi account posted \"Getting even bigger in Austin\" with a map of the old and new geofences. The new boundary includes Round Rock, Cedar Park, Leander and Pflugerville, and extends north toward Georgetown and east toward Hutto and TX 130 Toll. The old line had stopped near Pflugerville and Manor. Tesla did not publish a square-mileage figure. KVUE, working from that official map, put the expanded area at about 690 square miles.",
+      "summary": "Tesla's official @robotaxi account posted \"Getting even bigger in Austin\" with a map of the old and new geofences. The new boundary includes Round Rock, Cedar Park, Leander and Pflugerville, and extends north toward Georgetown and east toward Hutto and TX 130 Toll. The old line had stopped near Pflugerville and Manor. Tesla did not publish a square-mileage figure. KVUE, working from that official map, put the expanded area at about 690 square miles. On 3 Dec 2026, Elon Musk quoted coverage of that expansion and wrote that highway operations are 'coming soon.' That is an Elon Musk statement, not a live change: highway operations are not running yet, and no launch date was given.",
       "sources": [
         {
           "label": "Tesla Robotaxi on X (@robotaxi)",
@@ -85,6 +109,10 @@
         {
           "label": "KVUE: Tesla Robotaxis expanding into Austin's suburbs",
           "url": "https://www.kvue.com/article/money/cars/tesla-robotaxis-expanding-austin-suburbs/269-223ea020-cbae-4ea2-9326-db0d07435b6d"
+        },
+        {
+          "label": "Elon Musk on X (highway operations coming soon)",
+          "url": "https://x.com/elonmusk/status/2128358917470318873"
         }
       ],
       "link": "/#launch-austin"

@@ -15,7 +15,7 @@
       "radiusMi": 30,
       "status": "live",
       "currentMode": "driverless",
-      "currentModeNote": "Mix: some cars with no safety monitor since 22 Jan 2026, others still carry one (reported). Official @robotaxi map on 2 Dec 2026 expanded the service area north to Round Rock, Cedar Park, Pflugerville and Leander.",
+      "currentModeNote": "Mix: some cars with no safety monitor since 22 Jan 2026, others still carry one (reported). Official @robotaxi map on 2 Dec 2026 expanded the service area north to Round Rock, Cedar Park, Pflugerville and Leander. On 3 Dec 2026, Elon Musk said highway operations are 'coming soon'; they are not live yet and no launch date was given.",
       "launch": {
         "date": "2025-06-22",
         "mode": "safety-monitor",
@@ -75,6 +75,22 @@
               "publisher": "KVUE",
               "title": "Tesla Robotaxis expanding into Austin's suburbs",
               "url": "https://www.kvue.com/article/money/cars/tesla-robotaxis-expanding-austin-suburbs/269-223ea020-cbae-4ea2-9326-db0d07435b6d"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Elon Musk wrote that highway operations are 'coming soon,' quoting coverage of Tesla's 2 Dec Austin service-area expansion. This is an Elon Musk statement, not a live change: highway operations are not running yet, and no launch date was given.",
+          "sources": [
+            {
+              "publisher": "Elon Musk on X",
+              "title": "Highway operations coming soon",
+              "url": "https://x.com/elonmusk/status/2128358917470318873"
+            },
+            {
+              "publisher": "Sawyer Merritt on X",
+              "title": "Quoted post on Tesla's Austin Robotaxi service-area expansion",
+              "url": "https://x.com/SawyerMerritt/status/2128230550578053521"
             }
           ]
         }
