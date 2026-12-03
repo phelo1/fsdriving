@@ -45,5 +45,5 @@ CITY_ALIAS = {'부산광역시': 'Busan', 'Mumbai Suburban': 'Mumbai'}
 COUNTRY = {'AU': 'Australia', 'CZ': 'Czechia', 'ES': 'Spain', 'FR': 'France', 'GB': 'United Kingdom', 'HK': 'Hong Kong',
            'IL': 'Israel', 'IN': 'India', 'KR': 'South Korea', 'NZ': 'New Zealand', 'PL': 'Poland', 'SG': 'Singapore',
            'DE': 'Germany', 'JP': 'Japan', 'CA': 'Canada', 'CN': 'China', 'NL': 'Netherlands', 'NO': 'Norway', 'IT': 'Italy',
-           'AE': 'United Arab Emirates', 'TW': 'Taiwan', 'TH': 'Thailand', 'MX': 'Mexico', 'SE': 'Sweden', 'CH': 'Switzerland',
+           'AE': 'United Arab Emirates', 'TW': 'Taiwan', 'TH': 'Thailand', 'MX': 'Mexico', 'MY': 'Malaysia', 'SE': 'Sweden', 'CH': 'Switzerland',
            'US': 'United States'}

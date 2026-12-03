@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-02T12:58:16Z",
+ "checkedAt": "2026-12-03T03:37:58Z",
  "about": "Automated vehicles registered to each operator on the Texas DMV automated motor vehicle list. Registered, not necessarily on the road at the same time.",
  "sources": {
   "txdmv": {
@@ -24,18 +24,18 @@
  "operators": {
   "tesla": {
    "txdmvModels": {
-    "Cybercab": 1107,
+    "Cybercab": 1224,
     "Model Y": 734
    },
-   "txdmvModelsAt": "2026-12-02T12:58:16Z",
+   "txdmvModelsAt": "2026-12-03T03:37:58Z",
    "cybercabVin": {
-    "highestSerial": 5363,
+    "highestSerial": 5369,
     "lowestSerial": 1291,
-    "registeredCount": 1107,
-    "registrationRatePct": 20.6,
+    "registeredCount": 1224,
+    "registrationRatePct": 22.8,
     "modelYears": {
      "2026": 573,
-     "2027": 534
+     "2027": 651
     },
     "bucketSize": 500,
     "buckets": [
@@ -120,12 +120,12 @@
       "pct": 57.2
      },
      {
-      "label": "#5,001 to #5,363",
+      "label": "#5,001 to #5,369",
       "start": 5001,
-      "end": 5363,
-      "registered": 162,
-      "batchSize": 363,
-      "pct": 44.6
+      "end": 5369,
+      "registered": 279,
+      "batchSize": 369,
+      "pct": 75.6
      }
     ],
     "history": [
@@ -333,10 +333,17 @@
       "src": "tracker"
      },
      {
-      "t": "2026-12-02T12:58:16Z",
-      "highestSerial": 5363,
-      "registeredCount": 1107,
-      "registrationRatePct": 20.6,
+      "t": "2026-12-03T03:31:42.847Z",
+      "highestSerial": 5369,
+      "registeredCount": 1224,
+      "registrationRatePct": 22.8,
+      "src": "tracker"
+     },
+     {
+      "t": "2026-12-03T03:37:58Z",
+      "highestSerial": 5369,
+      "registeredCount": 1224,
+      "registrationRatePct": 22.8,
       "src": "txdmv"
      }
     ],
@@ -379,12 +386,12 @@
    "name": "Tesla Robotaxi, LLC",
    "av": "AV8313426653583",
    "grantedAt": "2026-05-14T20:25:27.417266+00:00",
-   "txdmvTotal": 1841,
-   "txdmvAt": "2026-12-02T12:58:16Z",
-   "trackerTotal": 1841,
-   "trackerCheckedAt": "2026-12-02T12:57:49.063Z",
+   "txdmvTotal": 1958,
+   "txdmvAt": "2026-12-03T03:37:58Z",
+   "trackerTotal": 1958,
+   "trackerCheckedAt": "2026-12-03T03:37:49.125Z",
    "models": {
-    "Cybercab": 1107,
+    "Cybercab": 1224,
     "Model Y": 734
    },
    "series": [
@@ -604,8 +611,13 @@
      "src": "tracker"
     },
     {
-     "t": "2026-12-02T12:58:16Z",
-     "n": 1841,
+     "t": "2026-12-03T03:31:42.847Z",
+     "n": 1958,
+     "src": "tracker"
+    },
+    {
+     "t": "2026-12-03T03:37:58Z",
+     "n": 1958,
      "src": "txdmv"
     }
    ],
@@ -615,12 +627,12 @@
    "name": "Waymo LLC",
    "av": "AV8712526941758",
    "grantedAt": "2026-05-05T21:48:01.185924+00:00",
-   "txdmvTotal": 1458,
-   "txdmvAt": "2026-12-02T12:58:16Z",
-   "trackerTotal": 1458,
-   "trackerCheckedAt": "2026-12-02T12:58:49.259Z",
+   "txdmvTotal": 1466,
+   "txdmvAt": "2026-12-03T03:37:58Z",
+   "trackerTotal": 1466,
+   "trackerCheckedAt": "2026-12-03T03:37:49.125Z",
    "models": {
-    "RT": 566,
+    "RT": 574,
     "I-PACE": 892
    },
    "series": [
@@ -785,8 +797,13 @@
      "src": "tracker"
     },
     {
-     "t": "2026-12-02T12:58:16Z",
-     "n": 1458,
+     "t": "2026-12-02T19:11:45.652Z",
+     "n": 1466,
+     "src": "tracker"
+    },
+    {
+     "t": "2026-12-03T03:37:58Z",
+     "n": 1466,
      "src": "txdmv"
     }
    ],

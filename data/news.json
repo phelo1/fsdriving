@@ -46,6 +46,30 @@
   },
   "items": [
     {
+      "id": "tesla-txdmv-1958-dec2026",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-03",
+      "title": "Tesla registers 117 more Cybercabs in Texas, taking the Robotaxi list to 1,958",
+      "summary": "A fresh reading of Texas DMV's public automated motor vehicle list for Tesla Robotaxi, LLC shows 1,958 registered vehicles: 1,224 Cybercabs and 734 Model Ys. That is 117 more than the 1,841 total (1,107 Cybercabs and 734 Model Ys) that stood on the list from 26 Nov through our 2 Dec check, and 42 short of 2,000. All 117 added vehicles are Cybercabs, and all of them are model year 2027. These are statewide registrations, including vehicles that may be parked, charging or not yet in service, not a count of cars giving rides.",
+      "sources": [
+        {
+          "label": "Texas DMV, Tesla Robotaxi LLC automated vehicle list",
+          "url": "https://txmccs.txdmv.gov/automated-vehicles/operators/AV8313426653583",
+          "primary": true
+        },
+        {
+          "label": "Texas AV Tracker (TxDMV snapshots)",
+          "url": "https://texasavtracker.com/tesla"
+        },
+        {
+          "label": "Sawyer Merritt on X (public report of the same count)",
+          "url": "https://x.com/SawyerMerritt/status/2128332133638779191"
+        }
+      ],
+      "link": "/#fleet"
+    },
+    {
       "id": "austin-expansion-dec2026",
       "kind": "confirmed",
       "status": "Confirmed",

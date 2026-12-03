@@ -553,5 +553,15 @@
   "lat": 34.000754,
   "lon": -81.0352313,
   "name": "Columbia, Richland County, South Carolina, United States"
+ },
+ "Cyberjaya, MY": {
+  "lat": 2.9338908,
+  "lon": 101.6455587,
+  "name": "Cyberjaya, Sepang, Selangor, Malaysia"
+ },
+ "Saint Louis, MO": {
+  "lat": 38.6254063,
+  "lon": -90.190009,
+  "name": "Saint Louis, Missouri, United States"
  }
 }

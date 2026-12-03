@@ -160,7 +160,7 @@ const footprint = (() => {
 })();
 console.log('footprint: Tesla', footprint.tesla.live.length, footprint.tesla.ann.length, footprint.tesla.hire.length, '| Waymo', footprint.waymo.live.length, footprint.waymo.ann.length, footprint.waymo.hire.length);
 const sdCC = {}; for (const j of Object.values(histAll.jobs)) if (j.country && j.country !== 'US') sdCC[j.country] = 1;
-const COUNTRY_NAMES = { AU: 'Australia', CZ: 'Czechia', ES: 'Spain', FR: 'France', GB: 'United Kingdom', HK: 'Hong Kong', IL: 'Israel', IN: 'India', KR: 'South Korea', NZ: 'New Zealand', PL: 'Poland', SG: 'Singapore', DE: 'Germany', JP: 'Japan', CA: 'Canada', CN: 'China', NL: 'Netherlands', NO: 'Norway', IT: 'Italy', AE: 'United Arab Emirates', TW: 'Taiwan', TH: 'Thailand', MX: 'Mexico', SE: 'Sweden', CH: 'Switzerland' };
+const COUNTRY_NAMES = { AU: 'Australia', CZ: 'Czechia', ES: 'Spain', FR: 'France', GB: 'United Kingdom', HK: 'Hong Kong', IL: 'Israel', IN: 'India', KR: 'South Korea', NZ: 'New Zealand', PL: 'Poland', SG: 'Singapore', DE: 'Germany', JP: 'Japan', CA: 'Canada', CN: 'China', NL: 'Netherlands', NO: 'Norway', IT: 'Italy', AE: 'United Arab Emirates', TW: 'Taiwan', TH: 'Thailand', MX: 'Mexico', MY: 'Malaysia', SE: 'Sweden', CH: 'Switzerland' };
 for (const cc of Object.keys(sdCC)) if (!COUNTRY_NAMES[cc]) console.warn('add a country name for', cc);
 const places = buildPlaces({ hist: histAll, geo, compare: cmpSrc, wj, launches, projUS: proj, projW, countryNames: COUNTRY_NAMES });
 // Hero map + OG card dots, rebuilt from live data every build:
