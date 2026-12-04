@@ -37,6 +37,27 @@
       "milestones": [
         {
           "date": "2026-12-03",
+          "text": "Observer video posted 3 Dec 2026 shows a row of Cybercabs at Tesla Supercharger stalls in Austin, with cars pulling out and driving through the lot and no one visible in the cabin. @RobotaxiRadar said at least 11 Cybercabs did this on their own; that count is the poster's, not Tesla's. A person in a high-vis vest is visible on site, so the clip does not show automated plug-in. Tesla has not commented on this video. In September 2026, Tesla's Max de Zegher wrote that Robotaxis use public Superchargers especially at night and are 'plugged in manually, but that's just for now.'",
+          "sources": [
+            {
+              "publisher": "Xander Sky on X",
+              "title": "Cybercab charging video, 3 Dec 2026",
+              "url": "https://x.com/XanderSky/status/2128357924095606880"
+            },
+            {
+              "publisher": "Robotaxi Radar on X",
+              "title": "At least 11 Cybercabs pulled in and out on their own",
+              "url": "https://x.com/RobotaxiRadar/status/2128551931446780007"
+            },
+            {
+              "publisher": "Max de Zegher on X",
+              "title": "Robotaxis are plugged in manually, but that's just for now",
+              "url": "https://x.com/MdeZegher/status/2095662928724897996"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
           "text": "Tesla said at its 3 Dec 2026 shareholder meeting that there are now over 1,000 Cybercabs in Texas (Tesla's own figure; our Texas DMV count is 1,224 registered Cybercabs). Musk said Cybercab and Robotaxi service areas are expanding almost every day.",
           "sources": [
             {

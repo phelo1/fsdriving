@@ -18,7 +18,7 @@
       "author": "Ming (@tslaming)",
       "createdUtc": "2026-11-26T15:40:42Z",
       "createdRiyadh": "2026-11-26 18:40",
-      "text": "BOOM \ud83c\uddea\ud83c\uddfa \ud83d\udea8 The draft agenda for the TCMV's December 15 meeting is out, and Tesla Assisted Driving is on it with a possible vote \ud83d\udd25 Item 4 covers a draft decision that would let the Netherlands grant one approval for all 27 EU countries. It's scheduled for 10:40 to 11:10 a.m."
+      "text": "BOOM 🇪🇺 🚨 The draft agenda for the TCMV's December 15 meeting is out, and Tesla Assisted Driving is on it with a possible vote 🔥 Item 4 covers a draft decision that would let the Netherlands grant one approval for all 27 EU countries. It's scheduled for 10:40 to 11:10 a.m."
     },
     "sources": [
       {
@@ -156,6 +156,39 @@
         {
           "label": "Tesla Robotaxi on X (@robotaxi)",
           "url": "https://x.com/robotaxi/status/2128238271448973561"
+        }
+      ],
+      "link": "/#launch-austin"
+    },
+    {
+      "id": "austin-cybercab-supercharger-dec2026",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-03",
+      "title": "Observer video shows Cybercabs pulling in and out of an Austin Supercharger on their own",
+      "summary": "A video posted by Austin-based account @XanderSky on 3 Dec 2026, later quoted by @RobotaxiRadar, shows a night session at Tesla Supercharger stalls: a long row of gold Cybercabs with Texas plates, and cars leaving stalls and driving through the lot with no one visible in the cabin. @RobotaxiRadar said at least 11 Cybercabs pulled in and out on their own. That count is the poster's, not an official Tesla figure. The same clip also shows a person in a high-vis vest on site, so it does not show automated plug-in. Tesla has not commented on this video. In September 2026, Tesla's Max de Zegher (@MdeZegher) wrote that Robotaxis use public Superchargers especially at night, that Tesla is also building dedicated Robotaxi Superchargers, and that \"They're plugged in manually, but that's just for now.\" October reporting of earlier Austin footage described the same pattern: driverless cars arriving, a worker plugging them in.",
+      "sources": [
+        {
+          "label": "Xander Sky on X: Cybercab charging video (3 Dec 2026)",
+          "url": "https://x.com/XanderSky/status/2128357924095606880",
+          "primary": true
+        },
+        {
+          "label": "Robotaxi Radar on X: at least 11 Cybercabs, no driver needed",
+          "url": "https://x.com/RobotaxiRadar/status/2128551931446780007"
+        },
+        {
+          "label": "Max de Zegher on X: Robotaxis are plugged in manually for now (3 Sep 2026)",
+          "url": "https://x.com/MdeZegher/status/2095662928724897996",
+          "primary": true
+        },
+        {
+          "label": "TeslaNorth: October video of driverless Cybercab charging, worker plugging in",
+          "url": "https://teslanorth.com/2026/10/04/cybercab-driverless-supercharger-charging/"
+        },
+        {
+          "label": "Not a Tesla App: Tesla is currently charging driverless Robotaxis by hand",
+          "url": "https://www.notateslaapp.com/news/4811/tesla-is-currently-charging-driverless-robotaxis-by-hand-video"
         }
       ],
       "link": "/#launch-austin"
@@ -767,7 +800,7 @@
     },
     {
       "id": "T1Id2aas5wI",
-      "title": "World\u2019s first public Tesla Cybercab ride (no steering wheel)",
+      "title": "World’s first public Tesla Cybercab ride (no steering wheel)",
       "author": "Sawyer Merritt",
       "authorUrl": "https://www.youtube.com/@realsawyermerritt",
       "published": "2026-09-03",
