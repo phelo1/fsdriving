@@ -6,12 +6,14 @@
     "status": "Pending",
     "date": "2026-11-26",
     "title": "EU committee could vote on Tesla Assisted Driving on 15 December",
-    "summary": "The Commission's draft agenda for the 120th TCMV meeting lists item 4: a draft implementing decision authorising the Netherlands (RDW) to grant EU type-approval for the 'Tesla Assisted Driving' system, with a possible vote, 10:40 to 11:10 Brussels time. A possible vote is not a guaranteed one, and an EU-wide yes needs a qualified majority of member states.",
+    "summary": "The Commission's draft agenda for the 120th TCMV meeting lists item 4: a draft implementing decision authorising the Netherlands (RDW) to grant EU type-approval for the 'Tesla Assisted Driving' system, with a possible vote, 10:40 to 11:10 Brussels time. A possible vote is not a guaranteed one, and an EU-wide yes needs a qualified majority of member states. On 4 Dec 2026, French transport minister Philippe Tabarot said France will vote in favour at that meeting, after tests by his ministry's technical services and changes and guarantees from Tesla. He also said assisted driving is not autonomous driving, and that Tesla can deploy the system in France only if the European vote is favourable.",
     "detail": [
       "Agenda dated Brussels, 24 November 2026; meeting 15 December 2026, 10:00 to 15:00.",
       "Item 4 wording: 'Further examination on draft Commission implementing decision authorising the Kingdom of the Netherlands to grant EU type-approval for the Tesla Assisted Driving system (with possible vote)'.",
       "Reuters: approval needs at least 15 of the 27 member states representing 65% of the EU population.",
-      "Tesla Assisted Driving is the name Tesla uses in Europe for FSD (Supervised). The RDW granted its provisional approval on 10 April 2026."
+      "Tesla Assisted Driving is the name Tesla uses in Europe for FSD (Supervised). The RDW granted its provisional approval on 10 April 2026.",
+      "On 4 Dec 2026, French transport minister Philippe Tabarot said on X that France will vote in favour. Reuters reported the same statement. The 15 December vote itself has not happened.",
+      "Germany's Federal Ministry of Transport said on 6 Oct 2026 that minister Steffen Bilger supports timely EU-wide approval. That is an October policy statement, not a published ballot for 15 December. Claims that the qualified-majority threshold is already secured have not been confirmed by France, Germany or the Commission."
     ],
     "post": {
       "url": "https://x.com/tslaming/status/2125978056250827226",
@@ -41,10 +43,56 @@
       {
         "label": "RDW",
         "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands"
+      },
+      {
+        "label": "Philippe Tabarot on X, 4 Dec 2026 (French transport minister)",
+        "url": "https://x.com/PhilippeTabarot/status/2128806633266413803",
+        "primary": true
+      },
+      {
+        "label": "Reuters, carried by Boursorama",
+        "url": "https://www.boursorama.com/bourse/actualites/la-france-votera-en-faveur-du-systeme-de-conduite-assistee-de-tesla-au-niveau-europeen-tabarot-0f7bcbe068ec3131d051cd02e6dc5326"
+      },
+      {
+        "label": "German Federal Ministry of Transport, 6 Oct 2026",
+        "url": "https://www.bmv.de/SharedDocs/DE/Artikel/StV/Digitalisierung-der-Mobilitaet/aktueller-stand-tesla-assistenzsysteme.html"
       }
     ]
   },
   "items": [
+    {
+      "id": "france-tad-vote-dec2026",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-04",
+      "title": "France says it will vote yes on Tesla Assisted Driving at the 15 December EU meeting",
+      "summary": "French transport minister Philippe Tabarot said on 4 Dec 2026 that, after on-road tests by his ministry's technical services and technical changes and guarantees from Tesla, France will vote in favour of deploying Tesla's assisted driving system at the European vote on 15 December. He stressed that assisted driving is not autonomous driving, and that the driver must stay attentive and be able to take back control. Deployment in France, he said, depends on a favourable European vote. Reuters reported the same statement. The TCMV meeting is still listed as a possible vote, not a done deal, and an EU-wide yes needs a qualified majority of member states (at least 15 of 27, representing 65% of the EU population). Some commentary, including a post by Alex Voigt, said Germany's support means that threshold is already secured. Germany's transport ministry did say on 6 October that it supports timely EU-wide approval, but neither France, Germany nor the Commission has said the majority is locked in.",
+      "sources": [
+        {
+          "label": "Philippe Tabarot on X, 4 Dec 2026 (French transport minister)",
+          "url": "https://x.com/PhilippeTabarot/status/2128806633266413803",
+          "primary": true
+        },
+        {
+          "label": "Reuters, carried by Boursorama",
+          "url": "https://www.boursorama.com/bourse/actualites/la-france-votera-en-faveur-du-systeme-de-conduite-assistee-de-tesla-au-niveau-europeen-tabarot-0f7bcbe068ec3131d051cd02e6dc5326"
+        },
+        {
+          "label": "TCMV draft agenda, 15 Dec 2026 (European Commission, CIRCABC)",
+          "url": "https://circabc.europa.eu/sd/a/cd7afd62-f795-4439-b14f-f7271f3fbd57/Draft%20Agenda%20TCMV%2015.12.2026.pdf",
+          "primary": true
+        },
+        {
+          "label": "German Federal Ministry of Transport, 6 Oct 2026",
+          "url": "https://www.bmv.de/SharedDocs/DE/Artikel/StV/Digitalisierung-der-Mobilitaet/aktueller-stand-tesla-assistenzsysteme.html"
+        },
+        {
+          "label": "Alex Voigt on X (threshold-secured claim, not confirmed)",
+          "url": "https://x.com/alex_avoigt/status/2128816158912487685"
+        }
+      ],
+      "link": "/fsd"
+    },
     {
       "id": "agm-2026-robotaxi-update",
       "kind": "confirmed",
@@ -108,7 +156,7 @@
       "status": "Pending",
       "date": "2026-12-03",
       "title": "Shareholder meeting FSD claims: 1.7 million paid customers, EU and China approval hoped for this month, unsupervised everywhere in 2027",
-      "summary": "Tesla's official account said 1.7 million customers have paid for or subscribe to FSD (Supervised) and claimed v15 brings a 25x better critical intervention rate (Tesla's own figure, not independently measured). It also said FSD is available in 25% of European countries. Musk said he hopes for EU-wide and China approval this month and that he is '99% confident' unsupervised FSD will work everywhere on Earth in 2027, with government approvals as the only limit (CNBC). Those are hopes and targets, not approvals. The EU committee agenda lists a possible vote on 15 December.",
+      "summary": "Tesla's official account said 1.7 million customers have paid for or subscribe to FSD (Supervised) and claimed v15 brings a 25x better critical intervention rate (Tesla's own figure, not independently measured). It also said FSD is available in 25% of European countries. Musk said he hopes for EU-wide and China approval this month and that he is '99% confident' unsupervised FSD will work everywhere on Earth in 2027, with government approvals as the only limit (CNBC). Those are hopes and targets, not approvals. The EU committee agenda lists a possible vote on 15 December. On 4 Dec 2026, French transport minister Philippe Tabarot said France will vote in favour; the vote itself has not happened.",
       "sources": [
         {
           "label": "Tesla on X: 1.7 million FSD customers",
@@ -132,6 +180,11 @@
         {
           "label": "Shareholder meeting transcript (stockanalysis.com)",
           "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
+        },
+        {
+          "label": "Philippe Tabarot on X, 4 Dec 2026 (French transport minister)",
+          "url": "https://x.com/PhilippeTabarot/status/2128806633266413803",
+          "primary": true
         }
       ],
       "link": "/fsd"
