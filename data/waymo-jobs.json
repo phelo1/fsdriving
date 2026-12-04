@@ -1,11 +1,11 @@
 {
  "source": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs",
- "checkedAt": "2026-12-03T08:54:45+03:00",
- "totalJobs": 347,
+ "checkedAt": "2026-12-04T04:27:52+03:00",
+ "totalJobs": 345,
  "skippedRemoteOrCatchAll": 4,
  "metros": {
   "bay-area": {
-   "count": 251,
+   "count": 249,
    "firstPublished": "2025-01-23",
    "examples": [
     {
@@ -77,6 +77,13 @@
    "firstPublished": "2026-02-05",
    "examples": [
     {
+     "id": 8413086,
+     "title": "Program Manager, Regulatory Reporting",
+     "location": "London, UK",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8413086",
+     "firstPublished": "2026-12-03"
+    },
+    {
      "id": 8381008,
      "title": "Construction Project Specialist, Europe",
      "location": "London, United Kingdom, UK",
@@ -96,13 +103,6 @@
      "location": "London, United Kingdom, UK",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8348309",
      "firstPublished": "2026-11-10"
-    },
-    {
-     "id": 8347690,
-     "title": "Commercial Real Estate Facility Strategy Planning Analyst, Europe",
-     "location": "London, United Kingdom, UK",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8347690",
-     "firstPublished": "2026-11-09"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "about": "Hand-checked Tesla FSD, Robotaxi and Cybercab news. Every item links to its source. Status labels: Confirmed (happened, on the record), Pending (scheduled or officially planned, not done), Rumour (reported or hoped for, not confirmed), Debunked (claim shown false by the sources), Under review (disputed or under investigation).",
   "lead": {
     "id": "eu-tcmv-dec15",
@@ -18,7 +18,7 @@
       "author": "Ming (@tslaming)",
       "createdUtc": "2026-11-26T15:40:42Z",
       "createdRiyadh": "2026-11-26 18:40",
-      "text": "BOOM 🇪🇺 🚨 The draft agenda for the TCMV's December 15 meeting is out, and Tesla Assisted Driving is on it with a possible vote 🔥 Item 4 covers a draft decision that would let the Netherlands grant one approval for all 27 EU countries. It's scheduled for 10:40 to 11:10 a.m."
+      "text": "BOOM \ud83c\uddea\ud83c\uddfa \ud83d\udea8 The draft agenda for the TCMV's December 15 meeting is out, and Tesla Assisted Driving is on it with a possible vote \ud83d\udd25 Item 4 covers a draft decision that would let the Netherlands grant one approval for all 27 EU countries. It's scheduled for 10:40 to 11:10 a.m."
     },
     "sources": [
       {
@@ -45,6 +45,97 @@
     ]
   },
   "items": [
+    {
+      "id": "agm-2026-robotaxi-update",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-03",
+      "title": "Tesla shareholder meeting: 1,000+ Cybercabs in Texas, 10 million autonomous miles, next up Las Vegas, Jacksonville and Phoenix",
+      "summary": "Tesla's official account posted the Robotaxi update from its 3 Dec 2026 annual shareholder meeting: over 1,000 Cybercabs in Texas, over 10 million autonomous miles for the whole fleet, Robotaxi live in 8 cities (Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando) and Las Vegas, Jacksonville and Phoenix coming next. These are Tesla's own figures. No launch dates were given for the three next cities, and Tesla did not say whether they start with Model Ys, Cybercabs or both. Our Texas DMV count (1,224 Cybercabs, 1,958 vehicles total) is registrations, not cars giving rides.",
+      "sources": [
+        {
+          "label": "Tesla on X: Robotaxi update (3 Dec 2026)",
+          "url": "https://x.com/Tesla/status/2128604219531989330",
+          "primary": true
+        },
+        {
+          "label": "Tesla on X: 2026 Annual Shareholder Meeting stream",
+          "url": "https://x.com/Tesla/status/2128595112259445027",
+          "primary": true
+        },
+        {
+          "label": "TeslaNorth: Tesla reaffirms its next three Robotaxi cities",
+          "url": "https://teslanorth.com/2026/12/03/tesla-robotaxi-next-three-cities-shareholder-meeting/"
+        },
+        {
+          "label": "Drive Tesla Canada: Las Vegas, Jacksonville and Phoenix remain next",
+          "url": "https://driveteslacanada.ca/news/tesla-robotaxi-expansion-las-vegas-jacksonville-phoenix/"
+        }
+      ],
+      "link": "/#launches"
+    },
+    {
+      "id": "agm-2026-cybercab-sales-musk",
+      "kind": "rumour",
+      "status": "Pending",
+      "date": "2026-12-03",
+      "title": "Musk at the shareholder meeting: a few Cybercabs sold in December, volume sales in 2027, no date for owner fleets",
+      "summary": "These are Elon Musk's spoken statements at the meeting, not launches. Per the TeslaNorth write-up of the replay, he said Tesla plans to sell a few Cybercabs in December and expects to scale sales sometime in 2027, that rescue software for owners to free a stuck Cybercab is still unfinished (Electrek reports he said it would land 'in a week or two'), and that he floated an owner network 'like Uber and Airbnb' with no date. He also said Tesla's new Cybercab manufacturing method could reach one vehicle every 10 seconds, maybe 5 (a stated goal, not a measured rate), and that Tesla is not aware of any Robotaxi injuries so far. Nothing here is live yet.",
+      "sources": [
+        {
+          "label": "TeslaNorth: shareholder meeting transcript and guide",
+          "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/"
+        },
+        {
+          "label": "CNBC: Musk warns of Cybercab risk, 'taxi life is a hard life'",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html"
+        },
+        {
+          "label": "Electrek: Cybercab sales, MKBHD bet and remote driving",
+          "url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/"
+        },
+        {
+          "label": "Tesla on X: 2026 Annual Shareholder Meeting stream (primary video)",
+          "url": "https://x.com/Tesla/status/2128595112259445027",
+          "primary": true
+        }
+      ],
+      "link": "/#fleet"
+    },
+    {
+      "id": "agm-2026-fsd-claims",
+      "kind": "rumour",
+      "status": "Pending",
+      "date": "2026-12-03",
+      "title": "Shareholder meeting FSD claims: 1.7 million paid customers, EU and China approval hoped for this month, unsupervised everywhere in 2027",
+      "summary": "Tesla's official account said 1.7 million customers have paid for or subscribe to FSD (Supervised) and claimed v15 brings a 25x better critical intervention rate (Tesla's own figure, not independently measured). It also said FSD is available in 25% of European countries. Musk said he hopes for EU-wide and China approval this month and that he is '99% confident' unsupervised FSD will work everywhere on Earth in 2027, with government approvals as the only limit (CNBC). Those are hopes and targets, not approvals. The EU committee agenda lists a possible vote on 15 December.",
+      "sources": [
+        {
+          "label": "Tesla on X: 1.7 million FSD customers",
+          "url": "https://x.com/Tesla/status/2128603463282294943",
+          "primary": true
+        },
+        {
+          "label": "Tesla on X: v15 critical intervention claim",
+          "url": "https://x.com/Tesla/status/2128603802756587776",
+          "primary": true
+        },
+        {
+          "label": "Tesla on X: FSD in 25% of European countries",
+          "url": "https://x.com/Tesla/status/2128603889348030790",
+          "primary": true
+        },
+        {
+          "label": "CNBC: Musk '99% confident' on unsupervised FSD next year",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html"
+        },
+        {
+          "label": "Shareholder meeting transcript (stockanalysis.com)",
+          "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
+        }
+      ],
+      "link": "/fsd"
+    },
     {
       "id": "austin-highway-ops-dec2026",
       "kind": "rumour",
@@ -676,7 +767,7 @@
     },
     {
       "id": "T1Id2aas5wI",
-      "title": "World’s first public Tesla Cybercab ride (no steering wheel)",
+      "title": "World\u2019s first public Tesla Cybercab ride (no steering wheel)",
       "author": "Sawyer Merritt",
       "authorUrl": "https://www.youtube.com/@realsawyermerritt",
       "published": "2026-09-03",

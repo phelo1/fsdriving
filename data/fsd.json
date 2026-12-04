@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-27",
+ "checkedAt": "2026-12-04",
  "about": "No version numbers, build strings, or dates were invented. Every version entry has a verified date and a clickable source URL. Where a figure is Tesla marketing, a roadmap claim, or only reported by a tracker, it is labeled as such.",
  "releases": [
   {
@@ -323,6 +323,65 @@
     "https://www.teslarati.com/tesla-semi-fsd-self-driving/",
     "https://www.cnbc.com/2026/09/24/tesla-aims-to-scale-semi-truck-production-with-nevada-factory-opening.html"
    ]
+  },
+  {
+   "v": "1.7M paid FSD customers",
+   "fw": null,
+   "date": "2026-12-03",
+   "tracks": [
+    "hw4"
+   ],
+   "kind": "event",
+   "fleet": "All markets (Tesla figure)",
+   "text": "Tesla's official account at the 3 Dec 2026 shareholder meeting: 1.7 million customers have paid for or subscribe to FSD (Supervised), and 3/4 of buyers in North America opt in at purchase. Tesla also posted that FSD is available in 25% of European countries. Company figures.",
+   "src": [
+    "https://x.com/Tesla/status/2128603463282294943",
+    "https://x.com/Tesla/status/2128603889348030790"
+   ]
+  },
+  {
+   "v": "v15 intervention claim",
+   "fw": null,
+   "date": "2026-12-03",
+   "tracks": [
+    "hw4"
+   ],
+   "kind": "event",
+   "fleet": "v15, HW4",
+   "text": "Tesla says v15 brings a 25x improved critical intervention rate, better hazard detection and improved ride comfort, and calls it the same tech powering Cybercabs in the Robotaxi fleet. A Tesla claim, not independently measured.",
+   "src": [
+    "https://x.com/Tesla/status/2128603802756587776"
+   ]
+  },
+  {
+   "v": "EU and China approval",
+   "fw": null,
+   "date": "2026-12-03",
+   "tracks": [
+    "hw4"
+   ],
+   "kind": "planned",
+   "fleet": "EU, China",
+   "text": "Musk at the shareholder meeting: hopes for EU-wide and China approval for FSD this month. A hope, not an approval. The EU committee agenda lists a possible vote on 15 Dec 2026.",
+   "src": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/",
+    "https://x.com/Tesla/status/2128595112259445027"
+   ]
+  },
+  {
+   "v": "Unsupervised worldwide",
+   "fw": null,
+   "date": "2026-12-03",
+   "tracks": [
+    "hw4"
+   ],
+   "kind": "planned",
+   "fleet": "Worldwide",
+   "text": "Musk: '99% confident' unsupervised FSD will work everywhere on Earth in 2027, with only government approvals as a limit. A stated prediction, not a release or a schedule.",
+   "src": [
+    "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+    "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/"
+   ]
   }
  ],
  "research": {
@@ -483,7 +542,7 @@
     "CTA on the marketing page is to schedule a demo drive."
    ],
    "safety_report_methodology_highlights": {
-    "collision_definition": "Tesla records collision events in accordance with 49 C.F.R. § 563.5: a crash or physical occurrence that deploys a non-reversible deployable restraint, or a Delta-V of 8 km/h or more within 150 milliseconds.",
+    "collision_definition": "Tesla records collision events in accordance with 49 C.F.R. \u00a7 563.5: a crash or physical occurrence that deploys a non-reversible deployable restraint, or a Delta-V of 8 km/h or more within 150 milliseconds.",
     "major_vs_minor": "Major collisions are deployment (airbag or other non-reversible pyrotechnic restraint) events. Minor collisions are non-deployment events that still meet the Delta-V threshold.",
     "engagement_rule": "If FSD (Supervised) was active at any point within five seconds leading up to a collision, Tesla counts it as an FSD-engaged collision.",
     "fault": "Tesla does not attribute fault in the reported data.",
@@ -815,7 +874,7 @@
       "as_of_this_check": "No public retrofit price, start date, locations, or sign-up process was found in the official or major secondary sources checked in late November 2026."
      },
      "ai5_context": {
-      "note": "On 22 Nov 2026 Musk replied that AI5 is going to Optimus and 'Cars will remain at AI4. That’s enough to solve superhuman driving.' That statement is about future car computers staying on AI4, not a new HW3 retrofit timeline.",
+      "note": "On 22 Nov 2026 Musk replied that AI5 is going to Optimus and 'Cars will remain at AI4. That\u2019s enough to solve superhuman driving.' That statement is about future car computers staying on AI4, not a new HW3 retrofit timeline.",
       "url": "https://x.com/elonmusk/status/2124475458150334900",
       "created_at_utc": "2026-11-22T12:09:54.000Z",
       "created_at_riyadh": "2026-11-22T15:09:54+03:00"
