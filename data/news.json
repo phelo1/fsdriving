@@ -61,6 +61,39 @@
   },
   "items": [
     {
+      "id": "china-tad-ota-dec2026",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-04",
+      "title": "Tesla China starts a Tesla Assisted Driving software rollout",
+      "summary": "Tesla China's official support page, updated 4 Dec 2026, says eligible Model 3, Model Y, Model S and Model X production windows can now get the Tesla Assisted Driving package (特斯拉辅助驾驶套件). After the car is delivered and the package is purchased, Tesla says activation preparation should take about 2 to 6 weeks, and may take longer. Tesla's China website lists the package at 64,000 yuan. A Tesla China software-update notice the same day, reported by CnEVPost and CarNewsChina and matching a WeChat post circulated on X, says versions 2026.26.300.12 and 2026.14.300.5 have started rolling out in batches, with Tesla Assisted Driving as the main upgrade. Tesla describes this as a Level 2 combined driver-assistance system under GB/T 40429-2021, not higher-level autonomous driving. Drivers must stay alert, keep both hands on the wheel, watch the road and be ready to take over. The current version cannot go through expressway toll stations. This is Tesla's China product name, not an unsupervised FSD launch, and not every car qualifies. Tesla has not posted a separate government approval document; CnEVPost notes it is still unclear whether a formal regulatory approval has been published. An owner video posted with the report shows a car in China being offered 2026.26.300.12 and asked to join Wi-Fi to download it, which is consistent with a batch rollout starting, not proof that the feature is already active on every eligible car.",
+      "sources": [
+        {
+          "label": "Tesla China: Tesla Assisted Driving support page (updated 4 Dec 2026)",
+          "url": "https://www.tesla.cn/support/tesla-assisted-driving",
+          "primary": true
+        },
+        {
+          "label": "Tesla China: Model Y design page (package priced at 64,000 yuan)",
+          "url": "https://www.tesla.cn/modely/design",
+          "primary": true
+        },
+        {
+          "label": "CnEVPost: Tesla updates China driver-assistance options and starts a software rollout",
+          "url": "https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/"
+        },
+        {
+          "label": "CarNewsChina: Tesla starts pushing FSD-based driver assistance in China",
+          "url": "https://carnewschina.com/2026/12/04/tesla-starts-pushing-its-fsd-based-driver-assistance-to-owners-in-china-pulls-eap-from-its-website/"
+        },
+        {
+          "label": "JacksonS (@shrmodelx) on X: Tesla China WeChat update notice and owner-car video",
+          "url": "https://x.com/shrmodelx/status/2128791365417078981"
+        }
+      ],
+      "link": "/fsd"
+    },
+    {
       "id": "france-tad-vote-dec2026",
       "kind": "confirmed",
       "status": "Confirmed",
@@ -156,7 +189,7 @@
       "status": "Pending",
       "date": "2026-12-03",
       "title": "Shareholder meeting FSD claims: 1.7 million paid customers, EU and China approval hoped for this month, unsupervised everywhere in 2027",
-      "summary": "Tesla's official account said 1.7 million customers have paid for or subscribe to FSD (Supervised) and claimed v15 brings a 25x better critical intervention rate (Tesla's own figure, not independently measured). It also said FSD is available in 25% of European countries. Musk said he hopes for EU-wide and China approval this month and that he is '99% confident' unsupervised FSD will work everywhere on Earth in 2027, with government approvals as the only limit (CNBC). Those are hopes and targets, not approvals. The EU committee agenda lists a possible vote on 15 December. On 4 Dec 2026, French transport minister Philippe Tabarot said France will vote in favour; the vote itself has not happened.",
+      "summary": "Tesla's official account said 1.7 million customers have paid for or subscribe to FSD (Supervised) and claimed v15 brings a 25x better critical intervention rate (Tesla's own figure, not independently measured). It also said FSD is available in 25% of European countries. Musk said he hopes for EU-wide and China approval this month and that he is '99% confident' unsupervised FSD will work everywhere on Earth in 2027, with government approvals as the only limit (CNBC). Those are hopes and targets, not approvals. The EU committee agenda lists a possible vote on 15 December. On 4 Dec 2026, French transport minister Philippe Tabarot said France will vote in favour; the vote itself has not happened. The same day, Tesla China began a Tesla Assisted Driving software rollout for listed eligible models.",
       "sources": [
         {
           "label": "Tesla on X: 1.7 million FSD customers",
@@ -184,6 +217,11 @@
         {
           "label": "Philippe Tabarot on X, 4 Dec 2026 (French transport minister)",
           "url": "https://x.com/PhilippeTabarot/status/2128806633266413803",
+          "primary": true
+        },
+        {
+          "label": "Tesla China: Tesla Assisted Driving support page (updated 4 Dec 2026)",
+          "url": "https://www.tesla.cn/support/tesla-assisted-driving",
           "primary": true
         }
       ],
@@ -473,11 +511,16 @@
       "status": "Rumour",
       "date": "2026-11-17",
       "title": "Musk's China trip revives hopes for a full FSD roll-out there",
-      "summary": "Musk said 'I will be in China', and some owners online urged him to push for full FSD in the country. No approval or roll-out has been announced; this is hope, not news.",
+      "summary": "Musk said 'I will be in China', and some owners online urged him to push for full FSD in the country. At the time, no approval or roll-out had been announced. On 4 Dec 2026, Tesla China began a Tesla Assisted Driving software rollout for listed eligible models (see the 4 Dec item).",
       "sources": [
         {
           "label": "CnEVPost",
           "url": "https://cnevpost.com/2026/11/17/elon-musk-visit-china-renewing-hopes-fsd/",
+          "primary": true
+        },
+        {
+          "label": "Tesla China: Tesla Assisted Driving support page (updated 4 Dec 2026)",
+          "url": "https://www.tesla.cn/support/tesla-assisted-driving",
           "primary": true
         }
       ]

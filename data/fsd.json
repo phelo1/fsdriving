@@ -3,6 +3,23 @@
   "about": "No version numbers, build strings, or dates were invented. Every version entry has a verified date and a clickable source URL. Where a figure is Tesla marketing, a roadmap claim, or only reported by a tracker, it is labeled as such.",
   "releases": [
     {
+      "v": "Tesla Assisted Driving China OTA",
+      "fw": "2026.26.300.12 / 2026.14.300.5",
+      "date": "2026-12-04",
+      "tracks": [
+        "hw4"
+      ],
+      "kind": "event",
+      "fleet": "China, eligible models",
+      "text": "Tesla China's support page, updated 4 Dec 2026, lists eligible Model 3, Model Y, Model S and Model X production windows for the Tesla Assisted Driving package (特斯拉辅助驾驶套件), priced at 64,000 yuan on tesla.cn. After delivery and purchase, Tesla says activation preparation should take about 2 to 6 weeks. A Tesla China update notice the same day says software 2026.26.300.12 and 2026.14.300.5 have started rolling out in batches, with Tesla Assisted Driving as the main upgrade. Tesla classifies it as Level 2 driver assistance under GB/T 40429-2021, not autonomous driving. Drivers must keep both hands on the wheel and be ready to take over. The current version cannot go through expressway toll stations. This is Tesla's China product name, not an unsupervised FSD launch.",
+      "src": [
+        "https://www.tesla.cn/support/tesla-assisted-driving",
+        "https://www.tesla.cn/modely/design",
+        "https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/",
+        "https://carnewschina.com/2026/12/04/tesla-starts-pushing-its-fsd-based-driver-assistance-to-owners-in-china-pulls-eap-from-its-website/"
+      ]
+    },
+    {
       "v": "15.0.1",
       "fw": "2026.38.6.11",
       "date": "2026-11-21",
@@ -362,11 +379,12 @@
       ],
       "kind": "planned",
       "fleet": "EU, China",
-      "text": "Musk at the shareholder meeting: hopes for EU-wide and China approval for FSD this month. A hope, not an approval. The EU committee agenda lists a possible vote on 15 Dec 2026. On 4 Dec 2026, French transport minister Philippe Tabarot said France will vote in favour at that meeting. The vote itself has not happened.",
+      "text": "Musk at the shareholder meeting: hopes for EU-wide and China approval for FSD this month. A hope, not an approval. The EU committee agenda lists a possible vote on 15 Dec 2026. On 4 Dec 2026, French transport minister Philippe Tabarot said France will vote in favour at that meeting. The EU vote itself has not happened. The same day, Tesla China began a Tesla Assisted Driving software rollout for listed eligible models (see the 4 Dec China item).",
       "src": [
         "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/",
         "https://x.com/Tesla/status/2128595112259445027",
-        "https://x.com/PhilippeTabarot/status/2128806633266413803"
+        "https://x.com/PhilippeTabarot/status/2128806633266413803",
+        "https://www.tesla.cn/support/tesla-assisted-driving"
       ]
     },
     {
