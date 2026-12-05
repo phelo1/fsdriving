@@ -1,11 +1,11 @@
 {
  "source": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs",
- "checkedAt": "2026-12-04T08:53:25+03:00",
- "totalJobs": 340,
+ "checkedAt": "2026-12-05T08:52:21+03:00",
+ "totalJobs": 333,
  "skippedRemoteOrCatchAll": 4,
  "metros": {
   "bay-area": {
-   "count": 249,
+   "count": 242,
    "firstPublished": "2025-01-23",
    "examples": [
     {
@@ -72,40 +72,6 @@
     }
    ]
   },
-  "london": {
-   "count": 22,
-   "firstPublished": "2026-02-05",
-   "examples": [
-    {
-     "id": 8413086,
-     "title": "Program Manager, Regulatory Reporting",
-     "location": "London, UK",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8413086",
-     "firstPublished": "2026-12-03"
-    },
-    {
-     "id": 8381008,
-     "title": "Construction Project Specialist, Europe",
-     "location": "London, United Kingdom, UK",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8381008",
-     "firstPublished": "2026-11-18"
-    },
-    {
-     "id": 8375524,
-     "title": "Vehicle Outbound Logistics Manager, UK",
-     "location": "London, United Kingdom",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8375524",
-     "firstPublished": "2026-11-13"
-    },
-    {
-     "id": 8348309,
-     "title": "Utilities Specialist, Europe",
-     "location": "London, United Kingdom, UK",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8348309",
-     "firstPublished": "2026-11-10"
-    }
-   ]
-  },
   "phoenix": {
    "count": 11,
    "firstPublished": "2026-06-26",
@@ -137,6 +103,40 @@
      "location": "Tempe, AZ, USA",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8346963",
      "firstPublished": "2026-11-08"
+    }
+   ]
+  },
+  "london": {
+   "count": 21,
+   "firstPublished": "2026-02-05",
+   "examples": [
+    {
+     "id": 8413086,
+     "title": "Program Manager, Regulatory Reporting",
+     "location": "London, UK",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8413086",
+     "firstPublished": "2026-12-03"
+    },
+    {
+     "id": 8381008,
+     "title": "Construction Project Specialist, Europe",
+     "location": "London, United Kingdom, UK",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8381008",
+     "firstPublished": "2026-11-18"
+    },
+    {
+     "id": 8375524,
+     "title": "Vehicle Outbound Logistics Manager, UK",
+     "location": "London, United Kingdom",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8375524",
+     "firstPublished": "2026-11-13"
+    },
+    {
+     "id": 8348309,
+     "title": "Utilities Specialist, Europe",
+     "location": "London, United Kingdom, UK",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8348309",
+     "firstPublished": "2026-11-10"
     }
    ]
   },
@@ -243,9 +243,16 @@
    ]
   },
   "madrid": {
-   "count": 2,
+   "count": 3,
    "firstPublished": "2026-10-20",
    "examples": [
+    {
+     "id": 8327904,
+     "title": "Market Operations Lead- Spain",
+     "location": "Madrid, Spain",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8327904",
+     "firstPublished": "2026-11-03"
+    },
     {
      "id": 8104309,
      "title": "Emergency Services Liaison, Spain",
@@ -331,8 +338,8 @@
    ]
   },
   "tokyo": {
-   "count": 7,
-   "firstPublished": "2026-08-10",
+   "count": 6,
+   "firstPublished": "2026-11-09",
    "examples": [
     {
      "id": 8353955,
