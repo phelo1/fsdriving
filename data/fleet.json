@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-05T05:52:21Z",
+ "checkedAt": "2026-12-06T05:50:24Z",
  "about": "Automated vehicles registered to each operator on the Texas DMV automated motor vehicle list. Registered, not necessarily on the road at the same time.",
  "sources": {
   "txdmv": {
@@ -27,7 +27,7 @@
     "Cybercab": 1224,
     "Model Y": 734
    },
-   "txdmvModelsAt": "2026-12-05T05:52:21Z",
+   "txdmvModelsAt": "2026-12-06T05:50:24Z",
    "cybercabVin": {
     "highestSerial": 5369,
     "lowestSerial": 1291,
@@ -340,7 +340,7 @@
       "src": "tracker"
      },
      {
-      "t": "2026-12-05T05:52:21Z",
+      "t": "2026-12-06T05:50:24Z",
       "highestSerial": 5369,
       "registeredCount": 1224,
       "registrationRatePct": 22.8,
@@ -387,9 +387,9 @@
    "av": "AV8313426653583",
    "grantedAt": "2026-05-14T20:25:27.417266+00:00",
    "txdmvTotal": 1958,
-   "txdmvAt": "2026-12-05T05:52:21Z",
+   "txdmvAt": "2026-12-06T05:50:24Z",
    "trackerTotal": 1958,
-   "trackerCheckedAt": "2026-12-05T05:51:50.982Z",
+   "trackerCheckedAt": "2026-12-06T05:50:19.618Z",
    "models": {
     "Cybercab": 1224,
     "Model Y": 734
@@ -616,7 +616,7 @@
      "src": "tracker"
     },
     {
-     "t": "2026-12-05T05:52:21Z",
+     "t": "2026-12-06T05:50:24Z",
      "n": 1958,
      "src": "txdmv"
     }
@@ -628,9 +628,9 @@
    "av": "AV8712526941758",
    "grantedAt": "2026-05-05T21:48:01.185924+00:00",
    "txdmvTotal": 1530,
-   "txdmvAt": "2026-12-05T05:52:21Z",
+   "txdmvAt": "2026-12-06T05:50:24Z",
    "trackerTotal": 1530,
-   "trackerCheckedAt": "2026-12-05T05:52:50.626Z",
+   "trackerCheckedAt": "2026-12-06T05:51:13.452Z",
    "models": {
     "RT": 638,
     "I-PACE": 892
@@ -812,7 +812,7 @@
      "src": "tracker"
     },
     {
-     "t": "2026-12-05T05:52:21Z",
+     "t": "2026-12-06T05:50:24Z",
      "n": 1530,
      "src": "txdmv"
     }
