@@ -489,9 +489,9 @@
       "live_stats_observed": [
         {
           "page": "https://www.tesla.com/fsd",
-          "observed_at": "2026-11-27T01:18:00+03:00",
-          "miles_driven": 18096033941,
-          "miles_driven_label": "18,096,033,941",
+          "observed_at": "2026-12-06T20:55:50+03:00",
+          "miles_driven": 18540333768,
+          "miles_driven_label": "18,540,333,768",
           "safety_headline": "7x Safer Than a Human Driver When FSD (Supervised) Is Engaged",
           "countries": 19,
           "countries_label": "19 Countries And Counting",
@@ -499,11 +499,11 @@
         },
         {
           "page": "https://www.tesla.com/fsd/safety",
-          "observed_at": "2026-11-27T01:20:00+03:00",
-          "miles_driven": 18096045074,
-          "miles_driven_label": "18,096,045,074",
-          "city_miles_driven": 7204263921,
-          "city_miles_driven_label": "7,204,263,921",
+          "observed_at": "2026-12-06T20:55:55+03:00",
+          "miles_driven": 18540336162,
+          "miles_driven_label": "18,540,336,162",
+          "city_miles_driven": 7386019366,
+          "city_miles_driven_label": "7,386,019,366",
           "safety_multiples_vs_estimated_us_average": {
             "fewer_major_collisions": "9x",
             "fewer_minor_collisions": "7x",
@@ -517,7 +517,7 @@
             "nhtsa_context": "NHTSA reported 40,900+ fatalities and 2,400,000+ injuries on US roads in 2023.",
             "footnote": "Injury and fatality estimates extrapolate current FSD (Supervised) collision reductions to 2024 total U.S. vehicle miles traveled and injury/fatality data and assume that fewer collisions reduce injuries and fatalities. These are Tesla extrapolations, not independently audited counts."
           },
-          "notes": "The two miles counters differed by about 11,133 miles between the two page fetches a couple of minutes apart, which is consistent with a live incrementing counter. A 'Miles Driven Before a Collision' chart is on the safety page, but the exact miles-per-collision numbers did not appear in the extracted text, so they are not recorded here. A human-error comparison chart (drunk driving, seatbelts, speeding, distracted driving) also did not parse reliably, so those percentages are omitted rather than guessed."
+          "notes": "Both miles counters are computed by Tesla's page script from a dated anchor (16,485,475,664 total and 6,545,394,617 city miles at 22 Oct 2026 08:14 UTC) plus a fixed pace (22/42 and 9/42 miles a millisecond, about 45.3M and 18.5M miles a day), so they are Tesla estimates, refreshed daily by tools/miles_data.py. A 'Miles Driven Before a Collision' chart is on the safety page, but the exact miles-per-collision numbers did not appear in the extracted text, so they are not recorded here. A human-error comparison chart (drunk driving, seatbelts, speeding, distracted driving) also did not parse reliably, so those percentages are omitted rather than guessed."
         }
       ],
       "approved_markets_listed_on_safety_page": [

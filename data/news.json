@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-06",
   "about": "Hand-checked Tesla FSD, Robotaxi and Cybercab news. Every item links to its source. Status labels: Confirmed (happened, on the record), Pending (scheduled or officially planned, not done), Rumour (reported or hoped for, not confirmed), Debunked (claim shown false by the sources), Under review (disputed or under investigation).",
   "lead": {
     "id": "eu-tcmv-dec15",
@@ -60,6 +60,43 @@
     ]
   },
   "items": [
+    {
+      "id": "robotaxi-11m-miles-dec2026",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-06",
+      "title": "Tesla's Robotaxi counter passes 11 million miles (Tesla estimate, not a new measured total)",
+      "summary": "Tesla's \"Miles Driven Autonomously\" counter on tesla.com/robotaxi and tesla.com/robotaxi/safety is past 11 million. Our own reading on 6 Dec 2026 at 20:55 Asia/Riyadh (GMT+3) was 11,077,221. The number is not a live feed: Tesla's page script starts from a dated anchor and adds a fixed pace, and the Robotaxi Safety Report says the live mileage counter \"estimates miles driven at the fleet's current pace\". The current anchor, first archived on Wayback Machine at 2 Dec 20:38 UTC, is 10,159,095 miles at 2 Dec 2026 11:00 PT, plus 0.0026866 miles a millisecond (about 232,122 miles a day). That replaced an earlier anchor of the 18 Oct measured total (3,112,541 miles) plus 0.0009221 miles a millisecond (about 80k a day, matching the last measured week). Tesla's measured Safety Report still stops at 3.11 million miles as of 18 Oct 2026. Official Tesla posts so far only claim \"over 10 million\" (@robotaxi on 2 Dec, @Tesla on 3 Dec). The 11 million figure is the counter estimate, not a new Tesla statement and not a new measured Safety Report.",
+      "sources": [
+        {
+          "label": "tesla.com/robotaxi (Miles Driven Autonomously counter)",
+          "url": "https://www.tesla.com/robotaxi",
+          "primary": true
+        },
+        {
+          "label": "tesla.com/robotaxi/safety (Vehicle Safety Report; counter + \"estimates miles driven at the fleet's current pace\")",
+          "url": "https://www.tesla.com/robotaxi/safety",
+          "primary": true
+        },
+        {
+          "label": "@robotaxi on X: Over 10 million autonomous miles (2 Dec 2026)",
+          "url": "https://x.com/robotaxi/status/2128215858518671511"
+        },
+        {
+          "label": "@Tesla on X: entire fleet over 10 million autonomous miles (3 Dec 2026)",
+          "url": "https://x.com/Tesla/status/2128604219531989330"
+        },
+        {
+          "label": "@TheRealBagi on X: chart of the counter (screenshot of tesla.com/robotaxi, 5 Dec)",
+          "url": "https://x.com/TheRealBagi/status/2129401795621572846"
+        },
+        {
+          "label": "@TSLAFanMtl / James Cat on X: 20%/week growth and 1M miles per hour claim",
+          "url": "https://x.com/TSLAFanMtl/status/2129624922502664574"
+        }
+      ],
+      "link": "/#miles"
+    },
     {
       "id": "china-tad-ota-dec2026",
       "kind": "confirmed",

@@ -13,6 +13,8 @@ if [ -n "${DISPLAY:-}" ]; then timeout 900 python3 tools/scrape.py
 else timeout 900 xvfb-run -a python3 tools/scrape.py; fi
 timeout 120 python3 tools/waymo_jobs.py || echo "waymo_jobs failed, keeping last good data/waymo-jobs.json"
 timeout 120 python3 tools/fleet_data.py || echo "fleet_data failed, keeping last good data/fleet.json"
+if [ -n "${DISPLAY:-}" ]; then timeout 180 python3 tools/miles_data.py || echo "miles_data failed, keeping last good data/miles.json"
+else timeout 180 xvfb-run -a python3 tools/miles_data.py || echo "miles_data failed, keeping last good data/miles.json"; fi
 python3 tools/history.py
 python3 tools/geocode.py
 node build.mjs

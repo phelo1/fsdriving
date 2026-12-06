@@ -444,6 +444,16 @@ Update checklist (weekly, and right after big events):
 - Rendered by `fpHtml()` as two flex bars on one shared scale, with city-list tooltips (hover, tap, focus) and an in-card caption (Bay Area safety driver, DFW as one metro, Waymo's international count, Moove note, checked dates).
 - Check: `python3 tools/vs_bars_shot.py <url> shots` (counts, clipping, tooltips, overflow; writes shots/desktop-vs-bars.png and shots/mobile-vs-bars.png).
 
+
+## Robotaxi autonomous miles (added 6 Dec 2026, #miles on /)
+- Data: `data/miles.json` (measured weekly series + Tesla counter anchors + our readings + Tesla statements + third-party counter readings). Every point has a source URL and a kind. Never interpolate or invent.
+- What it is: Tesla's "Miles Driven Autonomously" on https://www.tesla.com/robotaxi and https://www.tesla.com/robotaxi/safety. It is the Robotaxi fleet only (no safety monitor in the car), not FSD (Supervised) owner miles on tesla.com/fsd.
+- How the counter works: not a live feed. Tesla's page script starts from `robotaxiMilesStart` at `robotaxiStartEpochTime` and adds `robotaxiMilesPerMillisecond` (DWP-22979). The safety page says the live mileage counter "estimates miles driven at the fleet's current pace". Growth only shows up when Tesla moves the anchor; between anchors the number is a straight line by construction. The page recomputes Tesla's formula in the browser so the big number keeps ticking.
+- Measured series: the weekly cumulative totals embedded as `react-data-tesla_robotaxi_graph_2` on the safety page (currently "As of October 18, 2026"). City breakdown and dark/rain/rush-hour stats come from the same blob.
+- Refresh: `tools/miles_data.py` (headed Chrome, same pattern as the careers scrape). Called from `tools/refresh.sh` after `fleet_data.py`. Opens robotaxi, robotaxi/safety, fsd and fsd/safety; appends a new counter observation; records a new anchor only when Tesla's script constants change; refreshes the measured series; also updates `official_tesla_fsd_site.live_stats_observed` in `data/fsd.json` (checklist item 6 on /fsd).
+- Chart: `milesHtml()` in build.mjs + `src/miles.js` (vanilla D3; reuses `.fltip` / `.flwrap` styles, miles-specific classes use the `mi` prefix). Gold #f5c542 for the counter estimate, red for measured, emerald for the optional derived projection. Tooltips on desktop hover and mobile tap. Range (All 2026 / Since Sep), linear/log, and optional "if X%/wk holds" projection, clearly labelled derived.
+- Check: `python3 tools/miles_shot.py <base> shots` (status, counter ticking, overflow at 1440 and 390, tooltips, projection toggle; writes shots/miles-desktop.png and shots/miles-mobile.png).
+
 ## Economics page (/economics)
 - Built by `tools/economics_page.mjs` from `data/economics.json` (hand-checked facts) and `data/fleet.json` (refreshed daily by `tools/fleet_data.py`). The fleet baseline, growth rates and every KPI update automatically on each daily rebuild.
 - Tracked facts (update by hand, keep the source URL and date): `tsla` (close, market cap, shares outstanding from the latest 10-Q cover page), `throughput` (Waymo paid rides per week from Alphabet earnings), `benchmarks` (fare studies and receipt medians with city, window, takeaway, source).

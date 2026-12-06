@@ -238,11 +238,45 @@ const fc = (() => {
     }
   };
 })();
+// Robotaxi autonomous miles (data/miles.json, refreshed by tools/miles_data.py). Only real dated points are plotted;
+// rates are computed between real points; the projection is derived in the browser and labelled as such.
+const milesSrc = rd('data/miles.json');
+const mi = (() => {
+  const D = 864e5, PT = s => Date.parse(s + 'T00:00:00-05:00'); // week ends Sunday 23:59:59 Central time (Tesla's own anchor note)
+  const wk = milesSrc.measured.weeks.map(w => ({ t: w.cum === 0 ? PT(w.weekStart) : PT(w.weekStart) + 7 * D - 1000, n: w.cum, ws: w.weekStart }));
+  const lastM = wk[wk.length - 1], prevM = wk[wk.length - 2];
+  const A = milesSrc.counter.anchors.map(a => ({ t: Date.parse(a.at), n: a.miles, perDay: a.perMs * D, perMs: a.perMs, comment: a.comment, src: a.src, via: a.via, seen: a.firstSeen }));
+  const cur = A[A.length - 1];
+  // a re-base: how far a new anchor sits above where the previous anchor's own formula had reached (derived from Tesla's two formulas)
+  const rebase = A.slice(1).map((a, i) => { const pa = A[i], was = pa.n + (a.t - pa.t) * pa.perMs; return { t: a.t, from: was, to: a.n, jump: a.n - was, oldPerDay: pa.perDay, newPerDay: a.perDay, oldFrom: pa.t }; });
+  const obs = milesSrc.counter.observations.map(o => ({ t: Date.parse(o.t), n: o.miles }));
+  const latest = milesSrc.counter.latest;
+  // rates between real points
+  const rates = [];
+  for (let i = 1; i < wk.length; i++) rates.push({ t0: wk[i - 1].t, t1: wk[i].t, perDay: (wk[i].n - wk[i - 1].n) / ((wk[i].t - wk[i - 1].t) / D), kind: 'measured' });
+  let p = lastM; for (const a of A) { if (a.t > p.t + D) rates.push({ t0: p.t, t1: a.t, perDay: (a.n - p.n) / ((a.t - p.t) / D), kind: 'derived' }); p = a; }
+  rates.push({ t0: cur.t, t1: Math.max(Date.parse(latest.t), cur.t + D), perDay: cur.perDay, kind: 'pace' });
+  const lastWeekPerDay = (lastM.n - prevM.n) / ((lastM.t - prevM.t) / D), mid = lastM.t - 3.5 * D;
+  const paceWow = Math.pow(cur.perDay / lastWeekPerDay, 7 / ((cur.t - mid) / D)) - 1;
+  const cumWow = Math.pow(cur.n / lastM.n, 7 / ((cur.t - lastM.t) / D)) - 1;
+  const add = wk.slice(-9).map((w, i, a) => i ? w.n - a[i - 1].n : null).slice(1), xs = add.map((_, i) => i), ys = add.map(Math.log);
+  const mx = xs.reduce((s, v) => s + v, 0) / xs.length, my = ys.reduce((s, v) => s + v, 0) / ys.length;
+  const fit8 = Math.exp(xs.reduce((s, x, i) => s + (x - mx) * (ys[i] - my), 0) / xs.reduce((s, x) => s + (x - mx) ** 2, 0)) - 1;
+  const perHour = cur.perDay / 24, wksTo = g => Math.log(1e6 / perHour) / Math.log(1 + g);
+  const toDate = g => cur.t + wksTo(g) * 7 * D;
+  // 11M style milestones: the first time Tesla's counter formula crossed each whole million after the latest anchor
+  const crossings = []; for (let m = Math.ceil(cur.n / 1e6) * 1e6; m <= latest.miles; m += 1e6) crossings.push({ n: m, t: cur.t + (m - cur.n) / cur.perMs });
+  return { wk, A, obs, latest: { t: Date.parse(latest.t), n: latest.miles, iso: latest.t }, rates, statements: milesSrc.statements.filter(s => s.miles).map(s => ({ t: s.t ? Date.parse(s.t) : Date.parse(s.date + 'T12:00:00Z'), n: s.miles, label: s.label, src: s.src, pub: s.publisher, approx: !!s.approx })),
+    third: milesSrc.thirdParty.map(r => ({ t: Date.parse(r.t.length === 10 ? r.t + 'T12:00:00Z' : r.t), n: r.miles, label: r.label, src: r.src, pub: r.publisher })),
+    firstRides: Date.parse('2026-01-22T12:00:00Z'), crossings, rebase, lastM, lastWeekPerDay, paceWow, cumWow, fit8, perHour, cur,
+    claim: { g: 0.2, wks: wksTo(0.2), date: toDate(0.2) }, measuredG: { g: paceWow, wks: wksTo(paceWow), date: toDate(paceWow) },
+    url: milesSrc.counter.url, safetyUrl: milesSrc.measured.url, asOfLabel: milesSrc.measured.asOfLabel, checkedAt: milesSrc.checkedAt };
+})();
 const cvin = FT.cybercabVin ? { highestSerial: FT.cybercabVin.highestSerial, bucketSize: FT.cybercabVin.bucketSize, buckets: FT.cybercabVin.buckets } : null;
-const payload = { fleet: fleetChart, forecast: fc, cvin, footprint, S, hero, places, mapMeta, compare, curve, history, launches, avgLead, leadN: leadVals.length, trackingStart, last, prev, firstRun: runs.length <= 1, runs: runs.length, jobs, roles: content.roles };
+const payload = { miles: mi, fleet: fleetChart, forecast: fc, cvin, footprint, S, hero, places, mapMeta, compare, curve, history, launches, avgLead, leadN: leadVals.length, trackingStart, last, prev, firstRun: runs.length <= 1, runs: runs.length, jobs, roles: content.roles };
 
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
-const js = fs.readFileSync(path.join(root, 'src/map.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/app.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/cities.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/fleet.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/forecast.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/cybercab.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/hero.js'), 'utf8');
+const js = fs.readFileSync(path.join(root, 'src/map.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/app.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/cities.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/fleet.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/forecast.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/cybercab.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/miles.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'src/hero.js'), 'utf8');
 const desc = `Live Tesla Robotaxi tracker: ${S.live} live markets, ${S.soon} coming soon, ${S.sup} open Robotaxi supervisor roles in ${S.supCities} cities, plus FSD versions, competitors and fact-checked news. Every number sourced.`;
 const title = `${cfg.name} | Tesla Robotaxi, FSD & Autonomous Driving Tracker`;
 const ogImg = cfg.url.replace(/\/$/, '') + '/og.png?v=' + (last || '').slice(0, 10);
@@ -292,6 +326,8 @@ ${scoreHtml()}
 
 ${fleetHtml()}
 
+${milesHtml()}
+
 <section class="roles" id="curve"><div class="sec-h rv"><h2>Cities with Robotaxi supervisor ads, over time</h2><div class="filters cv-f" role="tablist" aria-label="Range"><button class="on" data-r="all">Full history</button><button data-r="recent">Last 100 days</button></div></div>
 <div class="filters cv-s" role="tablist" aria-label="Which roles"><button class="on" data-s="sup">Supervisor cities</button><button data-s="all">All Robotaxi role cities</button></div>
 <div class="tlwrap cvwrap"><svg id="cv" role="img" aria-label="Cumulative number of US cities where Tesla has posted Robotaxi Fleet Support Supervisor jobs, with Robotaxi launch dates"></svg><div class="tip" id="cvtip" hidden></div></div>
@@ -314,6 +350,7 @@ ${fleetHtml()}
 <h4>Time-lapse dates</h4><p>A live market appears in red on its first sourced hiring signal (when that predates launch) and turns green on launch day. A red pin appears on the earliest dated supervisor or fleet ad for any city in it (sourced X posts, news, archives or our own first sighting), or on the announcement date. Undated cities use the day this tracker started, ${esc(new Date(trackingStart).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }))}.</p>
 <h4>Supervisor cities over time</h4><p id="cvnote"></p>
 <h4>Lead times</h4><p>Hiring-to-launch gaps use the earliest fleet support or Robotaxi ops hiring signal we can date. Archives are incomplete, so these are minimum observed intervals, not original posting dates, and not forecasts. Autopilot test-driver hints are excluded.</p>
+<h4>Robotaxi miles</h4><p>The <a href="#miles">Robotaxi miles</a> chart shows Tesla's Robotaxi fleet autonomous miles (no safety monitor in the car), not FSD (Supervised) owner miles. Measured points come from the weekly cumulative series embedded on <a href="https://www.tesla.com/robotaxi/safety" target="_blank" rel="noopener">tesla.com/robotaxi/safety</a> (closed period, currently through ${esc(fmtDay(new Date(mi.lastM.t - 36e5 * 6).toISOString()))}). The "Miles Driven Autonomously" number on <a href="https://www.tesla.com/robotaxi" target="_blank" rel="noopener">tesla.com/robotaxi</a> is Tesla's estimate: the page script starts from a dated anchor and adds a fixed pace, and Tesla says the counter estimates miles driven at the fleet's current pace. Anchors are read from that script (and from Wayback Machine snapshots of it). Third-party readings of the counter are labelled. Rates are only computed between real dated points. The optional green projection compounds today's Tesla pace by a weekly growth rate you pick; it is derived, not a forecast. Refreshed by <code>tools/miles_data.py</code>.</p>
 <h4>Fleet growth</h4><p>Each point is a dated count of vehicles on an operator's Texas DMV automated motor vehicle list (public TxMCCS lookup). TxDMV shows only today's list, so the history comes from Texas AV Tracker, which snapshots the same list and logs every change; we add our own TxDMV reading on each daily check. The chart steps between real readings and never interpolates. Growth per week and doubling time come from a least-squares fit of ln(count) over all ${fl.T.length} Tesla readings (R&sup2; ${fl.r2.toFixed(2)}); the last-30-day figures compare the newest reading with the last reading at least 30 days earlier (${n0(fl.m30.from.n)} on ${esc(fmtDay(new Date(fl.m30.from.t).toISOString()))}). Registrations are statewide and include vehicles that are parked, charging or not yet in service. The model split is Texas AV Tracker's classification by VIN prefix. Waymo's US benchmark is the recall population in its latest NHTSA Part 573 report, which covers every Waymo vehicle able to drive without a driver.</p>
 <h4>Fleet forecast</h4><p>The <a href="#forecast">forecast chart</a> is a derived projection of the same Texas registration series, not an official Tesla forecast and not a national fleet count. Nothing is hardcoded: on every daily refresh we recompute the live growth rate from the latest readings and project to 31 Dec 2026, 30 Jun 2027 and 31 Dec 2027. The default model holds the trailing 30-day vehicles-per-day pace constant (the last reading at least 30 days earlier compared with today). Compound 30-day uses that same window's weekly growth rate, compounded. All-history compound uses the least-squares ln(count) fit already shown above, starting from today's registered count. Linear is the default because a multi-month exponential at the current rate is unlikely to hold. Switch the model to see the other projections. Past milestones show the last actual reading on or before that date, labelled Actual.</p>
 <h4>Tesla vs Waymo</h4><p>Waymo statuses come from waymo.com (checked ${esc(fmtDay(compare.checkedAt))}); Waymo hiring is metros named in its open job ads${compare.waymoJobs.total ? ` (${compare.waymoJobs.total} jobs)` : ''}. The two companies hire very differently, so hiring is a signal, not a like-for-like count.</p>
@@ -499,6 +536,37 @@ ${B ? `<div class="fk w" title="${esc(B.note)}"><b>${n(B.n)}</b><span>Waymo benc
 <div class="flwrap"><svg id="flsvg" role="img" aria-label="Step chart of Tesla Robotaxi vehicles registered in Texas, ${n(fl.T[0].n)} on ${esc(fmtDay(first))} to ${n(fl.end.n)} now, with Waymo's Texas registrations for comparison"></svg><div class="fltip" id="fltip" hidden></div></div>
 <div class="fllegend"><span><i class="t"></i>Tesla registered (TX)</span><span><i class="w"></i>Waymo registered (TX)</span><span><i class="f"></i>Exponential fit, ${pct(fl.wow)} a week</span></div>
 <p class="muted tlnote">Registered vehicles in Texas, not all on the road at the same time, and not a count of cars giving rides. Counts: <a href="${esc(FT.dmvUrl)}" target="_blank" rel="noopener">Texas DMV, Tesla Robotaxi LLC</a> and <a href="${esc(FW.dmvUrl)}" target="_blank" rel="noopener">Waymo LLC</a>, checked ${esc(fmtDay(fleetSrc.checkedAt))}; history: <a href="https://texasavtracker.com/tesla" target="_blank" rel="noopener">Texas AV Tracker</a> snapshots of the same list. <a href="#forecast">Fleet forecast</a> · <a href="#method">How we count</a></p>${forecastHtml()}${cvinHtml()}</section>`;
+}
+function milesHtml() {
+  const m = mi, n = v => Math.round(v).toLocaleString('en-US'), pct = v => (v * 100).toFixed(1).replace(/\.0$/, '') + '%';
+  const M = v => (v / 1e6).toFixed(2).replace(/0$/, '') + 'M', k = v => Math.round(v / 1000) + 'k';
+  const riy = t => new Date(t).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Riyadh' });
+  const mon = t => new Date(t).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+  const ptAnchor = new Date(m.cur.t).toLocaleString('en-US', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', timeZone: 'America/Los_Angeles' });
+  const asOf = fmtDay(new Date(m.lastM.t - 864e5).toISOString());
+  const rows = [
+    ...m.wk.map(w => ({ t: w.t, n: w.n, kind: 'Tesla-reported, measured', what: `Safety Report weekly total, week of ${fmtDay(w.ws)}`, src: m.safetyUrl, pub: 'tesla.com/robotaxi/safety (embedded chart data)' })),
+    ...m.statements.map(s => ({ t: s.t, n: s.n, kind: 'Tesla statement', what: s.label + (s.approx ? ' (approximate)' : ''), src: s.src, pub: s.pub })),
+    ...m.A.map(a => ({ t: a.t, n: a.n, kind: 'Tesla counter anchor', what: `Counter anchor in Tesla's page script ("${a.comment ? a.comment.replace(/^DWP-\d+:\s*/, '') : ''}"), then ${n(a.perDay)} miles a day added`, src: a.src || m.url, pub: a.via || 'tesla.com/robotaxi page script' })),
+    ...m.third.map(r => ({ t: r.t, n: r.n, kind: 'Third-party counter reading', what: r.label, src: r.src, pub: r.pub })),
+    ...m.obs.map(o => ({ t: o.t, n: o.n, kind: 'Our counter reading', what: 'Read on tesla.com/robotaxi by this tracker', src: m.url, pub: 'tesla.com/robotaxi' }))
+  ].sort((a, b) => b.t - a.t);
+  const tbl = rows.map(r => `<tr><td>${esc(fmtDay(new Date(r.t).toISOString()))}</td><td class="num">${n(r.n)}</td><td><span class="mik ${r.kind.startsWith('Tesla') ? 't' : r.kind.startsWith('Our') ? 'o' : 'x'}">${esc(r.kind)}</span></td><td>${esc(r.what)}. <a href="${esc(r.src)}" target="_blank" rel="noopener">${esc(r.pub)}</a></td></tr>`).join('');
+  return `<section class="roles miles" id="miles"><div class="sec-h rv"><div><h2>Robotaxi miles</h2><p class="muted">Autonomous miles driven by Tesla's Robotaxi fleet with no safety monitor in the car, from Tesla's own pages and posts. Measured totals, Tesla's counter estimate and Tesla statements are drawn differently, and nothing is filled in between them.</p></div>
+<div class="mictl"><div class="filters mi-r" role="group" aria-label="Range"><button class="on" data-r="all" aria-pressed="true">All 2026</button><button data-r="recent" aria-pressed="false">Since Sep</button></div><div class="filters mi-sc" role="group" aria-label="Scale"><button class="on" data-sc="lin" aria-pressed="true">Linear</button><button data-sc="log" aria-pressed="false">Log</button></div></div></div>
+<div class="mihero"><div class="milive"><small><i class="lv"></i>Tesla's counter, right now</small><b id="milive" data-n="${m.latest.n}">${n(m.latest.n)}</b><span>Miles Driven Autonomously. Recomputed in your browser with Tesla's own formula: ${n(m.cur.n)} miles at ${esc(ptAnchor)} PT plus ${(m.cur.perMs * 1000).toFixed(2)} miles a second. Our last read of <a href="${esc(m.url)}" target="_blank" rel="noopener">tesla.com/robotaxi</a>: ${n(m.latest.n)} at ${esc(riy(m.latest.t))}, Riyadh time (GMT+3).</span></div>
+<div class="mikpi">
+<div class="mk m"><b>${M(m.lastM.n)}</b><span>measured miles<small><a href="${esc(m.safetyUrl)}" target="_blank" rel="noopener">Safety Report</a>, as of ${esc(asOf)}</small></span></div>
+<div class="mk p"><b>${k(m.cur.perDay)}/day</b><span>Tesla's counter pace<small>about ${n(m.perHour)} an hour since ${esc(fmtDay(new Date(m.cur.t).toISOString()))}; measured week to ${esc(asOf)}: ${k(m.lastWeekPerDay)}/day</small></span></div>
+<div class="mk g"><b>~${pct(m.paceWow)}/wk</b><span>pace growth (derived)<small>miles a day, week to ${esc(asOf)} vs 2 Dec pace. Cumulative ${pct(m.cumWow)}/wk; last 8 measured weeks ${pct(m.fit8)}/wk</small></span></div>
+<div class="mk h"><b>${esc(mon(m.measuredG.date))}</b><span>1M miles an hour, if ~${pct(m.paceWow)}/wk held<small>about ${(m.measuredG.wks * 7 / 30.44).toFixed(1)} months; at the 20%/wk people quote: ${esc(mon(m.claim.date))} (${(m.claim.wks * 7 / 30.44).toFixed(1)} months). Derived, not a forecast</small></span></div>
+</div></div>
+<div class="filters mi-pj" role="group" aria-label="Projection"><button class="on" data-g="0" aria-pressed="true">No projection</button><button data-g="${m.paceWow.toFixed(4)}" aria-pressed="false">If ${pct(m.paceWow)}/wk holds</button><button data-g="0.2" aria-pressed="false">If 20%/wk holds</button></div>
+<div class="flwrap miwrap"><svg id="misvg" role="img" aria-label="Tesla Robotaxi autonomous miles: measured weekly totals from 0 in January 2026 to ${n(m.lastM.n)} on ${esc(asOf)}, Tesla's counter anchor of ${n(m.cur.n)} on 2 Dec 2026 and ${n(m.latest.n)} on the counter now, with miles per day below"></svg><div class="fltip mitip" id="mitip" hidden></div></div>
+<div class="fllegend milegend"><span><i class="m"></i>Measured (Safety Report)</span><span><i class="c"></i>Tesla counter estimate</span><span><i class="a"></i>Counter anchor / our reads</span><span><i class="s"></i>Tesla statement</span><span><i class="x"></i>Third-party counter read</span><span class="pj off"><i class="p"></i>Derived projection</span></div>
+<p class="muted tlnote">What the number is: <a href="${esc(m.url)}" target="_blank" rel="noopener">tesla.com/robotaxi</a> and the <a href="${esc(m.safetyUrl)}" target="_blank" rel="noopener">Robotaxi Safety Report</a> show "Miles Driven Autonomously". It is the Robotaxi fleet only, not FSD (Supervised) owner miles (that is a separate ${esc((milesSrc.fsdSupervised && milesSrc.fsdSupervised.observed && Object.values(milesSrc.fsdSupervised.observed).pop() ? (Object.values(milesSrc.fsdSupervised.observed).pop().total / 1e9).toFixed(1) + ' billion' : 'billions'))} mile counter on <a href="https://www.tesla.com/fsd" target="_blank" rel="noopener">tesla.com/fsd</a>). It is not a live feed: Tesla's page script starts from a dated anchor and adds a fixed pace, and Tesla says the counter "estimates miles driven at the fleet's current pace". So between anchors the counter is a straight line, and growth only shows up when Tesla moves the anchor. ${m.rebase.map(r => `On ${esc(fmtDay(new Date(r.t).toISOString()))} Tesla re-based it: the old anchor (the ${esc(asOf)} measured total, plus ${k(r.oldPerDay)} a day, which is exactly the last measured week's pace) had the counter near ${M(r.from)}; the new anchor is ${n(r.to)} with ${k(r.newPerDay)} a day, so the number jumped about ${M(r.jump)} at once (derived from Tesla's two formulas, found in archived copies of the page). The 4M, 5M and 6M "milestones" in November were the old formula ticking over, not new measurements. `).join('')}The measured series runs to ${esc(asOf)}; anything after that is Tesla's estimate until the next Safety Report. Bars below the line are miles a day between real points: measured weeks, then the average from the last measured total to each anchor (derived), then Tesla's current counter pace.</p>
+<details class="method misrc"><summary><span>Every data point and its source</span><small>${rows.length} dated points, newest first</small></summary><div class="mitbl"><table><thead><tr><th>Date</th><th>Miles</th><th>Type</th><th>What and source</th></tr></thead><tbody>${tbl}</tbody></table></div></details>
+</section>`;
 }
 function forecastHtml() {
   const n = v => Math.round(v).toLocaleString('en-US');

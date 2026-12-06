@@ -1,0 +1,360 @@
+{
+ "checkedAt": "2026-12-06T20:55:42+03:00",
+ "about": "Tesla Robotaxi autonomous miles. Three kinds of points, never mixed up: (1) measured: Tesla's Robotaxi Safety Report weekly cumulative miles (embedded on tesla.com/robotaxi/safety, closed period, 'As of' date); (2) counter: the 'Miles Driven Autonomously' number on tesla.com/robotaxi, which Tesla's page script computes from a dated anchor plus a fixed pace (an estimate, not a live feed); (3) Tesla statements (earnings, official X posts). Third-party readings of the counter are kept separately with their source. Nothing is interpolated; rates are computed only between real dated points. Refreshed by tools/miles_data.py.",
+ "measured": {
+  "url": "https://www.tesla.com/robotaxi/safety",
+  "label": "Tesla Robotaxi Safety Report, weekly cumulative autonomous miles (no safety monitor in the car), all cities",
+  "asOfLabel": "As of October 18, 2026",
+  "weekNote": "Each entry is a Monday week start; the total is cumulative through the end of that Sunday (Tesla's counter anchor for the newest week says 23:59:59 CT). The newest week ends on the 'As of' date.",
+  "weeks": [
+   {
+    "weekStart": "2026-01-01",
+    "cum": 0
+   },
+   {
+    "weekStart": "2026-01-19",
+    "cum": 235
+   },
+   {
+    "weekStart": "2026-01-26",
+    "cum": 599
+   },
+   {
+    "weekStart": "2026-02-02",
+    "cum": 825
+   },
+   {
+    "weekStart": "2026-02-09",
+    "cum": 1197
+   },
+   {
+    "weekStart": "2026-02-16",
+    "cum": 1235
+   },
+   {
+    "weekStart": "2026-02-23",
+    "cum": 1355
+   },
+   {
+    "weekStart": "2026-03-02",
+    "cum": 1398
+   },
+   {
+    "weekStart": "2026-03-09",
+    "cum": 1512
+   },
+   {
+    "weekStart": "2026-03-16",
+    "cum": 1770
+   },
+   {
+    "weekStart": "2026-03-23",
+    "cum": 3532
+   },
+   {
+    "weekStart": "2026-03-30",
+    "cum": 6235
+   },
+   {
+    "weekStart": "2026-04-06",
+    "cum": 10251
+   },
+   {
+    "weekStart": "2026-04-13",
+    "cum": 16438
+   },
+   {
+    "weekStart": "2026-04-20",
+    "cum": 26485
+   },
+   {
+    "weekStart": "2026-04-27",
+    "cum": 39535
+   },
+   {
+    "weekStart": "2026-05-04",
+    "cum": 52722
+   },
+   {
+    "weekStart": "2026-05-11",
+    "cum": 69547
+   },
+   {
+    "weekStart": "2026-05-18",
+    "cum": 87825
+   },
+   {
+    "weekStart": "2026-05-25",
+    "cum": 107558
+   },
+   {
+    "weekStart": "2026-06-01",
+    "cum": 129780
+   },
+   {
+    "weekStart": "2026-06-08",
+    "cum": 156439
+   },
+   {
+    "weekStart": "2026-06-15",
+    "cum": 186296
+   },
+   {
+    "weekStart": "2026-06-22",
+    "cum": 220353
+   },
+   {
+    "weekStart": "2026-06-29",
+    "cum": 258951
+   },
+   {
+    "weekStart": "2026-07-06",
+    "cum": 305542
+   },
+   {
+    "weekStart": "2026-07-13",
+    "cum": 361449
+   },
+   {
+    "weekStart": "2026-07-20",
+    "cum": 424970
+   },
+   {
+    "weekStart": "2026-07-27",
+    "cum": 498919
+   },
+   {
+    "weekStart": "2026-08-03",
+    "cum": 587706
+   },
+   {
+    "weekStart": "2026-08-10",
+    "cum": 689275
+   },
+   {
+    "weekStart": "2026-08-17",
+    "cum": 804687
+   },
+   {
+    "weekStart": "2026-08-24",
+    "cum": 936906
+   },
+   {
+    "weekStart": "2026-08-31",
+    "cum": 1108858
+   },
+   {
+    "weekStart": "2026-09-07",
+    "cum": 1305859
+   },
+   {
+    "weekStart": "2026-09-14",
+    "cum": 1531902
+   },
+   {
+    "weekStart": "2026-09-21",
+    "cum": 1789945
+   },
+   {
+    "weekStart": "2026-09-28",
+    "cum": 2124226
+   },
+   {
+    "weekStart": "2026-10-05",
+    "cum": 2554847
+   },
+   {
+    "weekStart": "2026-10-12",
+    "cum": 3112541
+   }
+  ],
+  "cities": {
+   "Austin, TX": 2118015,
+   "Dallas, TX": 608130,
+   "Houston, TX": 225964,
+   "Miami, FL": 46262,
+   "Orlando, FL": 61053,
+   "Tampa, FL": 53117
+  },
+  "stats": {
+   "Miles After Dark": 861647,
+   "Miles in Rain": 113423,
+   "Miles in Rush Hour": 574515
+  }
+ },
+ "counter": {
+  "url": "https://www.tesla.com/robotaxi",
+  "alsoOn": "https://www.tesla.com/robotaxi/safety",
+  "label": "Miles Driven Autonomously (Tesla Robotaxi fleet)",
+  "method": "Tesla's page script: miles = anchor miles + pace x time since the anchor. The safety page says the live mileage counter estimates miles driven at the fleet's current pace.",
+  "anchors": [
+   {
+    "miles": 3112541,
+    "at": "2026-10-19T04:59:59Z",
+    "perMs": 0.0009221,
+    "perDay": 79669,
+    "comment": "DWP-22979: Robotaxi FSD miles (3,112,541 mi as of 10/18/2026 23:59:59 CT)",
+    "firstSeen": "2026-10-21T18:51:29Z",
+    "lastSeen": "2026-12-02T08:10:03Z",
+    "src": "https://web.archive.org/web/20261021185129/https://www.tesla.com/robotaxi/safety",
+    "srcLast": "https://web.archive.org/web/20261202081003/https://www.tesla.com/robotaxi/safety",
+    "kind": "tesla-anchor",
+    "via": "Wayback Machine snapshots of Tesla's page script (first 21 Oct, last 2 Dec 08:10 UTC)"
+   },
+   {
+    "miles": 10159095,
+    "at": "2026-12-02T19:00:00Z",
+    "perMs": 0.0026866,
+    "perDay": 232122,
+    "comment": "DWP-22979: Robotaxi FSD miles (10,159,095 mi as of 12/02/2026 11:00:00 PT)",
+    "firstSeen": "2026-12-02T20:38:36Z",
+    "src": "https://www.tesla.com/robotaxi",
+    "kind": "tesla-anchor",
+    "firstSeenSrc": "https://web.archive.org/web/20261202203836/https://www.tesla.com/robotaxi/safety",
+    "via": "Tesla page script, read live by this tracker; first archived 2 Dec 20:38 UTC"
+   }
+  ],
+  "observations": [
+   {
+    "t": "2026-12-06T20:37:01+03:00",
+    "miles": 11074208,
+    "src": "https://www.tesla.com/robotaxi",
+    "kind": "ours"
+   },
+   {
+    "t": "2026-12-06T20:55:42+03:00",
+    "miles": 11077221,
+    "src": "https://www.tesla.com/robotaxi",
+    "kind": "ours",
+    "safetyPage": 11077232
+   }
+  ],
+  "latest": {
+   "t": "2026-12-06T20:55:42+03:00",
+   "miles": 11077221,
+   "src": "https://www.tesla.com/robotaxi",
+   "kind": "ours",
+   "safetyPage": 11077232
+  }
+ },
+ "statements": [
+  {
+   "date": "2026-01-22",
+   "label": "First rides with no safety monitor in the car (Austin)",
+   "miles": null,
+   "kind": "news",
+   "src": "https://www.reuters.com/business/autos-transportation/tesla-starts-robotaxi-rides-without-safety-monitors-austin-2026-01-22/",
+   "publisher": "Reuters"
+  },
+  {
+   "date": "2026-07-22",
+   "label": "Q2 2026 call: more than 380,000 unsupervised miles",
+   "miles": 380000,
+   "kind": "tesla",
+   "src": "https://www.businessinsider.com/tesla-q2-2026-earnings-robotaxi-paid-miles-fsd-cybercab-progress-2026-7",
+   "publisher": "Ashok Elluswamy on Tesla's Q2 2026 call (via Business Insider)"
+  },
+  {
+   "date": "2026-09-04",
+   "t": "2026-09-04T06:26:52Z",
+   "label": "@robotaxi: a million miles by myself",
+   "miles": 1000000,
+   "kind": "tesla",
+   "src": "https://x.com/robotaxi/status/2095760488734892500",
+   "publisher": "@robotaxi on X"
+  },
+  {
+   "date": "2026-09-30",
+   "label": "Q3 2026 update: nearly 2 million cumulative unsupervised miles at quarter end",
+   "miles": 2000000,
+   "approx": true,
+   "kind": "tesla",
+   "src": "https://x.com/Tesla/status/2112998455383847332",
+   "publisher": "Tesla Q3 2026 Shareholder Update (@Tesla on X)"
+  },
+  {
+   "date": "2026-10-18",
+   "label": "Safety Report: 3.1M miles driven autonomously, as of 18 Oct",
+   "miles": 3112541,
+   "kind": "tesla",
+   "src": "https://www.tesla.com/robotaxi/safety",
+   "publisher": "Tesla Robotaxi Safety Report"
+  },
+  {
+   "date": "2026-12-02",
+   "t": "2026-12-02T19:52:55Z",
+   "label": "@robotaxi: over 10 million autonomous miles",
+   "miles": 10000000,
+   "kind": "tesla",
+   "src": "https://x.com/robotaxi/status/2128215858518671511",
+   "publisher": "@robotaxi on X"
+  },
+  {
+   "date": "2026-12-03",
+   "t": "2026-12-03T21:36:08Z",
+   "label": "@Tesla: entire fleet over 10 million autonomous miles, over 1,000 Cybercabs in Texas",
+   "miles": 10000000,
+   "kind": "tesla",
+   "src": "https://x.com/Tesla/status/2128604219531989330",
+   "publisher": "@Tesla on X"
+  }
+ ],
+ "thirdParty": [
+  {
+   "t": "2026-10-30",
+   "miles": 4000000,
+   "label": "Counter passed 4 million",
+   "src": "https://www.cybercab.news/article/robotaxi-5-million-miles-nov13",
+   "publisher": "CyberCab.News"
+  },
+  {
+   "t": "2026-11-11T21:30:00Z",
+   "miles": 5000000,
+   "label": "Counter read 5,000,000 (screenshots shared on X)",
+   "src": "https://www.cybercab.news/article/robotaxi-5-million-miles-nov13",
+   "publisher": "CyberCab.News"
+  },
+  {
+   "t": "2026-11-24T16:10:00Z",
+   "miles": 6017744,
+   "label": "tesla.com/robotaxi counter reading",
+   "src": "https://superchargeddaily.com/dispatch/tesla-robotaxi-6-million-miles.html",
+   "publisher": "Supercharged Daily"
+  },
+  {
+   "t": "2026-11-30T15:55:00Z",
+   "miles": 6494648,
+   "label": "tesla.com/robotaxi counter reading",
+   "src": "https://brighterfinance.com/tesla-robotaxi",
+   "publisher": "Brighter Finance"
+  },
+  {
+   "t": "2026-12-06T02:00:00Z",
+   "miles": 10923520,
+   "label": "tesla.com/robotaxi counter screenshot, 9:00 PM ET 5 Dec",
+   "src": "https://x.com/TheRealBagi/status/2129401795621572846",
+   "publisher": "@TheRealBagi on X"
+  }
+ ],
+ "fsdSupervised": {
+  "anchor": {
+   "totalMiles": 16485475664,
+   "cityMiles": 6545394617,
+   "at": "2026-10-22T08:14:00Z",
+   "totalPerMs": 0.5238095238095238,
+   "cityPerMs": 0.21428571428571427
+  },
+  "observed": {
+   "https://www.tesla.com/fsd": {
+    "t": "2026-12-06T20:55:50+03:00",
+    "total": 18540333768,
+    "city": null
+   },
+   "https://www.tesla.com/fsd/safety": {
+    "t": "2026-12-06T20:55:55+03:00",
+    "total": 18540336162,
+    "city": 7386019366
+   }
+  }
+ }
+}
