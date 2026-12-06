@@ -31,11 +31,16 @@ async def run(p, name, vw, vh, mobile):
     await pg.locator('.mi-sc button[data-sc=lin]').click(); await pg.locator('.mi-pj button[data-g="0"]').click(force=True); await pg.wait_for_timeout(300)
     pj0 = await pg.locator('#misvg .miline.p').count()
     if pj0: errs.append('projection did not switch off')
-    # tooltip for the shot
+    # tooltip for the shot (re-measure: the layout can move after the button clicks)
+    await pg.add_style_tag(content='.top{position:static!important}')
+    await pg.locator('#misvg').scroll_into_view_if_needed(); await pg.wait_for_timeout(200)
+    box = await pg.locator('#misvg').bounding_box()
     px, py = box['x'] + box["width"] * (0.9 if mobile else 0.965), box["y"] + box["height"] * 0.3
     if mobile: await pg.touchscreen.tap(px, py)
     else: await pg.mouse.move(px, py)
     await pg.wait_for_timeout(300)
+    on = await pg.locator('.mi-pj button.on').get_attribute('data-g')
+    if on != '0': errs.append('projection button state changed by the tooltip tap')
     os.makedirs(OUT, exist_ok=True)
     await sec.screenshot(path=os.path.join(OUT, f'miles-{name}.png'))
     print(name, 'status', r.status, 'counter', a, '->', b2, 'ticking', a != b2, 'points', pts, 'overflow', ov, 'tips', tips, 'projection lines', pj, 'errors', errs)
