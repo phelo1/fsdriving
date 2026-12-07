@@ -371,7 +371,7 @@
       "radiusMi": 20,
       "status": "live",
       "currentMode": "driverless",
-      "currentModeNote": "Reported as driverless Model Ys only so far. Tesla's official Robotaxi account announced Cybercab for 10 Dec 2026; it is not live yet. Tesla hasn't said whether every Model Y is unsupervised.",
+      "currentModeNote": "Reported as driverless Model Ys only so far. Official @robotaxi map on 7 Dec 2026 expanded the service area west through Doral and Sweetwater, south through Coral Gables and South Miami, and east across Biscayne Bay to Miami Beach. Tesla's official Robotaxi account announced Cybercab for 10 Dec 2026; it is not live yet. Tesla hasn't said whether every Model Y is unsupervised.",
       "uncertain": "Driverless status is from reporting, not a Tesla statement.",
       "launch": {
         "date": "2026-07-03",
@@ -392,6 +392,37 @@
         ]
       },
       "milestones": [
+        {
+          "date": "2026-12-07",
+          "text": "Official @robotaxi post, \"Serving more of Miami\", with a map of the old (white) and new (blue) geofences. The new boundary keeps Miami International Airport and downtown Miami, then adds an arm across Biscayne Bay onto Miami Beach, more of Doral and Sweetwater to the west, and Coral Gables and South Miami to the south. On Tesla's map the Miami Beach coverage stops short of Surfside. Tesla did not publish a square-mileage figure. Independent trackers measuring that official map put the new area at about 125 square miles, up from about 59 (Robotaxi Tracker's changelog: 59.2 to 125, a gain of 65.3; The Tesla Newswire: about 59 to about 124; AVwhere: about 60 to about 126). Those numbers are tracker estimates, not Tesla's. The post came three days before the official Cybercab date Tesla already teased for Miami (10 Dec 2026). The expansion post itself did not mention Cybercab, and Cybercab rides are not live in Miami yet.",
+          "sources": [
+            {
+              "publisher": "Tesla Robotaxi on X (@robotaxi)",
+              "title": "Serving more of Miami, official old and new geofence map",
+              "url": "https://x.com/robotaxi/status/2130010287076180298"
+            },
+            {
+              "publisher": "Robotaxi Tracker",
+              "title": "Changelog: Tesla expanded Miami 59.2 to 125 sq mi",
+              "url": "https://robotaxitracker.com/updates"
+            },
+            {
+              "publisher": "The Tesla Newswire on X",
+              "title": "Trace of Tesla's Dec 7 map: about 59 to about 124 sq mi",
+              "url": "https://x.com/TeslaNewswire/status/2130014488359276705"
+            },
+            {
+              "publisher": "AVwhere on X",
+              "title": "Trace of Tesla's Dec 7 map: about 60 to about 126 sq mi, South Pointe to Mid-Beach",
+              "url": "https://x.com/AVwhere/status/2130015468748698000"
+            },
+            {
+              "publisher": "Sawyer Merritt on X",
+              "title": "Miami zone about 125 sq mi, now covers Miami Beach",
+              "url": "https://x.com/SawyerMerritt/status/2130012479379865922"
+            }
+          ]
+        },
         {
           "date": "2026-12-03",
           "text": "At the 3 Dec 2026 shareholder meeting Musk said Miami service is coming soon (CNBC). The official Cybercab date for Miami is still 10 Dec 2026 from the @robotaxi post above. It is not live yet.",
@@ -421,6 +452,22 @@
               "publisher": "Teslarati on X",
               "title": "Tesla Cybercab is coming to the Miami Robotaxi platform on December 10",
               "url": "https://x.com/Teslarati/status/2127950660587143334"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "text": "Official @robotaxi map on 16 Nov 2026 expanded the Miami zone east from the airport area to downtown Miami, Brickell and Biscayne Bay. Tesla did not publish a square-mileage figure. Independent trackers then put the area at about 59 square miles, up from about 31. Miami Beach was still outside that map.",
+          "sources": [
+            {
+              "publisher": "Tesla Robotaxi on X (@robotaxi)",
+              "title": "Now serving more of Miami, official old and new geofence map",
+              "url": "https://x.com/robotaxi/status/2122234442328740005"
+            },
+            {
+              "publisher": "Not a Tesla App",
+              "title": "Tesla nearly doubles Miami Robotaxi service area, expands into downtown",
+              "url": "https://www.notateslaapp.com/news/5021/tesla-nearly-doubles-miami-robotaxi-service-area-expands-into-downtown"
             }
           ]
         }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-07",
   "about": "Hand-checked Tesla FSD, Robotaxi and Cybercab news. Every item links to its source. Status labels: Confirmed (happened, on the record), Pending (scheduled or officially planned, not done), Rumour (reported or hoped for, not confirmed), Debunked (claim shown false by the sources), Under review (disputed or under investigation).",
   "lead": {
     "id": "eu-tcmv-dec15",
@@ -60,6 +60,42 @@
     ]
   },
   "items": [
+    {
+      "id": "miami-expansion-dec2026",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-07",
+      "title": "Tesla expands Miami Robotaxi service area across the bay to Miami Beach",
+      "summary": "Tesla's official @robotaxi account posted \"Serving more of Miami\" with a map of the old (white) and new (blue) geofences. That map is a company-reported service-area change. The new boundary keeps Miami International Airport and downtown Miami, then adds an arm across Biscayne Bay onto Miami Beach, more of Doral and Sweetwater to the west, and Coral Gables and South Miami to the south. On Tesla's map the Miami Beach coverage stops short of Surfside. Tesla did not publish a square-mileage figure. Independent trackers measuring that official map put the new area at about 125 square miles, up from about 59 (Robotaxi Tracker's changelog: 59.2 to 125, a gain of 65.3; The Tesla Newswire: about 59 to about 124; AVwhere: about 60 to about 126). Those numbers are tracker estimates, not Tesla's. The post came three days before the official Cybercab date Tesla already teased for Miami (10 Dec 2026). The expansion post itself did not mention Cybercab, and Cybercab rides are not live in Miami yet.",
+      "sources": [
+        {
+          "label": "Tesla Robotaxi on X (@robotaxi)",
+          "url": "https://x.com/robotaxi/status/2130010287076180298",
+          "primary": true
+        },
+        {
+          "label": "Robotaxi Tracker changelog: 59.2 to 125 sq mi",
+          "url": "https://robotaxitracker.com/updates"
+        },
+        {
+          "label": "The Tesla Newswire on X: about 59 to about 124 sq mi",
+          "url": "https://x.com/TeslaNewswire/status/2130014488359276705"
+        },
+        {
+          "label": "AVwhere on X: about 60 to about 126 sq mi",
+          "url": "https://x.com/AVwhere/status/2130015468748698000"
+        },
+        {
+          "label": "Sawyer Merritt on X",
+          "url": "https://x.com/SawyerMerritt/status/2130012479379865922"
+        },
+        {
+          "label": "Teslarati on X",
+          "url": "https://x.com/Teslarati/status/2130011105334616125"
+        }
+      ],
+      "link": "/#launch-miami"
+    },
     {
       "id": "robotaxi-11m-miles-dec2026",
       "kind": "confirmed",
