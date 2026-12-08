@@ -61,6 +61,42 @@
   },
   "items": [
     {
+      "id": "waymo-5-city-expansion-dec2026",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-08",
+      "title": "Waymo expands in Miami, Orlando, Tampa, Dallas and Houston at once, adding more than 230 sq mi",
+      "summary": "Company-reported: on 8 Dec 2026 Waymo said it is expanding its fully autonomous service across five metros in Texas and Florida, adding more than 230 square miles. Dallas goes farther north, Houston adds neighborhoods east of downtown and more of The Heights, Miami goes further west and adds more of Doral, Orlando goes further west and south, and Tampa nearly doubles north and south (Ballast Point to Uptown). Waymo's own post gives no city-by-city square mileage. Dallas is the exception in the press: a Waymo spokesperson said Dallas is now 85 sq mi (about 35 added), and WESH reports Orlando at more than 180 sq mi with 61 added. Unconfirmed, third-party map measurement (RobotaxiRadar): +71.8 to 217 sq mi in Miami, +61.1 to 170 in Orlando, +46.1 to 91 in Tampa, +41.8 to 90 in Dallas and +20.3 to 69 in Houston, 241 sq mi in total. RobotaxiRadar's own Tesla outlines for the same cities are Miami 125, Orlando 26, Tampa 24, Dallas 150 and Houston 254 sq mi, also its measurements and not Tesla figures. Where the two sources overlap they differ a little (Dallas 90 vs Waymo's 85, Orlando 170 vs more than 180, 241 total vs more than 230), so treat the per-city figures as rough. On its map Waymo is now bigger than Tesla in Miami, Orlando and Tampa, while Tesla's outline is bigger in Dallas and Houston. Geofence size says nothing about rides given, fleet size or whether anyone is in the car.",
+      "sources": [
+        {
+          "label": "Waymo, From the road, 8 December 2026",
+          "url": "https://waymo.com/blog/shorts/holidays-expansion-26/",
+          "primary": true
+        },
+        {
+          "label": "Dallas Morning News: Dallas now 85 sq mi (Waymo spokesperson)",
+          "url": "https://www.dallasnews.com/news/traffic/article/waymo-service-area-expands-dallas-holiday-travel-22570293.php"
+        },
+        {
+          "label": "WFAA: 35 sq mi added in Dallas",
+          "url": "https://www.wfaa.com/article/news/community/transportation/waymo-dallas-texas-expanding/287-e58d677a-b61e-4543-b891-914155bb56b6"
+        },
+        {
+          "label": "WESH: Orlando adds 61 sq mi, more than 180 total",
+          "url": "https://www.wesh.com/article/waymo-expands-orlando-driverless-ride-service-area/74641652"
+        },
+        {
+          "label": "RobotaxiRadar on X: per-city sq mi, Tesla vs Waymo maps (unconfirmed, third-party)",
+          "url": "https://x.com/RobotaxiRadar/status/2130358022216339778"
+        },
+        {
+          "label": "TeslaNorth: tracker estimate of 241 sq mi vs Waymo's more than 230",
+          "url": "https://teslanorth.com/2026/12/08/waymo-expands-in-five-cities-as-teslas-miami-cybercab-launch-nears/"
+        }
+      ],
+      "link": "/#launch-miami"
+    },
+    {
       "id": "edgecase-fsd-v15-tracker",
       "kind": "confirmed",
       "status": "Confirmed",
