@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "about": "Hand-checked Tesla FSD, Robotaxi and Cybercab news. Every item links to its source. Status labels: Confirmed (happened, on the record), Pending (scheduled or officially planned, not done), Rumour (reported or hoped for, not confirmed), Debunked (claim shown false by the sources), Under review (disputed or under investigation).",
   "lead": {
     "id": "eu-tcmv-dec15",
@@ -60,6 +60,38 @@
     ]
   },
   "items": [
+    {
+      "id": "edgecase-fsd-v15-tracker",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-07",
+      "title": "Independent tester Edge Case scores FSD v15 at 8.3 out of 10, up 0.1 from v14.3",
+      "summary": "Edge Case (@edgecase411), a community FSD tester who is not part of Tesla, added V15 to his independent FSD Progress Tracker, which scores 36 driving criteria. His weighted score is 8.3 out of 10, up 0.1 from V14.3 (8.2). These are one independent tester's scores and opinion, not Tesla data. Only 4 of the 36 criteria moved, and all four went up: avoid potholes 3 to 7 (+4), parking 7 to 8 (+1), U-turns 9 to 9.5 (+0.5) and navigating through parking lots 8 to 8.5 (+0.5). No criterion dropped. By category, Robotaxi-specific went from 7.9 to 8.3 and Miscellaneous from 6.3 to 7.3, while Comfort (9.3), Common safety-critical (8.3), Less frequent safety-critical (6.6) and Follow the law (8.1) stayed flat. 19 of the 36 V15 cells are striped, which he marks as not retested yet with the score carried over, and he says more than half of the features can't be properly tested yet because the early V15 builds are timid and hesitant. He calls pothole avoidance the most noticeable gain and names navigation, lane planning, speed control, unprotected left turns and assertiveness in dense traffic as his biggest disappointments. He adds that he doesn't see the score going much higher than 8.5 even once the quirks are worked out, and that Tesla's claim of a 25x better critical intervention rate is not something his survey measures. Tesla's own v15 release notes list an upgraded end-to-end network and vision encoder, Reality View, parking location selection from personal parking history, and better pothole and debris detection. Not a Tesla App says the v15.0.2 and v15.0.3 notes are unchanged from v15.0.1. v15 is still a small early rollout: Teslascope's FSD breakdown puts v15.0.1, v15.0.2 and v15.0.3 each under 1% as of 8 Dec 2026.",
+      "sources": [
+        {
+          "label": "Edge Case on X, 7 Dec 2026 (independent tester)",
+          "url": "https://x.com/edgecase411/status/2129971958460858663",
+          "primary": true
+        },
+        {
+          "label": "Edge Case live FSD tracker (edgecaselabs.app)",
+          "url": "https://www.edgecaselabs.app/fsd/"
+        },
+        {
+          "label": "Tesla v15.0.2 release notes, 2026.38.6.12 (Not a Tesla App)",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.12/release-notes"
+        },
+        {
+          "label": "Tesla v15.0.3 release notes, 2026.38.6.13 (Not a Tesla App)",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+        },
+        {
+          "label": "Teslascope software updates and FSD breakdown",
+          "url": "https://teslascope.com/software"
+        }
+      ],
+      "link": "/fsd"
+    },
     {
       "id": "miami-expansion-dec2026",
       "kind": "confirmed",

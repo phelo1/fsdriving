@@ -21,7 +21,7 @@ export function fsdHtml({ F, esc, headTags, topHeader, footerHtml, css }) {
     { id: 'hw4', name: 'HW4 (AI4)', sub: 'Model S / 3 / X / Y', badge: ['fb-live', 'v15 rolling out'], ver: L4.label, body: [
       row('Firmware', esc(L4.firmware), [nata(L4.firmware)]),
       row('First rollout', fmtD(L4.first_rollout_date), [L4.sources[0].url]),
-      row('Who has it', 'US HW4 Model Y only so far, incl. some pre-Juniper Model Ys without a front bumper camera. No Model 3, S, X or Cybertruck installs confirmed.', [L4.sources[4].url, L4.sources[5].url]),
+      row('Who has it', 'HW4 Model Y only so far: US, plus a few Teslascope-recorded installs in Canada on v15.0.3. Earlier v15.0.1 wave included some pre-Juniper Model Ys without a front bumper camera. No Model 3, S, X or Cybertruck v15 installs confirmed.', ['https://teslascope.com/software/2026.38.6.13', L4.sources[4].url]),
       row('TeslaFi sample', `${L4.teslafi_on_nata_page.cars} cars (${esc(L4.teslafi_on_nata_page.percent_of_fleet_sample)} of the sample), tracker data`, [L4.teslafi_on_nata_page.source]),
       row('Rest of the fleet', `FSD (Supervised) v${esc(H4.current_broad_fleet_build.fsd_version)} on ${esc(broad.firmware)}`, [broad.source_teslascope, broad.source_nata]),
       row('Wide release', `<span class="fplan">Planned</span> Musk: "FSD V15 goes to wide release next month." Holiday Update target (Dec 2026)`, L4.wide_release_plan.sources)] },
@@ -64,7 +64,7 @@ ${headTags({ title, desc, path: 'fsd' })}
 ${topHeader('fsd')}
 <main>
 <section class="chero fhero">
-  <a class="fpill" href="#t-hw4"><span class="hxlive"></span>v${esc(L4.fsd_version)} rolling out now <span>(US HW4 Model Y)</span></a>
+  <a class="fpill" href="#t-hw4"><span class="hxlive"></span>v${esc(L4.fsd_version)} rolling out now <span>(HW4 Model Y)</span></a>
   <h1 class="hxh">Full Self-Driving <em>(Supervised)</em>, every build</h1>
   <p class="clede">Which FSD version is on which Tesla, right now: HW4, HW3, Cybertruck and Semi side by side, with firmware builds, dates and the source for each. Tesla's own page doesn't split by hardware. This one does. Checked ${fmtD(F.checkedAt)}.</p>
   <div class="fstats">

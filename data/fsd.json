@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-08",
   "about": "No version numbers, build strings, or dates were invented. Every version entry has a verified date and a clickable source URL. Where a figure is Tesla marketing, a roadmap claim, or only reported by a tracker, it is labeled as such.",
   "releases": [
     {
@@ -20,6 +20,36 @@
       ]
     },
     {
+      "v": "v15 tester scorecard (Edge Case)",
+      "fw": null,
+      "date": "2026-12-07",
+      "tracks": [
+        "hw4"
+      ],
+      "kind": "event",
+      "fleet": "Independent tester's survey",
+      "text": "Independent tester Edge Case (@edgecase411) added V15 to his FSD Progress Tracker and scores it 8.3 out of 10, up 0.1 from V14.3 (8.2). Only 4 of 36 criteria moved, all up: avoid potholes 3 to 7, parking 7 to 8, U-turns 9 to 9.5, navigating through parking lots 8 to 8.5. No criterion dropped. 19 of the 36 V15 cells are striped, meaning not retested yet, score carried over. An independent tester's opinion, not Tesla data.",
+      "src": [
+        "https://x.com/edgecase411/status/2129971958460858663",
+        "https://www.edgecaselabs.app/fsd/"
+      ]
+    },
+    {
+      "v": "15.0.3",
+      "fw": "2026.38.6.13",
+      "date": "2026-12-06",
+      "tracks": [
+        "hw4"
+      ],
+      "kind": "release",
+      "fleet": "HW4 Model Y, early wave (North America)",
+      "text": "Next v15 point release. Teslascope dates it 6 Dec 2026; Not a Tesla App lists 7 Dec 2026. Not a Tesla App says the release notes are the same as v15.0.2. Still an early rollout: Teslascope recorded 36 installs, 100% Model Y and HW4 (US 94.4%, Canada 5.6%), with 20 pending, and its FSD breakdown shows under 1%.",
+      "src": [
+        "https://teslascope.com/software/2026.38.6.13",
+        "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+      ]
+    },
+    {
       "v": "15.0.1",
       "fw": "2026.38.6.11",
       "date": "2026-11-21",
@@ -34,6 +64,21 @@
         "https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes",
         "https://teslascope.com/software/2026.38.6.11",
         "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras"
+      ]
+    },
+    {
+      "v": "15.0.2",
+      "fw": "2026.38.6.12",
+      "date": "2026-12-02",
+      "tracks": [
+        "hw4"
+      ],
+      "kind": "release",
+      "fleet": "HW4 Model Y, early wave (US)",
+      "text": "Second v15 point release, 2 Dec 2026. Not a Tesla App says the release notes are the same as v15.0.1, so no new features are listed. Teslascope recorded 31 installs, 100% Model Y, HW4 and US, and its FSD breakdown shows under 1%.",
+      "src": [
+        "https://teslascope.com/software/2026.38.6.12",
+        "https://www.notateslaapp.com/software-updates/version/2026.38.6.12/release-notes"
       ]
     },
     {
@@ -412,8 +457,8 @@
     "disclaimer": "No version numbers, build strings, or dates were invented. Every version entry has a verified date and a clickable source URL. Where a figure is Tesla marketing, a roadmap claim, or only reported by a tracker, it is labeled as such.",
     "summary": {
       "hw4_ai4": {
-        "latest_confirmed_fsd": "FSD (Supervised) v15.0.1",
-        "firmware": "2026.38.6.11",
+        "latest_confirmed_fsd": "FSD (Supervised) v15.0.3",
+        "firmware": "2026.38.6.13",
         "first_rollout_date": "2026-11-21",
         "status": "Supervised only. Early US rollout, still limited to HW4/AI4 Model Y (including some pre-Juniper Model Ys without a front bumper camera as of 24-26 Nov 2026). No confirmed Model 3, S, X, or Cybertruck v15 installs. Musk said wide release is next month (December 2026) with the Holiday Update.",
         "unsupervised": false
@@ -608,19 +653,19 @@
       "hw4_ai4": {
         "display_name": "HW4 (AI4) Model S/3/X/Y",
         "latest": {
-          "fsd_version": "15.0.1",
-          "label": "FSD (Supervised) v15.0.1",
-          "firmware": "2026.38.6.11",
+          "fsd_version": "15.0.3",
+          "label": "FSD (Supervised) v15.0.3",
+          "firmware": "2026.38.6.13",
           "supervision": "Supervised",
           "unsupervised": false,
           "first_rollout_date": "2026-11-21",
-          "rollout_status": "Early access / first wave. Still limited to HW4 Model Y in the United States as of 26 Nov 2026, including some older pre-Juniper HW4 Model Ys without a front bumper camera from 24 Nov 2026. Teslascope and Not a Tesla App both said this is not yet a broad wave, and no Model 3, S, X, or Cybertruck v15 installs were confirmed in the sources checked.",
+          "rollout_status": "Supervised only. v15 started with v15.0.1 on 21 Nov 2026. Point releases followed: v15.0.2 (2026.38.6.12, 2 Dec 2026) and v15.0.3 (2026.38.6.13, 6 Dec 2026 on Teslascope, 7 Dec 2026 on Not a Tesla App), with the same release notes as v15.0.1 per Not a Tesla App. Still an early rollout: Teslascope recorded 36 installs of 2026.38.6.13, 100% Model Y and HW4 (US 94.4%, Canada 5.6%), and its FSD breakdown shows each v15 build under 1% as of 8 Dec 2026. No Model 3, S, X or Cybertruck v15 installs seen in the sources checked. Musk's wide release target is December 2026 with the Holiday Update.",
           "teslafi_on_nata_page": {
-            "cars": 82,
-            "percent_of_fleet_sample": "0.7%",
-            "installs_pending": 6,
-            "source": "https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes",
-            "note": "TeslaFi sample as shown on the Not a Tesla App notes page at fetch time. Teslascope showed a smaller recorded-install count (30), 100% Model Y, 100% HW4, 100% United States."
+            "cars": 36,
+            "percent_of_fleet_sample": "0.3%",
+            "installs_pending": 20,
+            "source": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/statistics",
+            "note": "TeslaFi sample for 2026.38.6.13 (v15.0.3) as shown on the Not a Tesla App statistics page, 8 Dec 2026. Teslascope recorded 36 installs of the same build (20 pending)."
           },
           "key_features_from_official_notes_and_tesla_post": [
             "Upgrades every part of the end-to-end driving network.",
@@ -682,6 +727,16 @@
               "title": "tesla.com/fsd marketing page ('v15 Rolling Out Now')",
               "url": "https://www.tesla.com/fsd",
               "date": "2026-11-27"
+            },
+            {
+              "title": "Teslascope 2026.38.6.13 / AI4 V15.0.3",
+              "url": "https://teslascope.com/software/2026.38.6.13",
+              "date": "2026-12-06"
+            },
+            {
+              "title": "2026.38.6.13 release notes, FSD v15.0.3 (Not a Tesla App)",
+              "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes",
+              "date": "2026-12-07"
             }
           ]
         },
@@ -717,6 +772,20 @@
           ]
         },
         "major_point_releases": [
+          {
+            "fsd_version": "15.0.3",
+            "firmware": "2026.38.6.13",
+            "date": "2026-12-06",
+            "notes": "v15 point release. Notes unchanged from v15.0.1 per Not a Tesla App. Early wave, HW4 Model Y.",
+            "source": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+          },
+          {
+            "fsd_version": "15.0.2",
+            "firmware": "2026.38.6.12",
+            "date": "2026-12-02",
+            "notes": "v15 point release. Notes unchanged from v15.0.1 per Not a Tesla App. Early wave, HW4 Model Y.",
+            "source": "https://www.notateslaapp.com/software-updates/version/2026.38.6.12/release-notes"
+          },
           {
             "fsd_version": "15.0.1",
             "firmware": "2026.38.6.11",
