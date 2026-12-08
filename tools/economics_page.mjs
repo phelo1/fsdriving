@@ -18,8 +18,9 @@ export function economicsHtml({ E, FL, fl, esc, headTags, topHeader, footerHtml,
     bull: { name: 'Bull', u: 80, t: Math.round(waymoRPV), f: aus.tesla, m: 30, g: fitW, k: 8, pe: 50,
       why: [`80% of registered cars run on a given day`, `${Math.round(waymoRPV)} paid trips per car per day, near Waymo's derived rate`, `$${aus.tesla.toFixed(2)} fare: Tesla's Austin median receipt`, `30% net margin`, `${fitW}% weekly growth (tracked fit), capped at 100,000`, `50x P/E`] }
   };
-  const CAPS = [2500, 3500, 5000, 7500, 10000, 20000, 35000, 50000, 100000, 150000, 250000];
-  const cfg = { N0, fleetDate: T.txdmvAt, fitW, m30W, mcap: X.marketCap, shares: X.sharesOutstanding, presets, CAPS };
+  const CAPS = [2500, 3500, 5000, 7500, 10000, 20000, 35000, 50000, 100000, 150000, 250000, 500000, 1000000, 2000000];
+  const CLAIM = { perCar: 35000, fleet: 1000000, url: 'https://x.com/RandyWKirk1/status/2130167565230174538', who: 'Randy Kirk', date: '8 Dec 2026' };
+  const cfg = { N0, fleetDate: T.txdmvAt, fitW, m30W, mcap: X.marketCap, shares: X.sharesOutstanding, presets, CAPS, CLAIM };
   const li = s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.publisher)}</a>`;
   const usd = v => '$' + v.toFixed(2);
   const bars = (rows) => { const mx = Math.max(...rows.map(r => r[1])); return `<div class="ebars">${rows.map(([k, v, cls]) => `<div class="ebar ${cls}"><span>${esc(k)}</span><i style="--w:${(v / mx * 100).toFixed(1)}%"></i><b>${usd(v)}</b></div>`).join('')}</div>`; };
@@ -68,6 +69,13 @@ ${topHeader('economics')}
     <div class="ek"><span>Forward 12-month projection</span><b id="k-fwd"></b><small id="k-fwd-s"></small></div>
     <div class="ek hi"><span>Implied TSLA market cap impact</span><b id="k-cap"></b><small id="k-cap-s"></small></div>
   </div>
+  <div class="epc" aria-live="polite">
+    <p class="epc-l"><span class="elbl est">Modelled estimate</span><span>Per registered car, averaged across the whole fleet (utilization included)</span></p>
+    <div class="epc-g">
+      <div class="ek"><span>Profit per car per year</span><b id="k-ppc"></b><small id="k-ppc-s"></small></div>
+      <div class="ek"><span>Revenue per car per year</span><b id="k-rpc"></b><small id="k-rpc-s"></small></div>
+    </div>
+  </div>
   <div class="egrid">
     <div class="ectl">
       ${slider('u', 'Utilization', 10, 100, 1, 'Share of registered cars giving paid rides on a given day')}
@@ -85,12 +93,28 @@ ${topHeader('economics')}
       <p class="eend" id="eend"></p>
     </div>
   </div>
+  <div class="escale" id="scale">
+    <div class="esch">
+      <div><p class="elbl est">Modelled estimate</p><h3>Run it at scale</h3></div>
+      <button type="button" id="scale1m" aria-pressed="false">Set fleet cap to 1M</button>
+    </div>
+    <div class="escg">
+      <div class="escc"><span>Annual net profit at a 1M fleet</span><b id="sc-pr"></b><small id="sc-pr-s"></small></div>
+      <div class="escc"><span>Revenue per car per year needed for $35k profit per car</span><b id="sc-need"></b><small id="sc-need-s"></small></div>
+    </div>
+    <p class="escn">The button moves the fleet cap slider to 1,000,000 and keeps your other assumptions. It does not change today's tracked fleet, and it is not a forecast of when a fleet that size could exist.</p>
+    <p class="esclaim"><b>Third-party claim:</b> <a href="${CLAIM.url}" target="_blank" rel="noopener">${CLAIM.who} on X, ${CLAIM.date}</a>: "One million robotaxis would generate $35 billion in annual profit... at ~$35k profit per vehicle once the fleet scales." He also asks whether Tesla reaches a million robotaxis by the end of 2026. That is his claim, not a tracked figure.</p>
+    <p class="esctx">For scale: the tracked Texas fleet is ${N0.toLocaleString('en-US')} registered vehicles (<a href="${esc(T.dmvUrl)}" target="_blank" rel="noopener">TxDMV</a>, ${fmtD(T.txdmvAt)}), so 1M by the end of 2026 is not on the cards. Texas registrations also leave out any Tesla Robotaxi cars in other states.</p>
+  </div>
   <details class="eform" id="formula"><summary>How it works, formulas and caveats</summary>
     <div class="efb">
       <p><b>Not financial advice and not Tesla guidance.</b> Tesla does not publish Robotaxi revenue, rides, active fleet or margins. Every slider is an assumption you control; only the tracked facts above are measured.</p>
       <ul>
         <li><b>Daily revenue</b> = registered fleet × utilization × paid trips per active car × average fare.</li>
         <li><b>Annualized run-rate</b> = daily revenue × 365. <b>Net profit</b> = revenue × net margin.</li>
+        <li><b>Per car per year</b>: revenue per car = utilization × paid trips per active car × average fare × 365. Profit per car = revenue per car × net margin. Because utilization is included, this is an average over every registered car, not just the ones running that day. Modelled estimate.</li>
+        <li><b>Fleet cap</b>: the cap slider now goes up to 2,000,000, with 500,000, 1,000,000 and 2,000,000 steps added for big-fleet comparisons. The scenario presets keep their own caps (Conservative 5,000, Base 20,000, Bull 100,000).</li>
+        <li><b>Run it at scale</b>: shows annual net profit at a 1,000,000 car fleet with your current per-car assumptions (1,000,000 × profit per car), and the revenue per car per year needed to reach $35k profit per car at your margin ($35,000 ÷ net margin). The $35k figure is a <a href="${CLAIM.url}" target="_blank" rel="noopener">third-party claim by ${CLAIM.who} (${CLAIM.date})</a>, not a tracked fact.</li>
         <li><b>Fleet path</b>: each week the fleet grows by the weekly rate, slowed in proportion to how close it is to the cap (logistic growth): next = fleet + rate × fleet × (1 − fleet ÷ cap).</li>
         <li><b>Forward 12 months</b> = the sum of 52 weekly revenues along that path, starting from today's registered fleet.</li>
         <li><b>Market cap impact</b> = forward 12-month net profit × P/E. Per share = impact ÷ ${X.sharesOutstanding.toLocaleString('en-US')} shares outstanding (<a href="${esc(X.sources[2].url)}" target="_blank" rel="noopener">Tesla 10-Q</a>, ${fmtD(X.sharesDate)}). Percent = impact ÷ ${esc(X.marketCapLabel)} (<a href="${esc(X.sources[0].url)}" target="_blank" rel="noopener">StockAnalysis</a>, <a href="${esc(X.sources[1].url)}" target="_blank" rel="noopener">CompaniesMarketCap</a>, ${fmtD(X.priceDate)}).</li>
@@ -117,9 +141,12 @@ const CLIENT = `(()=>{const C=JSON.parse(document.getElementById('econ').textCon
 const S={},H={h:24},keys=['u','t','f','m','g','k','pe'],inp={};keys.forEach(k=>inp[k]=$('#s-'+k));
 const money=v=>{const a=Math.abs(v);return a>=1e12?'$'+(v/1e12).toFixed(2)+'T':a>=1e9?'$'+(v/1e9).toFixed(a>=1e11?0:a>=1e10?1:2)+'B':a>=1e6?'$'+(v/1e6).toFixed(a>=1e8?0:1)+'M':a>=1e3?'$'+(v/1e3).toFixed(a>=1e5?0:1)+'K':'$'+v.toFixed(0)};
 const int=v=>Math.round(v).toLocaleString('en-US');
-const fmtO={u:v=>v+'%',t:v=>v+'/day',f:v=>'$'+(+v).toFixed(2),m:v=>v+'%',g:v=>(+v).toFixed(1)+'%',k:v=>int(C.CAPS[v]),pe:v=>v+'x'};
+const capf=v=>v>=1e6?(v/1e6).toFixed(v%1e6?1:0)+'M':v>=5e5?(v/1e3).toFixed(0)+'K':int(v);
+const dol=v=>'$'+Math.round(v).toLocaleString('en-US');
+const carY=v=>Math.abs(v)<1e6?dol(v):money(v);
+const fmtO={u:v=>v+'%',t:v=>v+'/day',f:v=>'$'+(+v).toFixed(2),m:v=>v+'%',g:v=>(+v).toFixed(1)+'%',k:v=>capf(C.CAPS[v]),pe:v=>v+'x'};
 const path=(g,cap,weeks)=>{const o=[C.N0];let n=C.N0;for(let w=0;w<weeks;w++){n=n+g*n*Math.max(0,1-n/cap);o.push(n)}return o};
-let preset='base';
+let preset='base';const CL=C.CLAIM;
 function setP(k){const p=C.presets[k];preset=k;keys.forEach(x=>{inp[x].value=p[x];S[x]=+p[x]});mark();run()}
 function mark(){$$('.eps button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===preset));$('.ecustom').hidden=!!preset;
 $('#pwhy').innerHTML=preset?'<b>'+C.presets[preset].name+' assumes:</b> '+C.presets[preset].why.join(' · '):'<b>Custom:</b> your own assumptions. Pick a scenario to reset.'}
@@ -131,17 +158,26 @@ $('#k-day').textContent=money(day);$('#k-day-s').textContent=int(C.N0*u)+' activ
 $('#k-ann').textContent=money(ann);$('#k-ann-s').textContent='Net profit '+money(ann*m)+' a year at '+S.m+'%';
 $('#k-fwd').textContent=money(fwd);$('#k-fwd-s').textContent='Net profit '+money(fwdP)+'. Fleet '+int(P[52])+' in 52 weeks';
 $('#k-cap').textContent=money(imp);$('#k-cap-s').textContent='$'+(imp/C.shares).toFixed(2)+' per share · '+(imp/C.mcap*100).toFixed(imp/C.mcap<.01?2:1)+'% of current mcap at '+S.pe+'x';
+const rpc=perCar*365,ppc=rpc*m;
+$('#k-rpc').textContent=carY(rpc);$('#k-rpc-s').textContent=S.u+'% utilization × '+S.t+' trips/day × $'+S.f.toFixed(2)+' × 365. Modelled estimate.';
+$('#k-ppc').textContent=carY(ppc);$('#k-ppc-s').textContent='Revenue '+carY(rpc)+' × '+S.m+'% margin. '+(ppc>0?Math.round(ppc/CL.perCar*100)+'% of the $35k third-party claim.':'');
+const big=CL.fleet*ppc,bigR=CL.fleet*rpc;
+$('#sc-pr').textContent=money(big);$('#sc-pr-s').textContent='Revenue '+money(bigR)+' a year. Per car: '+carY(ppc)+' profit, '+carY(rpc)+' revenue. Modelled estimate.';
+if(m>0){const need=CL.perCar/m;$('#sc-need').textContent=carY(need);$('#sc-need-s').textContent='$35,000 ÷ '+S.m+'% margin. Your settings: '+carY(rpc)+' revenue and '+carY(ppc)+' profit per car.'}
+else{$('#sc-need').textContent='Not reachable';$('#sc-need-s').textContent='At 0% margin, profit per car is $0 whatever the revenue.'}
+const sb=$('#scale1m'),at1m=C.CAPS[S.k]===CL.fleet;sb.setAttribute('aria-pressed',at1m);sb.textContent=at1m?'Fleet cap is at 1M':'Set fleet cap to 1M';
 draw(P,perCar,m)}
 const svg=$('#ec'),tip=$('#etip');let pts=[],last=null;
 function draw(P,perCar,m){last=[P,perCar,m];const W=Math.max(280,svg.clientWidth||640),Hh=Math.max(200,svg.clientHeight||300),L=58,R=12,T=14,B=30,mo=H.h,D=[];const t0=Date.parse(C.fleetDate);
 for(let i=0;i<=mo;i++){const w=Math.round(i*52/12),n=P[Math.min(w,P.length-1)],rev=n*perCar*365;D.push({i,n,rev,pr:rev*m,d:new Date(t0+w*7*864e5)})}
 const mx=Math.max(...D.map(d=>d.rev))||1,nice=(()=>{const p=Math.pow(10,Math.floor(Math.log10(mx))),f=mx/p;return(f<=1?1:f<=2?2:f<=5?5:10)*p})();
-const x=i=>L+(W-L-R)*i/mo,y=v=>T+(Hh-T-B)*(1-v/nice);let s='';
-for(let j=0;j<=4;j++){const v=nice*j/4;s+='<line class="gl" x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'"/><text class="ax" x="'+(L-8)+'" y="'+(y(v)+4)+'" text-anchor="end">'+money(v)+'</text>'}
+const lw=[0,1,2,3,4].reduce((a,j)=>Math.max(a,money(nice*j/4).length),0),LM=Math.max(L,Math.min(lw*6.6+14,W*0.28));
+const x=i=>LM+(W-LM-R)*i/mo,y=v=>T+(Hh-T-B)*(1-v/nice);let s='';
+for(let j=0;j<=4;j++){const v=nice*j/4;s+='<line class="gl" x1="'+LM+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'"/><text class="ax" x="'+(LM-8)+'" y="'+(y(v)+4)+'" text-anchor="end">'+money(v)+'</text>'}
 const st=mo<=12?2:mo<=24?4:6;for(let i=0;i<=mo;i+=st){s+='<text class="ax" x="'+x(i)+'" y="'+(Hh-8)+'" text-anchor="middle">'+(i?'+'+i+'m':'Now')+'</text>'}
 const ln=k=>D.map((d,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(d[k]).toFixed(1)).join(' ');
 s+='<path class="ar" d="'+ln('rev')+' L'+x(mo)+' '+y(0)+' L'+x(0)+' '+y(0)+'Z"/><path class="lr" d="'+ln('rev')+'"/><path class="lp" d="'+ln('pr')+'"/>';
-s+='<g id="ecm" style="display:none"><line id="ecx" class="cx" y1="'+T+'" y2="'+y(0)+'"/><circle id="ecr" class="dr" r="4.5"/><circle id="ecp" class="dp" r="4.5"/></g><rect class="hov" x="'+L+'" y="0" width="'+(W-L-R)+'" height="'+Hh+'"/>';
+s+='<g id="ecm" style="display:none"><line id="ecx" class="cx" y1="'+T+'" y2="'+y(0)+'"/><circle id="ecr" class="dr" r="4.5"/><circle id="ecp" class="dp" r="4.5"/></g><rect class="hov" x="'+LM+'" y="0" width="'+(W-LM-R)+'" height="'+Hh+'"/>';
 svg.setAttribute('viewBox','0 0 '+W+' '+Hh);svg.innerHTML=s;pts=D.map(d=>({...d,x:x(d.i),yr:y(d.rev),yp:y(d.pr)}));const e=D[mo];
 $('#eend').innerHTML='At +'+mo+' months: fleet <b>'+int(e.n)+'</b>, revenue run-rate <b>'+money(e.rev)+'</b>, net profit run-rate <b>'+money(e.pr)+'</b> a year.';
 const hv=svg.querySelector('.hov'),g=q=>svg.querySelector(q);const mv=ev=>{const r=svg.getBoundingClientRect(),px=(ev.clientX-r.left)/r.width*W;let b=pts[0];pts.forEach(p=>{if(Math.abs(p.x-px)<Math.abs(b.x-px))b=p});
@@ -154,5 +190,6 @@ keys.forEach(k=>inp[k].addEventListener('input',()=>{preset=null;mark();run()}))
 $$('.eps button').forEach(b=>b.addEventListener('click',()=>setP(b.dataset.p)));
 $$('.egb button').forEach(b=>b.addEventListener('click',()=>{inp.g.value=b.dataset.g;preset=null;mark();run()}));
 $$('.ehz button').forEach(b=>b.addEventListener('click',()=>{H.h=+b.dataset.h;$$('.ehz button').forEach(x=>x.setAttribute('aria-pressed',x===b));run()}));
+$('#scale1m').addEventListener('click',()=>{const i=C.CAPS.indexOf(CL.fleet);if(i<0)return;inp.k.value=i;preset=null;mark();run();const c=$('#scale');c.classList.remove('flash');void c.offsetWidth;c.classList.add('flash')});
 $$('.euse').forEach(b=>b.addEventListener('click',()=>{inp.f.value=b.dataset.fare;preset=null;mark();run();const k=$('.ekpis');k.scrollIntoView({behavior:'smooth',block:'center'});k.classList.remove('flash');void k.offsetWidth;k.classList.add('flash')}));
 setP('base');window.__econ={S,H,setP,get kpi(){return['#k-day','#k-ann','#k-fwd','#k-cap'].map(q=>$(q).textContent)}};})();`;

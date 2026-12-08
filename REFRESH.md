@@ -461,3 +461,7 @@ Update checklist (weekly, and right after big events):
 - Suggested cadence: TSLA baseline weekly or after big moves; Robotaxi Tracker medians monthly (https://robotaxitracker.com/pricing); new Obi or other studies when published; shares after each 10-Q.
 - Check: `python3 tools/economics_shot.py <base> <outdir>` (status, console errors, overflow at 1440 and 390, presets, sliders, chart tooltip, fare buttons, sitemap, nav on all pages).
 - No em dashes in `data/economics.json`; the build fails if one appears.
+- Big-fleet caps and per-car readout (added 8 Dec 2026): the Fleet cap slider has 14 steps from 2,500 to 2,000,000 (500,000, 1,000,000, 2,000,000 added; the output shows 500K, 1M, 2M). Preset cap indices are unchanged (Conservative 5,000, Base 20,000, Bull 100,000).
+  Per-car strip under the KPIs: revenue per car per year = utilization x trips x fare x 365; profit per car per year = that x margin (modelled, averaged over registered cars).
+  "Run it at scale" panel (`#scale`): button sets the cap slider to 1,000,000; shows annual net profit at a 1M fleet and the revenue per car needed for $35k profit per car ($35,000 / margin). The $35k / $35B figure is Randy Kirk's third-party claim (8 Dec 2026), linked, plus the tracked Texas fleet for scale. `CLAIM` constant in `tools/economics_page.mjs`.
+  Chart left margin grows with the longest y-axis label so $B labels fit.
