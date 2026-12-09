@@ -1,40 +1,40 @@
 {
  "source": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs",
- "checkedAt": "2026-12-07T08:49:54+03:00",
- "totalJobs": 333,
+ "checkedAt": "2026-12-09T08:58:05+03:00",
+ "totalJobs": 332,
  "skippedRemoteOrCatchAll": 4,
  "metros": {
   "bay-area": {
-   "count": 242,
+   "count": 247,
    "firstPublished": "2025-01-23",
    "examples": [
     {
-     "id": 8435392,
-     "title": "Machine Learning Engineer, DRV, Scenes",
-     "location": "Mountain View, California, United States, San Francisco, California, United States",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8435392",
-     "firstPublished": "2026-12-01"
+     "id": 8464008,
+     "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+     "location": "Mountain View, California",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+     "firstPublished": "2026-12-08"
     },
     {
-     "id": 8414710,
-     "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
-     "location": "Mountain View, California, United States",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
-     "firstPublished": "2026-11-30"
+     "id": 8448681,
+     "title": "FP&A Manager",
+     "location": "Mountain View, CA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8448681",
+     "firstPublished": "2026-12-08"
     },
     {
-     "id": 8418200,
-     "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
-     "location": "Mountain View, CA, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
-     "firstPublished": "2026-11-30"
+     "id": 8042296,
+     "title": "Senior Actuary",
+     "location": "San Francisco, CA, USA; Mountain View, CA, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8042296",
+     "firstPublished": "2026-12-08"
     },
     {
-     "id": 8373704,
-     "title": "Corporate FP&A Manager",
-     "location": "Mountain View, CA, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8373704",
-     "firstPublished": "2026-11-30"
+     "id": 8458009,
+     "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+     "location": "Mountain View, California",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
+     "firstPublished": "2026-12-07"
     }
    ]
   },
@@ -175,8 +175,8 @@
    ]
   },
   "chicago": {
-   "count": 5,
-   "firstPublished": "2026-10-29",
+   "count": 4,
+   "firstPublished": "2026-11-06",
    "examples": [
     {
      "id": 8386415,
@@ -276,7 +276,7 @@
     {
      "id": 8350109,
      "title": "Rapid Deploy Specialist, AMER East",
-     "location": "New York City, NY, USA; Washington, D.C.",
+     "location": "New York City, NY, USA; Washington, DC, USA",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8350109",
      "firstPublished": "2026-11-25"
     },
@@ -310,7 +310,7 @@
     {
      "id": 8350109,
      "title": "Rapid Deploy Specialist, AMER East",
-     "location": "New York City, NY, USA; Washington, D.C.",
+     "location": "New York City, NY, USA; Washington, DC, USA",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8350109",
      "firstPublished": "2026-11-25"
     },
@@ -372,16 +372,9 @@
    ]
   },
   "detroit": {
-   "count": 6,
+   "count": 5,
    "firstPublished": "2026-08-05",
    "examples": [
-    {
-     "id": 8427947,
-     "title": "Staff Vehicle Controls Engineer, Steering",
-     "location": "Mountain View, Ca, USA;Novi, Mi, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8427947",
-     "firstPublished": "2026-11-29"
-    },
     {
      "id": 8315980,
      "title": "Industrialization Engineer",
@@ -402,6 +395,13 @@
      "location": "Mountain View, CA, USA; Novi, MI, USA",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8222061",
      "firstPublished": "2026-09-22"
+    },
+    {
+     "id": 8110214,
+     "title": "Senior Vehicle Interior Engineer",
+     "location": "Mountain View, CA USA; Novi, MI, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8110214",
+     "firstPublished": "2026-08-10"
     }
    ]
   },
