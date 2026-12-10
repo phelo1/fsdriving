@@ -1,40 +1,40 @@
 {
  "source": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs",
- "checkedAt": "2026-12-09T08:58:05+03:00",
- "totalJobs": 332,
+ "checkedAt": "2026-12-10T08:52:08+03:00",
+ "totalJobs": 336,
  "skippedRemoteOrCatchAll": 4,
  "metros": {
   "bay-area": {
-   "count": 247,
+   "count": 248,
    "firstPublished": "2025-01-23",
    "examples": [
+    {
+     "id": 8465430,
+     "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+     "location": "Mountain View, California, United States",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+     "firstPublished": "2026-12-09"
+    },
+    {
+     "id": 8458879,
+     "title": "Staff Product Data Scientist, Expansion",
+     "location": "Mountain View, CA, US; San Francisco, CA, US",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8458879",
+     "firstPublished": "2026-12-09"
+    },
+    {
+     "id": 8470516,
+     "title": "Staff Systems Engineer, Fleet Resiliency",
+     "location": "Mountain View, CA, US; San Francisco, CA, US",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8470516",
+     "firstPublished": "2026-12-09"
+    },
     {
      "id": 8464008,
      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
      "location": "Mountain View, California",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
      "firstPublished": "2026-12-08"
-    },
-    {
-     "id": 8448681,
-     "title": "FP&A Manager",
-     "location": "Mountain View, CA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8448681",
-     "firstPublished": "2026-12-08"
-    },
-    {
-     "id": 8042296,
-     "title": "Senior Actuary",
-     "location": "San Francisco, CA, USA; Mountain View, CA, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8042296",
-     "firstPublished": "2026-12-08"
-    },
-    {
-     "id": 8458009,
-     "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
-     "location": "Mountain View, California",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
-     "firstPublished": "2026-12-07"
     }
    ]
   },
@@ -107,7 +107,7 @@
    ]
   },
   "london": {
-   "count": 21,
+   "count": 20,
    "firstPublished": "2026-02-05",
    "examples": [
     {

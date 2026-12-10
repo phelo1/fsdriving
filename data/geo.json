@@ -563,5 +563,10 @@
   "lat": 38.6254063,
   "lon": -90.190009,
   "name": "Saint Louis, Missouri, United States"
+ },
+ "Oakland, CA": {
+  "lat": 37.8044557,
+  "lon": -122.271356,
+  "name": "Oakland, Alameda County, California, United States"
  }
 }

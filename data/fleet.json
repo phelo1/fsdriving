@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-09T05:58:05Z",
+ "checkedAt": "2026-12-10T05:52:08Z",
  "about": "Automated vehicles registered to each operator on the Texas DMV automated motor vehicle list. Registered, not necessarily on the road at the same time.",
  "sources": {
   "txdmv": {
@@ -27,7 +27,7 @@
     "Cybercab": 1224,
     "Model Y": 734
    },
-   "txdmvModelsAt": "2026-12-09T05:58:05Z",
+   "txdmvModelsAt": "2026-12-10T05:52:08Z",
    "cybercabVin": {
     "highestSerial": 5369,
     "lowestSerial": 1291,
@@ -340,7 +340,7 @@
       "src": "tracker"
      },
      {
-      "t": "2026-12-09T05:58:05Z",
+      "t": "2026-12-10T05:52:08Z",
       "highestSerial": 5369,
       "registeredCount": 1224,
       "registrationRatePct": 22.8,
@@ -387,9 +387,9 @@
    "av": "AV8313426653583",
    "grantedAt": "2026-05-14T20:25:27.417266+00:00",
    "txdmvTotal": 1958,
-   "txdmvAt": "2026-12-09T05:58:05Z",
+   "txdmvAt": "2026-12-10T05:52:08Z",
    "trackerTotal": 1958,
-   "trackerCheckedAt": "2026-12-09T05:57:50.523Z",
+   "trackerCheckedAt": "2026-12-10T05:51:51.024Z",
    "models": {
     "Cybercab": 1224,
     "Model Y": 734
@@ -616,7 +616,7 @@
      "src": "tracker"
     },
     {
-     "t": "2026-12-09T05:58:05Z",
+     "t": "2026-12-10T05:52:08Z",
      "n": 1958,
      "src": "txdmv"
     }
@@ -627,12 +627,12 @@
    "name": "Waymo LLC",
    "av": "AV8712526941758",
    "grantedAt": "2026-05-05T21:48:01.185924+00:00",
-   "txdmvTotal": 1531,
-   "txdmvAt": "2026-12-09T05:58:05Z",
-   "trackerTotal": 1531,
-   "trackerCheckedAt": "2026-12-09T05:57:50.523Z",
+   "txdmvTotal": 1535,
+   "txdmvAt": "2026-12-10T05:52:08Z",
+   "trackerTotal": 1535,
+   "trackerCheckedAt": "2026-12-10T05:52:50.494Z",
    "models": {
-    "RT": 639,
+    "RT": 643,
     "I-PACE": 892
    },
    "series": [
@@ -817,8 +817,13 @@
      "src": "tracker"
     },
     {
-     "t": "2026-12-09T05:58:05Z",
-     "n": 1531,
+     "t": "2026-12-09T22:44:46.514Z",
+     "n": 1535,
+     "src": "tracker"
+    },
+    {
+     "t": "2026-12-10T05:52:08Z",
+     "n": 1535,
      "src": "txdmv"
     }
    ],
