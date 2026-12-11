@@ -1,0 +1,102 @@
+{
+ "checkedAt": "2026-12-12",
+ "about": "Inputs for /costs. Every figure is labelled company, analyst, press, derived or tracked, and links its source. The UBS and ARK category splits are read from published charts, see the notes on each model.",
+ "kinds": {
+  "company": "Company statement",
+  "analyst": "Analyst estimate",
+  "press": "Press-reported",
+  "derived": "Derived by us",
+  "tracked": "Tracked data"
+ },
+ "lines": [
+  {"k": "dep", "label": "Depreciation", "color": "#7a5cff"},
+  {"k": "ins", "label": "Insurance", "color": "#16c784"},
+  {"k": "maint", "label": "Maintenance and tires", "color": "#ff5c5c"},
+  {"k": "clean", "label": "Cleaning", "color": "#ffb020"},
+  {"k": "energy", "label": "Charging or fuel", "color": "#ffe14d"},
+  {"k": "reg", "label": "Registration and tax", "color": "#4cc3ff"},
+  {"k": "pay", "label": "Payment processing", "color": "#ff7bd0"},
+  {"k": "remote", "label": "Remote supervision and ops support", "color": "#b6bfd4"},
+  {"k": "park", "label": "Parking and depot", "color": "#2fd0c0"},
+  {"k": "fin", "label": "Financing (human cars)", "color": "#8a91a3"}
+ ],
+ "ubs": {
+  "title": "UBS, Tesla Models the US Robotaxi Opportunity (24 Nov 2026), Figure 8 as shown in the post",
+  "chartUrl": "https://pbs.twimg.com/media/HY3RNTzasAAXRZC.jpg",
+  "postUrl": "https://x.com/StockSavvyShay/status/2131340215264710965",
+  "noteUrl": "https://web.qtmerla.com/reports/UBS%20Equities-Tesla%20Models%20the%20US%20Robotaxi%20Opportunity-20261124",
+  "summaryUrl": "https://www.proactiveinvestors.com/companies/news/1102375/tesla-robotaxi-business-valued-at-80b-in-updated-ubs-model-1102375.html",
+  "allInUrl": "https://aktiencheck.de/artikel/tesla-aktie-ubs-robotaxi-rechnung-gewinn-je-fahrzeug-2028-kursziel-430-dollar",
+  "years": [2027, 2030, 2035, 2040],
+  "perVehicle": {
+   "dep": [10276, 10244, 10212, 5071],
+   "ins": [9790, 10429, 14689, 20212],
+   "maint": [9790, 10429, 14689, 20212],
+   "clean": [3263, 3476, 4896, 6737],
+   "energy": [3263, 3476, 4896, 6737],
+   "reg": [1354, 1354, 1354, 1354],
+   "pay": [2337, 2430, 2872, 3027],
+   "remote": [3637, 2126, 1405, 1108],
+   "total": [43711, 43965, 55013, 64457]
+  },
+  "perMile": {
+   "dep": [0.16, 0.15, 0.10, 0.04],
+   "ins": [0.15, 0.15, 0.15, 0.15],
+   "maint": [0.15, 0.15, 0.15, 0.15],
+   "clean": [0.05, 0.05, 0.05, 0.05],
+   "energy": [0.05, 0.05, 0.05, 0.05],
+   "reg": [0.02, 0.02, 0.01, 0.01],
+   "pay": [0.04, 0.03, 0.03, 0.02],
+   "remote": [0.06, 0.03, 0.01, 0.01],
+   "total": [0.67, 0.63, 0.56, 0.48]
+  },
+  "allInPerMile": {"2027": 2.55, "2030": 1.06, "2035": 0.76, "2040": 0.60}
+ },
+ "ark": {
+  "title": "ARK Invest, Big Ideas 2026: Autonomous Vehicles, page 97, Robotaxi Incremental Cost Per Mile",
+  "url": "https://research.ark-invest.com/hubfs/1_Download_Files_ARK-Invest/Big_Ideas/ARKInvest%20BigIdeas2026.pdf",
+  "newsletterUrl": "https://research.ark-invest.com/tesla-discloses-robotaxi-roadmap-for-2026-more",
+  "models": [
+   {"id": "ark-w5", "label": "Waymo 5th gen, 2025E, early launch", "total": 1.05, "lines": {"dep": 0.355, "remote": 0.240, "ins": 0.060, "energy": 0.068, "maint": 0.099, "park": 0.043, "reg": 0.184}},
+   {"id": "ark-my", "label": "Refreshed Model Y, 2025E, early launch", "total": 0.68, "lines": {"dep": 0.148, "remote": 0.240, "ins": 0.033, "energy": 0.040, "maint": 0.054, "park": 0.045, "reg": 0.118}},
+   {"id": "ark-w6", "label": "Waymo 6th gen, 2030E, at scale", "total": 0.31, "lines": {"dep": 0.111, "remote": 0.031, "ins": 0.025, "energy": 0.030, "maint": 0.038, "park": 0.024, "reg": 0.053}},
+   {"id": "ark-cc", "label": "Cybercab, 2030E, at scale", "total": 0.14, "lines": {"dep": 0.024, "remote": 0.031, "ins": 0.009, "energy": 0.016, "maint": 0.013, "park": 0.023, "reg": 0.024}}
+  ],
+  "price": {"humanRideHailUS": 2.80, "personalCarUS": 0.80, "humanRideHailChina": 0.50, "robotaxi2035": 0.25}
+ },
+ "morganStanley": [
+  {"id": "ms-waymo-dec", "label": "Waymo, operating cost", "total": 1.43, "date": "Dec 2025", "kind": "analyst", "url": "https://sherwood.news/tech/where-morgan-stanley-thinks-autonomous-taxis-will-be-in-2032/", "publisher": "Sherwood News on Morgan Stanley Research, 9 Dec 2025", "note": "Same note has Waymo falling to $0.99 by 2028."},
+  {"id": "ms-waymo-2028", "label": "Waymo, 2028E", "total": 0.99, "date": "Dec 2025", "kind": "analyst", "url": "https://sherwood.news/tech/where-morgan-stanley-thinks-autonomous-taxis-will-be-in-2032/", "publisher": "Sherwood News on Morgan Stanley Research, 9 Dec 2025", "note": ""},
+  {"id": "ms-waymo-apr", "label": "Waymo, operating cost", "total": 1.36, "date": "Apr 2026", "kind": "analyst", "url": "https://sherwood.news/tech/robotaxis-are-the-new-millennial-lifestyle-subsidy/", "publisher": "Sherwood News on Morgan Stanley Research, 20 Apr 2026", "note": "Excludes the roughly $30 an hour paid to Tesla safety monitors, per analyst Andrew Percoco."},
+  {"id": "ms-tesla-apr", "label": "Tesla Robotaxi, operating cost", "total": 0.74, "date": "Apr 2026", "kind": "analyst", "url": "https://sherwood.news/tech/robotaxis-are-the-new-millennial-lifestyle-subsidy/", "publisher": "Sherwood News on Morgan Stanley Research, 20 Apr 2026", "note": "Lines named: depreciation, cleaning, maintenance, charging, mobile operators, insurance, parking. No split published."},
+  {"id": "ms-tesla-081", "label": "Tesla Robotaxi, operating cost", "total": 0.81, "date": "Apr 2026", "kind": "press", "url": "https://tesorb.com/tesla-robotaxi-cost-per-mile-vs-waymo/", "publisher": "Tesorb, citing a Morgan Stanley note (also Autonomix Investor)", "note": "Second-hand. The $0.81 and the $0.74 above are both attributed to Morgan Stanley around April 2026 and we could not reconcile them."},
+  {"id": "ms-ride", "label": "Human-driven rideshare, cost", "total": 1.71, "date": "Apr 2026", "kind": "press", "url": "https://autonomixinvestor.com/robotaxi-cost-per-mile/", "publisher": "Autonomix Investor, citing Morgan Stanley via Motley Fool, 11 Apr 2026", "note": "Second-hand."}
+ ],
+ "tesla": {
+  "target": 0.30,
+  "targetUrl": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
+  "targetAltUrl": "https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/",
+  "targetQuote": "Are we at our goal of $0.30 today? No. Do we see a path to get to that? Yes, we do.",
+  "targetWho": "CFO Vaibhav Taneja, Q3 2026 earnings call, 21 Oct 2026",
+  "muskPerMile": 0.20,
+  "muskUrl": "https://www.teslarati.com/elon-musk-shares-incredible-detail-tesla-cybercab-efficiency/",
+  "q3Url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+  "cybercabPrice": 29990,
+  "cybercabSub": 299,
+  "cybercabUrl": "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/",
+  "cybercabUrl2": "https://247wallst.com/investing/2026/12/08/musk-admits-tesla-is-selling-its-first-29990-cybercabs-partly-because-of-a-youtubers-bet-i-do-hate-losing-bets/"
+ },
+ "ms": {
+  "podcastUrl": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/robotaxi-1-trillion-opportunity-andrew-percoco-tim-hsiao",
+  "janUrl": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/autonomous-driving-vehicles-2026-brian-nowak-andrew-percoco",
+  "insurancePerMile": 0.30,
+  "teslaVehicle": 35000,
+  "waymoVehicle": 150000
+ },
+ "human": {
+  "aaaUrl": "https://newsroom.aaa.com/wp-content/uploads/2026/09/AAA_YDC-Fact-Sheet_2026.pdf",
+  "aaa": {"dep": 4422, "finance": 1184, "insurance": 2098, "reg": 802, "fuelPerMile": 0.173, "maintPerMile": 0.117, "milesPerYear": 15000, "total15": 0.86, "total20": 0.74, "total10": 1.10},
+  "irsUrl": "https://www.irs.gov/tax-professionals/standard-mileage-rates",
+  "irs": 0.76
+ }
+}

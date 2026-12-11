@@ -50,7 +50,7 @@ ${topHeader('economics')}
   <p class="ekick"><span class="hxlive"></span>Estimator · not financial advice</p>
   <h1 class="hxh">Robotaxi economics, <em>run the numbers</em></h1>
   <p class="clede">What could Tesla's Robotaxi fleet be earning today, and what might it add to Tesla's market cap? Start from the fleet we track every day, pick a scenario or move the sliders, and see the math. Then compare real fares against Waymo, Uber and Lyft.</p>
-  <div class="ejump"><a href="#model">Estimator</a><a href="#pricing">Fare benchmarks</a><a href="#formula">How it works</a></div>
+  <div class="ejump"><a href="#model">Estimator</a><a href="#pricing">Fare benchmarks</a><a href="#formula">How it works</a><a href="/costs/">Cost per mile</a></div>
   <p class="elbl fact">Tracked facts</p>
   <div class="efacts">
     <div class="ef"><b>${N0.toLocaleString('en-US')}</b><span>Tesla Robotaxi vehicles registered in Texas (${T.models.Cybercab.toLocaleString('en-US')} Cybercab, ${T.models['Model Y'].toLocaleString('en-US')} Model Y), <a href="${esc(T.dmvUrl)}" target="_blank" rel="noopener">TxDMV</a>, ${fmtD(T.txdmvAt)}</span></div>
@@ -130,6 +130,7 @@ ${topHeader('economics')}
   <h2 id="p-h" class="ch2">Fare benchmarks: Tesla vs Waymo vs Uber and Lyft</h2>
   <p class="cnote">These are dated studies and receipt medians, not a live ticker: no operator publishes a fare feed, and prices move by trip length, time and demand. Each card shows its city, window and source. Tap a button to drop that fare into the estimator.</p>
   <div class="ebs">${bench}</div>
+  <div class="ecallout"><div><b>What does it cost Tesla to run a Robotaxi mile?</b><span>Insurance, depreciation, charging, cleaning and remote supervision, line by line from UBS, ARK and Morgan Stanley, against Tesla's $0.30 target and human-driven cars.</span></div><a class="euse" href="/costs/">Open the cost per mile page</a></div>
 </section>
 </main>
 ${footerHtml}
