@@ -1,6 +1,6 @@
 {
  "source": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs",
- "checkedAt": "2026-12-10T08:52:08+03:00",
+ "checkedAt": "2026-12-11T08:50:36+03:00",
  "totalJobs": 336,
  "skippedRemoteOrCatchAll": 4,
  "metros": {
@@ -9,32 +9,32 @@
    "firstPublished": "2025-01-23",
    "examples": [
     {
+     "id": 8471060,
+     "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
+     "location": "Mountain View, CA, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
+     "firstPublished": "2026-12-10"
+    },
+    {
+     "id": 8379913,
+     "title": "Process Excellence & Governance Manager",
+     "location": "Mountain View, CA, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8379913",
+     "firstPublished": "2026-12-10"
+    },
+    {
+     "id": 8469964,
+     "title": "Research Scientist, World Action Model",
+     "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8469964",
+     "firstPublished": "2026-12-10"
+    },
+    {
      "id": 8465430,
      "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
      "location": "Mountain View, California, United States",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
      "firstPublished": "2026-12-09"
-    },
-    {
-     "id": 8458879,
-     "title": "Staff Product Data Scientist, Expansion",
-     "location": "Mountain View, CA, US; San Francisco, CA, US",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8458879",
-     "firstPublished": "2026-12-09"
-    },
-    {
-     "id": 8470516,
-     "title": "Staff Systems Engineer, Fleet Resiliency",
-     "location": "Mountain View, CA, US; San Francisco, CA, US",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8470516",
-     "firstPublished": "2026-12-09"
-    },
-    {
-     "id": 8464008,
-     "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
-     "location": "Mountain View, California",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
-     "firstPublished": "2026-12-08"
     }
    ]
   },
@@ -73,7 +73,7 @@
    ]
   },
   "phoenix": {
-   "count": 11,
+   "count": 12,
    "firstPublished": "2026-06-26",
    "examples": [
     {
@@ -107,7 +107,7 @@
    ]
   },
   "london": {
-   "count": 20,
+   "count": 19,
    "firstPublished": "2026-02-05",
    "examples": [
     {
@@ -270,7 +270,7 @@
    ]
   },
   "new-york": {
-   "count": 17,
+   "count": 19,
    "firstPublished": "2025-12-10",
    "examples": [
     {
@@ -288,24 +288,24 @@
      "firstPublished": "2026-11-17"
     },
     {
+     "id": 8348307,
+     "title": "Utilities Program Manager, AMER",
+     "location": "Washington,  DC, USA, New York, New York, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8348307",
+     "firstPublished": "2026-11-09"
+    },
+    {
      "id": 8357254,
      "title": "Facilities Manager East & Central",
      "location": "Chicago, IL, USA; New York, NY, USA; Washington, DC, USA",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8357254",
      "firstPublished": "2026-11-06"
-    },
-    {
-     "id": 8351324,
-     "title": "Zoning Manager, US",
-     "location": "New York City, NY, USA; Washington, D.C., USA; Mountain View, CA, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8351324",
-     "firstPublished": "2026-11-05"
     }
    ]
   },
   "washington-dc": {
-   "count": 6,
-   "firstPublished": "2026-11-05",
+   "count": 7,
+   "firstPublished": "2026-08-20",
    "examples": [
     {
      "id": 8350109,
@@ -446,16 +446,9 @@
    ]
   },
   "austin": {
-   "count": 2,
+   "count": 1,
    "firstPublished": "2026-09-24",
    "examples": [
-    {
-     "id": 8244713,
-     "title": "Southwest Policy Manager",
-     "location": "Austin, TX, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8244713",
-     "firstPublished": "2026-10-27"
-    },
     {
      "id": 8231377,
      "title": "Network Operations Manager",

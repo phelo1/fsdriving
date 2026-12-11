@@ -534,9 +534,9 @@
       "live_stats_observed": [
         {
           "page": "https://www.tesla.com/fsd",
-          "observed_at": "2026-12-10T08:53:14+03:00",
-          "miles_driven": 18698651604,
-          "miles_driven_label": "18,698,651,604",
+          "observed_at": "2026-12-11T08:51:12+03:00",
+          "miles_driven": 18743845230,
+          "miles_driven_label": "18,743,845,230",
           "safety_headline": "7x Safer Than a Human Driver When FSD (Supervised) Is Engaged",
           "countries": 19,
           "countries_label": "19 Countries And Counting",
@@ -544,11 +544,11 @@
         },
         {
           "page": "https://www.tesla.com/fsd/safety",
-          "observed_at": "2026-12-10T08:53:19+03:00",
-          "miles_driven": 18698654487,
-          "miles_driven_label": "18,698,654,487",
-          "city_miles_driven": 7450785953,
-          "city_miles_driven_label": "7,450,785,953",
+          "observed_at": "2026-12-11T08:51:17+03:00",
+          "miles_driven": 18743847852,
+          "miles_driven_label": "18,743,847,852",
+          "city_miles_driven": 7469274148,
+          "city_miles_driven_label": "7,469,274,148",
           "safety_multiples_vs_estimated_us_average": {
             "fewer_major_collisions": "9x",
             "fewer_minor_collisions": "7x",

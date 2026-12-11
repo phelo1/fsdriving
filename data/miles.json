@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-10T08:53:06+03:00",
+ "checkedAt": "2026-12-11T08:51:03+03:00",
  "about": "Tesla Robotaxi autonomous miles. Three kinds of points, never mixed up: (1) measured: Tesla's Robotaxi Safety Report weekly cumulative miles (embedded on tesla.com/robotaxi/safety, closed period, 'As of' date); (2) counter: the 'Miles Driven Autonomously' number on tesla.com/robotaxi, which Tesla's page script computes from a dated anchor plus a fixed pace (an estimate, not a live feed); (3) Tesla statements (earnings, official X posts). Third-party readings of the counter are kept separately with their source. Nothing is interpolated; rates are computed only between real dated points. Refreshed by tools/miles_data.py.",
  "measured": {
   "url": "https://www.tesla.com/robotaxi/safety",
@@ -248,14 +248,21 @@
     "src": "https://www.tesla.com/robotaxi",
     "kind": "ours",
     "safetyPage": 11889239
+   },
+   {
+    "t": "2026-12-11T08:51:03+03:00",
+    "miles": 12121020,
+    "src": "https://www.tesla.com/robotaxi",
+    "kind": "ours",
+    "safetyPage": 12121033
    }
   ],
   "latest": {
-   "t": "2026-12-10T08:53:06+03:00",
-   "miles": 11889228,
+   "t": "2026-12-11T08:51:03+03:00",
+   "miles": 12121020,
    "src": "https://www.tesla.com/robotaxi",
    "kind": "ours",
-   "safetyPage": 11889239
+   "safetyPage": 12121033
   }
  },
  "statements": [
@@ -367,14 +374,14 @@
   },
   "observed": {
    "https://www.tesla.com/fsd": {
-    "t": "2026-12-10T08:53:14+03:00",
-    "total": 18698651604,
+    "t": "2026-12-11T08:51:12+03:00",
+    "total": 18743845230,
     "city": null
    },
    "https://www.tesla.com/fsd/safety": {
-    "t": "2026-12-10T08:53:19+03:00",
-    "total": 18698654487,
-    "city": 7450785953
+    "t": "2026-12-11T08:51:17+03:00",
+    "total": 18743847852,
+    "city": 7469274148
    }
   }
  }
