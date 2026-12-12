@@ -61,6 +61,30 @@
   },
   "items": [
     {
+      "id": "tesla-txdmv-2295-dec2026",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-12",
+      "title": "Tesla registers a record 337 Cybercabs in Texas, taking the Robotaxi list to 2,295",
+      "summary": "Texas DMV's public automated motor vehicle list for Tesla Robotaxi, LLC shows 2,295 registered vehicles: 1,561 Cybercabs and 734 Model Ys. That is 337 more than the 1,958 total (1,224 Cybercabs and 734 Model Ys) on the list at our 11 Dec 2026 check, and every one of the 337 added vehicles is a Cybercab. All 337 are model year 2027, going by the model year code in each VIN (derived from the VINs). Derived from the Texas DMV counts: Cybercabs are 1,561 of 2,295, or 68.0%, and the list grew 17.2% in this update. Texas AV Tracker, which snapshots the same DMV list, first recorded the new count at 00:23 UTC on 12 Dec 2026. Comparing its snapshots, 337 is the biggest single Cybercab jump on record, ahead of 285 on 26 Nov 2026 (derived). One caveat: the tracker snapshot before it is from 3 Dec, but our own daily reads of the DMV list still showed 1,958 on 11 Dec, so the 337 landed between 11 and 12 Dec. Sawyer Merritt posted the same numbers at 00:31 UTC on 12 Dec 2026: a record 337 Cybercabs, 2,295 in total and 68% Cybercabs. His post's image is a Cybercab photo, not a chart. These are statewide registrations, including vehicles that may be parked, charging or not yet in service, not a count of cars giving rides.",
+      "sources": [
+        {
+          "label": "Texas DMV, Tesla Robotaxi LLC automated vehicle list",
+          "url": "https://txmccs.txdmv.gov/automated-vehicles/operators/AV8313426653583",
+          "primary": true
+        },
+        {
+          "label": "Texas AV Tracker (TxDMV snapshots)",
+          "url": "https://texasavtracker.com/tesla"
+        },
+        {
+          "label": "Sawyer Merritt on X (public report of the same count)",
+          "url": "https://x.com/SawyerMerritt/status/2131547392231063673"
+        }
+      ],
+      "link": "/#fleet"
+    },
+    {
       "id": "fsd-south-america-soon-dec2026",
       "kind": "confirmed",
       "status": "Confirmed",
