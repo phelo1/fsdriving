@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T05:50:36Z",
+ "checkedAt": "2026-12-12T05:54:10Z",
  "about": "Automated vehicles registered to each operator on the Texas DMV automated motor vehicle list. Registered, not necessarily on the road at the same time.",
  "sources": {
   "txdmv": {
@@ -24,18 +24,18 @@
  "operators": {
   "tesla": {
    "txdmvModels": {
-    "Cybercab": 1224,
+    "Cybercab": 1561,
     "Model Y": 734
    },
-   "txdmvModelsAt": "2026-12-11T05:50:36Z",
+   "txdmvModelsAt": "2026-12-12T05:54:10Z",
    "cybercabVin": {
-    "highestSerial": 5369,
+    "highestSerial": 6278,
     "lowestSerial": 1291,
-    "registeredCount": 1224,
-    "registrationRatePct": 22.8,
+    "registeredCount": 1561,
+    "registrationRatePct": 24.9,
     "modelYears": {
      "2026": 573,
-     "2027": 651
+     "2027": 988
     },
     "bucketSize": 500,
     "buckets": [
@@ -120,12 +120,28 @@
       "pct": 57.2
      },
      {
-      "label": "#5,001 to #5,369",
+      "label": "#5,001 to #5,500",
       "start": 5001,
-      "end": 5369,
-      "registered": 279,
-      "batchSize": 369,
-      "pct": 75.6
+      "end": 5500,
+      "registered": 341,
+      "batchSize": 500,
+      "pct": 68.2
+     },
+     {
+      "label": "#5,501 to #6,000",
+      "start": 5501,
+      "end": 6000,
+      "registered": 188,
+      "batchSize": 500,
+      "pct": 37.6
+     },
+     {
+      "label": "#6,001 to #6,278",
+      "start": 6001,
+      "end": 6278,
+      "registered": 87,
+      "batchSize": 278,
+      "pct": 31.3
      }
     ],
     "history": [
@@ -340,10 +356,17 @@
       "src": "tracker"
      },
      {
-      "t": "2026-12-11T05:50:36Z",
-      "highestSerial": 5369,
-      "registeredCount": 1224,
-      "registrationRatePct": 22.8,
+      "t": "2026-12-12T00:23:43.600Z",
+      "highestSerial": 6278,
+      "registeredCount": 1561,
+      "registrationRatePct": 24.9,
+      "src": "tracker"
+     },
+     {
+      "t": "2026-12-12T05:54:10Z",
+      "highestSerial": 6278,
+      "registeredCount": 1561,
+      "registrationRatePct": 24.9,
       "src": "txdmv"
      }
     ],
@@ -379,6 +402,14 @@
       "registeredCount": 1107,
       "registrationRatePct": 20.6,
       "src": "tracker"
+     },
+     {
+      "serial": 6000,
+      "t": "2026-12-12T00:23:43.600Z",
+      "highestSerial": 6278,
+      "registeredCount": 1561,
+      "registrationRatePct": 24.9,
+      "src": "tracker"
      }
     ],
     "method": "Serial = VIN positions 12 to 17 of every Cybercab VIN (5YJ, model A, plant A) on the TxDMV list. History points come from Texas AV Tracker snapshots, each of which carries the full VIN list it saw, plus our own daily TxDMV reading."
@@ -386,12 +417,12 @@
    "name": "Tesla Robotaxi, LLC",
    "av": "AV8313426653583",
    "grantedAt": "2026-05-14T20:25:27.417266+00:00",
-   "txdmvTotal": 1958,
-   "txdmvAt": "2026-12-11T05:50:36Z",
-   "trackerTotal": 1958,
-   "trackerCheckedAt": "2026-12-11T05:49:50.366Z",
+   "txdmvTotal": 2295,
+   "txdmvAt": "2026-12-12T05:54:10Z",
+   "trackerTotal": 2295,
+   "trackerCheckedAt": "2026-12-12T05:53:51.327Z",
    "models": {
-    "Cybercab": 1224,
+    "Cybercab": 1561,
     "Model Y": 734
    },
    "series": [
@@ -616,8 +647,13 @@
      "src": "tracker"
     },
     {
-     "t": "2026-12-11T05:50:36Z",
-     "n": 1958,
+     "t": "2026-12-12T00:23:43.600Z",
+     "n": 2295,
+     "src": "tracker"
+    },
+    {
+     "t": "2026-12-12T05:54:10Z",
+     "n": 2295,
      "src": "txdmv"
     }
    ],
@@ -628,9 +664,9 @@
    "av": "AV8712526941758",
    "grantedAt": "2026-05-05T21:48:01.185924+00:00",
    "txdmvTotal": 1535,
-   "txdmvAt": "2026-12-11T05:50:36Z",
+   "txdmvAt": "2026-12-12T05:54:10Z",
    "trackerTotal": 1535,
-   "trackerCheckedAt": "2026-12-11T05:50:50.083Z",
+   "trackerCheckedAt": "2026-12-12T05:53:51.327Z",
    "models": {
     "RT": 643,
     "I-PACE": 892
@@ -822,7 +858,7 @@
      "src": "tracker"
     },
     {
-     "t": "2026-12-11T05:50:36Z",
+     "t": "2026-12-12T05:54:10Z",
      "n": 1535,
      "src": "txdmv"
     }

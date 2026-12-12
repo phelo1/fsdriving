@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "about": "Tesla Robotaxi service launches by metro, plus the earliest dated hiring signal we could source for each. Dates are as reported; 'reported-by' means the posting existed by that date (it may have gone up earlier), so lead times are minimums. Nothing here is guessed: if no credible date was found the field is null and the site says so.",
   "signalKinds": {
     "fleet-support": "A Robotaxi (or Rideshare) Fleet Support role, the same family this site tracks",
@@ -392,6 +392,27 @@
         ]
       },
       "milestones": [
+        {
+          "date": "2026-12-10",
+          "text": "Cybercab public rides open in Miami (11 a.m. ET), the first Cybercab city outside Texas. Tesla said all Cybercab rides there are $5 for now. NBC 6 reported more than 200 Cybercabs in Miami-Dade. This is a vehicle addition: Model Y driverless rides have run in Miami since 3 Jul 2026.",
+          "sources": [
+            {
+              "publisher": "NBC 6 South Florida",
+              "title": "Tesla launches Cybercab service in Miami with $5 rides",
+              "url": "https://www.nbcmiami.com/news/local/tesla-launches-cybercab-service-in-miami-with-5-rides/3899184/"
+            },
+            {
+              "publisher": "CBS Miami",
+              "title": "Tesla launches driverless Cybercab rides in Miami, marking its first expansion outside Texas",
+              "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/"
+            },
+            {
+              "publisher": "Teslarati",
+              "title": "Tesla expands driverless Cybercab Robotaxi rides to Miami",
+              "url": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/"
+            }
+          ]
+        },
         {
           "date": "2026-12-07",
           "text": "Official @robotaxi post, \"Serving more of Miami\", with a map of the old (white) and new (blue) geofences. The new boundary keeps Miami International Airport and downtown Miami, then adds an arm across Biscayne Bay onto Miami Beach, more of Doral and Sweetwater to the west, and Coral Gables and South Miami to the south. On Tesla's map the Miami Beach coverage stops short of Surfside. Tesla did not publish a square-mileage figure. Independent trackers measuring that official map put the new area at about 125 square miles, up from about 59 (Robotaxi Tracker's changelog: 59.2 to 125, a gain of 65.3; The Tesla Newswire: about 59 to about 124; AVwhere: about 60 to about 126). Those numbers are tracker estimates, not Tesla's. The post came three days before the official Cybercab date Tesla already teased for Miami (10 Dec 2026). The expansion post itself did not mention Cybercab, and Cybercab rides are not live in Miami yet.",
