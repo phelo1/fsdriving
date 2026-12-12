@@ -13,7 +13,7 @@ export function newsHtml({ N, esc, headTags, topHeader, footerHtml, css }) {
   const cnt = k => I.filter(i => i.verdict === k).length;
   const L = N.lead;
   const story = i => `<article class="nstory" id="n-${esc(i.id)}"><div class="nmeta">${pill(i.status)}<time datetime="${esc(i.date)}">${fmtD(i.date)}</time></div>
-<h3>${esc(i.title)}</h3><p>${esc(i.summary)}</p>${srcs(i.sources)}${i.link ? `<a class="nmore" href="${esc(i.link)}">${i.link === '/fsd' ? 'FSD versions tracker' : 'Robotaxi tracker'} &#8594;</a>` : ''}</article>`;
+<h3>${esc(i.title)}</h3><p>${esc(i.summary)}</p>${srcs(i.sources)}${i.link ? `<a class="nmore" href="${esc(i.link)}">${i.link.startsWith('/fsd') ? 'FSD versions tracker' : 'Robotaxi tracker'} &#8594;</a>` : ''}</article>`;
   const inc = i => `<article class="ninc ${VERD[i.verdict][1]}" data-v="${i.verdict}" id="i-${esc(i.id)}">
 <div class="nmeta"><span class="nverd ${VERD[i.verdict][1]}">${VERD[i.verdict][0]}</span><time datetime="${esc(i.date)}">${esc(i.dateLabel || fmtD(i.date))}</time><span class="nloc">${esc(i.location)}</span></div>
 <h3>${esc(i.title)}</h3>

@@ -3,6 +3,26 @@
   "about": "No version numbers, build strings, or dates were invented. Every version entry has a verified date and a clickable source URL. Where a figure is Tesla marketing, a roadmap claim, or only reported by a tracker, it is labeled as such.",
   "releases": [
     {
+      "v": "FSD Supervised coming soon to South America",
+      "fw": null,
+      "date": "2026-12-12",
+      "tracks": [
+        "hw4"
+      ],
+      "kind": "planned",
+      "fleet": "Chile, Colombia, Uruguay, Argentina (announced, not live yet)",
+      "text": "Company-reported: Tesla's official Latin America account, Tesla Latinoamérica (@Tesla_LatAm), posted at 01:12 UTC on 12 Dec 2026: \"Tesla FSD Supervisado llega a Sudamérica. El lanzamiento comenzará pronto en Chile, Colombia, Uruguay y Argentina\", with a 33-second video. In English: FSD Supervised is coming to South America, and the launch will begin soon in Chile, Colombia, Uruguay and Argentina. Tesla gave no date, no order and no list of eligible cars, so this is an announcement, not a launch. FSD (Supervised) is not live for customers in any of the four countries yet. Two days earlier, on 10 Dec 2026, the same account posted \"FSD V14 disponible para empleados en Latino America\" (FSD V14 available for employees in Latin America), without naming countries. In Latin America, FSD (Supervised) has been available to customers in Mexico since February 2025.",
+      "src": [
+        "https://x.com/Tesla_LatAm/status/2131557887994740787",
+        "https://x.com/TeslaSI/status/2131568138244493535",
+        "https://x.com/Tesla_LatAm/status/2131125138666197022",
+        "https://eletric-vehicles.com/tesla/tesla-says-fsd-coming-soon-to-four-south-american-countries/",
+        "https://driveteslacanada.ca/news/tesla-fsd-supervised-south-america-launch/",
+        "https://www.autoblog.com.uy/2026/12/tesla-habilita-el-full-self-driving.html",
+        "https://www.teslarati.com/tesla-fsd-supervised-rollout-mexico/"
+      ]
+    },
+    {
       "v": "Tesla Assisted Driving China OTA",
       "fw": "2026.26.300.12 / 2026.14.300.5",
       "date": "2026-12-04",
@@ -1168,5 +1188,100 @@
         "Tesla's 25x / 7x / 9x safety claims should be shown as Tesla's figures with a link to tesla.com/fsd/safety and the methodology caveats, not as independently verified facts."
       ]
     }
+  },
+  "latam": {
+    "checkedAt": "2026-12-12",
+    "heading": "Latin America: where FSD (Supervised) stands",
+    "intro": "On 12 Dec 2026 Tesla's Latin America account said FSD (Supervised) \"will begin soon\" in Chile, Colombia, Uruguay and Argentina. That's an announcement, not a launch: no date was given, and it isn't live for customers in any of the four yet.",
+    "quote": {
+      "es": "Tesla FSD Supervisado llega a Sudamérica. El lanzamiento comenzará pronto en Chile, Colombia, Uruguay y Argentina",
+      "en": "Tesla FSD Supervised arrives in South America. The launch will begin soon in Chile, Colombia, Uruguay and Argentina",
+      "by": "Tesla Latinoamérica (@Tesla_LatAm)",
+      "when": "12 Dec 2026, 01:12 UTC",
+      "url": "https://x.com/Tesla_LatAm/status/2131557887994740787"
+    },
+    "groups": [
+      {
+        "id": "coming",
+        "badge": [
+          "fb-soon",
+          "Coming soon"
+        ],
+        "label": "Company-reported",
+        "title": "Announced for South America",
+        "countries": [
+          {
+            "flag": "🇨🇱",
+            "name": "Chile"
+          },
+          {
+            "flag": "🇨🇴",
+            "name": "Colombia"
+          },
+          {
+            "flag": "🇺🇾",
+            "name": "Uruguay"
+          },
+          {
+            "flag": "🇦🇷",
+            "name": "Argentina"
+          }
+        ],
+        "text": "Tesla says the launch will begin soon in all four, its South American markets. No date, rollout order or eligible cars named. Not live for customers yet.",
+        "src": [
+          "https://x.com/Tesla_LatAm/status/2131557887994740787",
+          "https://x.com/TeslaSI/status/2131568138244493535"
+        ]
+      },
+      {
+        "id": "avail",
+        "badge": [
+          "fb-live",
+          "Available"
+        ],
+        "label": "Company-reported",
+        "title": "Already available in Latin America",
+        "countries": [
+          {
+            "flag": "🇲🇽",
+            "name": "Mexico"
+          },
+          {
+            "flag": "🇵🇷",
+            "name": "Puerto Rico"
+          }
+        ],
+        "text": "Mexico got FSD (Supervised) in February 2025, when Tesla AI replied \"¡Hola México!\" to owners' posts. Mexico and Puerto Rico are both on the approved-markets list we recorded from Tesla's FSD safety page.",
+        "src": [
+          "https://www.teslarati.com/tesla-fsd-supervised-rollout-mexico/",
+          "https://www.theverge.com/news/610515/tesla-fsd-mexico-launch",
+          "https://www.tesla.com/fsd/safety"
+        ]
+      },
+      {
+        "id": "staff",
+        "badge": [
+          "fb-lite",
+          "Employees only"
+        ],
+        "label": "Company-reported",
+        "title": "FSD V14 for staff in Latin America",
+        "countries": [],
+        "text": "On 10 Dec 2026 Tesla Latinoamérica posted \"FSD V14 disponible para empleados en Latino America\" (FSD V14 available for employees in Latin America). It didn't say which countries.",
+        "src": [
+          "https://x.com/Tesla_LatAm/status/2131125138666197022",
+          "https://teslanorth.com/2026/12/10/tesla-fsd-v14-employees-latin-america/"
+        ]
+      }
+    ],
+    "note": "Heads up: EV (eletric-vehicles.com) reports that Tesla's FSD safety page now names Argentina, Chile, Colombia and Uruguay among 24 markets with \"successful rollouts already in place\". We couldn't load tesla.com to check that ourselves, and Tesla's own 12 Dec post says the launch \"will begin soon\", so we list the four as coming soon, not live.",
+    "noteSrc": [
+      "https://eletric-vehicles.com/tesla/tesla-says-fsd-coming-soon-to-four-south-american-countries/"
+    ],
+    "coverage": [
+      "https://eletric-vehicles.com/tesla/tesla-says-fsd-coming-soon-to-four-south-american-countries/",
+      "https://driveteslacanada.ca/news/tesla-fsd-supervised-south-america-launch/",
+      "https://www.autoblog.com.uy/2026/12/tesla-habilita-el-full-self-driving.html"
+    ]
   }
 }

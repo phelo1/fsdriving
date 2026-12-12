@@ -1,6 +1,6 @@
 // Builds dist/fsd/index.html from data/fsd.json (verified research, every claim linked). No facts are added here.
 const LBL = [[/notateslaapp\.com\/software-updates/, 'Not a Tesla App release notes'], [/notateslaapp\.com/, 'Not a Tesla App'], [/teslascope\.com/, 'Teslascope'],
-  [/fsdupdate\.com/, 'FSD Update'], [/x\.com\/Tesla\//, 'Tesla on X'], [/x\.com\/elonmusk/, 'Elon Musk on X'], [/x\.com\/aelluswamy/, 'Ashok Elluswamy on X'],
+  [/fsdupdate\.com/, 'FSD Update'], [/x\.com\/Tesla\//, 'Tesla on X'], [/x\.com\/Tesla_LatAm/, 'Tesla Latinoamérica on X'], [/x\.com\/TeslaSI/, 'Tesla Super Intelligence on X'], [/x\.com\/elonmusk/, 'Elon Musk on X'], [/x\.com\/aelluswamy/, 'Ashok Elluswamy on X'],
   [/x\.com\/tesla_semi/, 'Tesla Semi on X'], [/tesla\.com\/fsd\/safety/, 'Tesla FSD safety report'], [/tesla\.com\/fsd/, 'tesla.com/fsd'], [/tesla\.com/, 'tesla.com'],
   [/teslarati\.com/, 'Teslarati'], [/electrek\.co/, 'Electrek'], [/cnbc\.com/, 'CNBC'], [/freightwaves\.com/, 'FreightWaves'], [/frandroid\.com/, 'Frandroid'],
   [/theverge\.com/, 'The Verge'], [/teslaoracle\.com/, 'Tesla Oracle'], [/autopilotreview\.com/, 'Autopilot Review']];
@@ -78,6 +78,13 @@ ${topHeader('fsd')}
 <section class="csec" aria-labelledby="fm-h"><h2 id="fm-h" class="ch2">Four tracks, one glance</h2>
 <p class="cnote">Latest confirmed build per vehicle line. &#8599; links go to the source.</p>
 <div class="fgrid">${cards}</div></section>
+${F.latam ? (() => { const A = F.latam; const card = g => `<article class="fla ${g.id}"><header class="flah"><span class="fbadge ${g.badge[0]}">${esc(g.badge[1])}</span><span class="flab">${esc(g.label)}</span></header>
+<h3>${esc(g.title)}</h3>${g.countries.length ? `<ul class="flc">${g.countries.map(c => `<li><span aria-hidden="true">${c.flag}</span>${esc(c.name)}</li>`).join('')}</ul>` : ''}<p>${esc(g.text)}</p>${srcs(g.src)}</article>`;
+return `<section class="csec" id="latam" aria-labelledby="fl-h"><h2 id="fl-h" class="ch2">${esc(A.heading)}</h2>
+<p class="cnote">${esc(A.intro)} Checked ${fmtD(A.checkedAt)}.</p>
+<blockquote class="flq"><p lang="es">${esc(A.quote.es)}</p><p class="flen">${esc(A.quote.en)}</p><footer>${esc(A.quote.by)} &middot; ${esc(A.quote.when)} &middot; <a href="${esc(A.quote.url)}" target="_blank" rel="noopener">View on X &#8599;</a></footer></blockquote>
+<div class="flagrid">${A.groups.map(card).join('')}</div>
+<p class="cnote flnote">${esc(A.note)} ${mini(A.noteSrc)} Coverage: ${srcs(A.coverage)}</p></section>`; })() : ''}
 <section class="csec" aria-labelledby="fv-h"><h2 id="fv-h" class="ch2">What v15 brings, as Tesla pitches it</h2>
 <div class="ffeat">${v15}</div><p class="cnote">Feature names from <a href="${esc(O.url)}" target="_blank" rel="noopener">tesla.com/fsd</a>. Full list in the <a href="${esc(nata(L4.firmware))}" target="_blank" rel="noopener">${esc(L4.firmware)} release notes</a>.</p></section>
 <section class="csec" aria-labelledby="ft-h"><h2 id="ft-h" class="ch2">Release timeline</h2>

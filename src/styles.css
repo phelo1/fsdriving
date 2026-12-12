@@ -905,3 +905,24 @@ footer p{margin:6px 0}footer a{color:var(--ink)}
 .ecallout{margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid rgba(76,195,255,.3);border-radius:18px;padding:14px 18px;background:linear-gradient(90deg,rgba(76,195,255,.1),rgba(122,92,255,.07))}.ecallout b{color:#fff;font-size:15px}.ecallout span{display:block;color:#aeb4c3;font-size:13px;margin-top:2px}.ecallout a.euse{text-decoration:none}
 @media (max-width:900px){.clns{grid-template-columns:1fr}}
 @media (max-width:760px){.cchart{--lw:0px;padding:14px 12px 16px}.crow{grid-template-columns:1fr;gap:4px}.cmarks{margin-left:0}.caxis{margin-left:0}.cmark span{font-size:9.5px}.ccr{grid-template-columns:110px minmax(0,1fr) 48px}.cctrip{grid-template-columns:1fr 1fr}}
+
+/* FSD page: Latin America availability */
+#latam{scroll-margin-top:90px}
+.flq{position:relative;margin:14px 0 16px;padding:20px clamp(18px,3vw,30px);border-radius:18px;border:1px solid rgba(143,180,255,.22);background:radial-gradient(120% 160% at 0% 0%,rgba(76,195,255,.16),transparent 55%),radial-gradient(120% 160% at 100% 100%,rgba(185,156,255,.14),transparent 55%),linear-gradient(160deg,rgba(20,24,38,.85),rgba(9,10,16,.85));overflow:hidden}
+.flq::before{content:"\201C";position:absolute;right:18px;top:-26px;font-size:150px;line-height:1;color:rgba(255,255,255,.06);font-weight:800}
+.flq p{margin:0;font-size:clamp(19px,2.3vw,28px);font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1.2;max-width:900px}
+.flq .flen{margin-top:8px;font-size:clamp(13px,1.3vw,15px);font-weight:500;color:#aeb4c3;letter-spacing:0}
+.flq footer{margin:12px 0 0;padding:0;border:0;max-width:none;font-size:12.5px;color:var(--mut)}.flq footer a{color:#8fb4ff}
+.flagrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px}
+.fla{border:1px solid var(--line);border-radius:18px;padding:16px 18px;background:linear-gradient(160deg,rgba(20,24,38,.7),rgba(9,10,16,.7));min-width:0}
+.fla.soon{border-color:rgba(255,210,122,.35);box-shadow:0 0 40px rgba(255,210,122,.06) inset}
+.flah{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.fbadge.fb-soon{background:rgba(255,210,122,.14);color:#ffd27a;border:1px solid rgba(255,210,122,.45)}
+.flab{font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+.fla h3{margin:12px 0 8px;font-size:17px;color:#fff}
+.fla p{margin:8px 0 10px;color:#d7dbe6;font-size:13.5px}
+.flc{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.flc li{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,210,122,.3);background:rgba(255,210,122,.07);font-weight:700;color:#fff;font-size:14px}
+.flc li span{font-size:18px}
+.flnote{margin-top:12px}.flnote .csrcs{display:inline-flex;margin-left:4px}
+@media (max-width:1000px){.flagrid{grid-template-columns:1fr}}
