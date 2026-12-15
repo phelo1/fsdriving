@@ -1,13 +1,27 @@
 {
  "source": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs",
- "checkedAt": "2026-12-12T08:54:10+03:00",
- "totalJobs": 332,
+ "checkedAt": "2026-12-15T08:49:12+03:00",
+ "totalJobs": 331,
  "skippedRemoteOrCatchAll": 3,
  "metros": {
   "bay-area": {
-   "count": 246,
+   "count": 245,
    "firstPublished": "2025-01-23",
    "examples": [
+    {
+     "id": 8470588,
+     "title": "Senior Staff Integrated Hardware Systems Engineer",
+     "location": "Mountain View, CA, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8470588",
+     "firstPublished": "2026-12-14"
+    },
+    {
+     "id": 8474462,
+     "title": "Staff Technical Lead Manager,Driver Refinement and Validation",
+     "location": "Mountain View, California",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8474462",
+     "firstPublished": "2026-12-13"
+    },
     {
      "id": 8415403,
      "title": "Penetration Tester",
@@ -20,20 +34,6 @@
      "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
      "location": "Mountain View, CA, USA",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
-     "firstPublished": "2026-12-10"
-    },
-    {
-     "id": 8379913,
-     "title": "Process Excellence & Governance Manager",
-     "location": "Mountain View, CA, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8379913",
-     "firstPublished": "2026-12-10"
-    },
-    {
-     "id": 8469964,
-     "title": "Research Scientist, World Action Model",
-     "location": "Mountain View, CA, USA; San Francisco, CA, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8469964",
      "firstPublished": "2026-12-10"
     }
    ]

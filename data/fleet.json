@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-12T05:54:10Z",
+ "checkedAt": "2026-12-15T05:49:12Z",
  "about": "Automated vehicles registered to each operator on the Texas DMV automated motor vehicle list. Registered, not necessarily on the road at the same time.",
  "sources": {
   "txdmv": {
@@ -27,7 +27,7 @@
     "Cybercab": 1561,
     "Model Y": 734
    },
-   "txdmvModelsAt": "2026-12-12T05:54:10Z",
+   "txdmvModelsAt": "2026-12-15T05:49:12Z",
    "cybercabVin": {
     "highestSerial": 6278,
     "lowestSerial": 1291,
@@ -363,7 +363,7 @@
       "src": "tracker"
      },
      {
-      "t": "2026-12-12T05:54:10Z",
+      "t": "2026-12-15T05:49:12Z",
       "highestSerial": 6278,
       "registeredCount": 1561,
       "registrationRatePct": 24.9,
@@ -418,9 +418,9 @@
    "av": "AV8313426653583",
    "grantedAt": "2026-05-14T20:25:27.417266+00:00",
    "txdmvTotal": 2295,
-   "txdmvAt": "2026-12-12T05:54:10Z",
+   "txdmvAt": "2026-12-15T05:49:12Z",
    "trackerTotal": 2295,
-   "trackerCheckedAt": "2026-12-12T05:53:51.327Z",
+   "trackerCheckedAt": "2026-12-15T05:49:34.003Z",
    "models": {
     "Cybercab": 1561,
     "Model Y": 734
@@ -652,7 +652,7 @@
      "src": "tracker"
     },
     {
-     "t": "2026-12-12T05:54:10Z",
+     "t": "2026-12-15T05:49:12Z",
      "n": 2295,
      "src": "txdmv"
     }
@@ -663,13 +663,13 @@
    "name": "Waymo LLC",
    "av": "AV8712526941758",
    "grantedAt": "2026-05-05T21:48:01.185924+00:00",
-   "txdmvTotal": 1535,
-   "txdmvAt": "2026-12-12T05:54:10Z",
-   "trackerTotal": 1535,
-   "trackerCheckedAt": "2026-12-12T05:53:51.327Z",
+   "txdmvTotal": 1580,
+   "txdmvAt": "2026-12-15T05:49:12Z",
+   "trackerTotal": 1580,
+   "trackerCheckedAt": "2026-12-15T05:50:30.012Z",
    "models": {
-    "RT": 643,
-    "I-PACE": 892
+    "I-PACE": 916,
+    "RT": 664
    },
    "series": [
     {
@@ -858,8 +858,13 @@
      "src": "tracker"
     },
     {
-     "t": "2026-12-12T05:54:10Z",
-     "n": 1535,
+     "t": "2026-12-14T17:18:46.422Z",
+     "n": 1580,
+     "src": "tracker"
+    },
+    {
+     "t": "2026-12-15T05:49:12Z",
+     "n": 1580,
      "src": "txdmv"
     }
    ],

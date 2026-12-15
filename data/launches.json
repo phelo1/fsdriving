@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "about": "Tesla Robotaxi service launches by metro, plus the earliest dated hiring signal we could source for each. Dates are as reported; 'reported-by' means the posting existed by that date (it may have gone up earlier), so lead times are minimums. Nothing here is guessed: if no credible date was found the field is null and the site says so.",
   "signalKinds": {
     "fleet-support": "A Robotaxi (or Rideshare) Fleet Support role, the same family this site tracks",
@@ -371,7 +371,7 @@
       "radiusMi": 20,
       "status": "live",
       "currentMode": "driverless",
-      "currentModeNote": "Reported as driverless Model Ys only so far. Official @robotaxi map on 7 Dec 2026 expanded the service area west through Doral and Sweetwater, south through Coral Gables and South Miami, and east across Biscayne Bay to Miami Beach. Tesla's official Robotaxi account announced Cybercab for 10 Dec 2026; it is not live yet. Tesla hasn't said whether every Model Y is unsupervised.",
+      "currentModeNote": "Reported as driverless Model Ys only so far. Official @robotaxi map on 7 Dec 2026 expanded the service area west through Doral and Sweetwater, south through Coral Gables and South Miami, and east across Biscayne Bay to Miami Beach. Cybercab public rides opened on 10 Dec 2026 (see milestones). Tesla hasn't said whether every Model Y is unsupervised.",
       "uncertain": "Driverless status is from reporting, not a Tesla statement.",
       "launch": {
         "date": "2026-07-03",
