@@ -568,5 +568,10 @@
   "lat": 37.8044557,
   "lon": -122.271356,
   "name": "Oakland, Alameda County, California, United States"
+ },
+ "Saint-ouen-sur-seine, FR": {
+  "lat": 48.911729,
+  "lon": 2.334267,
+  "name": "Saint-Ouen-sur-Seine, Saint-Denis, Seine-Saint-Denis, Île-de-France, France métropolitaine, 93400, France"
  }
 }

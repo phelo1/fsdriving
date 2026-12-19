@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "about": "Tesla Robotaxi service launches by metro, plus the earliest dated hiring signal we could source for each. Dates are as reported; 'reported-by' means the posting existed by that date (it may have gone up earlier), so lead times are minimums. Nothing here is guessed: if no credible date was found the field is null and the site says so.",
   "signalKinds": {
     "fleet-support": "A Robotaxi (or Rideshare) Fleet Support role, the same family this site tracks",
@@ -128,6 +128,32 @@
               "publisher": "Sawyer Merritt on X",
               "title": "Quoted post on Tesla's Austin Robotaxi service-area expansion",
               "url": "https://x.com/SawyerMerritt/status/2128230550578053521"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "text": "After a driverless Cybercab with no passengers hit a guardrail end cap on RM 620 in Round Rock on 15 Dec 2026 (no injuries; Round Rock police said it took evasive action), Tesla suspended Robotaxi service in Round Rock on 16 Dec 2026, and riders reported 'Service blocked' for Round Rock, Pflugerville and Hutto. By the evening of 17 Dec 2026 local trips within Round Rock could be booked again on local streets, while roads with 45 mph or higher speed limits appeared restricted across the Austin area, which riders said effectively cut Round Rock off from Austin. Tesla has not commented or said when full access returns. This is a temporary restriction inside the live Austin metro, not a launch change.",
+          "sources": [
+            {
+              "publisher": "TechCrunch",
+              "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+              "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+            },
+            {
+              "publisher": "Electrek",
+              "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+              "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+            },
+            {
+              "publisher": "Drive Tesla Canada",
+              "title": "Tesla Splits Austin Robotaxi Service Area in Two Following Cybercab Crash",
+              "url": "https://driveteslacanada.ca/news/tesla-cybercab-crash-round-rock-robotaxi-restrictions/"
+            },
+            {
+              "publisher": "KXAN",
+              "title": "Cybercab service paused in Round Rock, Pflugerville after crash",
+              "url": "https://www.kxan.com/news/local/cybercab-service-paused-in-round-rock-pflugerville-after-crash/"
             }
           ]
         }

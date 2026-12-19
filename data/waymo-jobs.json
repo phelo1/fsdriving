@@ -1,13 +1,27 @@
 {
  "source": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs",
- "checkedAt": "2026-12-15T08:49:12+03:00",
- "totalJobs": 331,
- "skippedRemoteOrCatchAll": 3,
+ "checkedAt": "2026-12-19T08:56:14+03:00",
+ "totalJobs": 314,
+ "skippedRemoteOrCatchAll": 4,
  "metros": {
   "bay-area": {
-   "count": 245,
+   "count": 228,
    "firstPublished": "2025-01-23",
    "examples": [
+    {
+     "id": 8495382,
+     "title": "Staff Machine Learning Engineer, Special Vehicle Compliance",
+     "location": "Mountain View, CA, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8495382",
+     "firstPublished": "2026-12-16"
+    },
+    {
+     "id": 8487535,
+     "title": "Staff Systems Engineer, Vehicle Controls (Autonomous Driving & Active Safety)",
+     "location": "Mountain View, CA, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8487535",
+     "firstPublished": "2026-12-16"
+    },
     {
      "id": 8470588,
      "title": "Senior Staff Integrated Hardware Systems Engineer",
@@ -21,20 +35,6 @@
      "location": "Mountain View, California",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8474462",
      "firstPublished": "2026-12-13"
-    },
-    {
-     "id": 8415403,
-     "title": "Penetration Tester",
-     "location": "Mountain View, CA, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8415403",
-     "firstPublished": "2026-12-11"
-    },
-    {
-     "id": 8471060,
-     "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
-     "location": "Mountain View, CA, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
-     "firstPublished": "2026-12-10"
     }
    ]
   },
@@ -106,8 +106,42 @@
     }
    ]
   },
+  "tokyo": {
+   "count": 6,
+   "firstPublished": "2026-11-09",
+   "examples": [
+    {
+     "id": 8329369,
+     "title": "Certified Operations Manager - Autonomous Vehicle Operations / 運行管理責任者（有資格者） - 自律走行車両の運行",
+     "location": "Tokyo, Japan",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8329369",
+     "firstPublished": "2026-12-16"
+    },
+    {
+     "id": 8353955,
+     "title": "不動産マネージャー（日本） / Real Estate Manager, Japan",
+     "location": "Tokyo, Japan",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8353955",
+     "firstPublished": "2026-12-01"
+    },
+    {
+     "id": 8407495,
+     "title": "建設プロジェクトスペシャリスト（日本）/ Construction Project Specialist, Japan",
+     "location": "Tokyo, Japan",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8407495",
+     "firstPublished": "2026-12-01"
+    },
+    {
+     "id": 8383986,
+     "title": "Vehicle Outbound Logistics Manager, APAC / 車両アウトバウンド物流マネージャー（APAC)",
+     "location": "Tokyo, Japan",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8383986",
+     "firstPublished": "2026-11-13"
+    }
+   ]
+  },
   "london": {
-   "count": 18,
+   "count": 16,
    "firstPublished": "2026-02-05",
    "examples": [
     {
@@ -141,9 +175,16 @@
    ]
   },
   "singapore": {
-   "count": 8,
+   "count": 9,
    "firstPublished": "2026-10-12",
    "examples": [
+    {
+     "id": 8349830,
+     "title": "Rapid Deploy Specialist, APAC",
+     "location": "Singapore",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8349830",
+     "firstPublished": "2026-12-15"
+    },
     {
      "id": 8386437,
      "title": "Construction Project Specialist, APAC",
@@ -163,13 +204,6 @@
      "title": "Emergency Services Liaison, Singapore",
      "location": "Singapore, Singapore",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8248451",
-     "firstPublished": "2026-11-10"
-    },
-    {
-     "id": 8231680,
-     "title": "Singapore Market Operations Lead",
-     "location": "Singapore",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8231680",
      "firstPublished": "2026-11-10"
     }
    ]
@@ -274,6 +308,13 @@
    "firstPublished": "2025-12-10",
    "examples": [
     {
+     "id": 8495497,
+     "title": "Strategic Partnerships Development Manager - International Ride Hailing Operations",
+     "location": "New York City, New York, USA; Washington, D.C., USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8495497",
+     "firstPublished": "2026-12-16"
+    },
+    {
      "id": 8350109,
      "title": "Rapid Deploy Specialist, AMER East",
      "location": "New York City, NY, USA; Washington, DC, USA",
@@ -293,20 +334,20 @@
      "location": "Washington,  DC, USA, New York, New York, USA",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8348307",
      "firstPublished": "2026-11-09"
-    },
-    {
-     "id": 8357254,
-     "title": "Facilities Manager East & Central",
-     "location": "Chicago, IL, USA; New York, NY, USA; Washington, DC, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8357254",
-     "firstPublished": "2026-11-06"
     }
    ]
   },
   "washington-dc": {
-   "count": 7,
+   "count": 8,
    "firstPublished": "2026-08-20",
    "examples": [
+    {
+     "id": 8495497,
+     "title": "Strategic Partnerships Development Manager - International Ride Hailing Operations",
+     "location": "New York City, New York, USA; Washington, D.C., USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8495497",
+     "firstPublished": "2026-12-16"
+    },
     {
      "id": 8350109,
      "title": "Rapid Deploy Specialist, AMER East",
@@ -327,81 +368,6 @@
      "location": "Chicago, Illinois, USA; New York City, New York, USA; Washington, D.C., USA",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8353971",
      "firstPublished": "2026-11-17"
-    },
-    {
-     "id": 8357254,
-     "title": "Facilities Manager East & Central",
-     "location": "Chicago, IL, USA; New York, NY, USA; Washington, DC, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8357254",
-     "firstPublished": "2026-11-06"
-    }
-   ]
-  },
-  "tokyo": {
-   "count": 6,
-   "firstPublished": "2026-11-09",
-   "examples": [
-    {
-     "id": 8353955,
-     "title": "不動産マネージャー（日本） / Real Estate Manager, Japan",
-     "location": "Tokyo, Japan",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8353955",
-     "firstPublished": "2026-12-01"
-    },
-    {
-     "id": 8407495,
-     "title": "建設プロジェクトスペシャリスト（日本）/ Construction Project Specialist, Japan",
-     "location": "Tokyo, Japan",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8407495",
-     "firstPublished": "2026-12-01"
-    },
-    {
-     "id": 8329360,
-     "title": "Operations Rider-Only Readiness Manager, Japan / ライダー オンリー（完全無人運転）運用準備マネージャー（オペレーション部門、日本）",
-     "location": "Tokyo, Japan",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8329360",
-     "firstPublished": "2026-11-16"
-    },
-    {
-     "id": 8383986,
-     "title": "Vehicle Outbound Logistics Manager, APAC / 車両アウトバウンド物流マネージャー（APAC)",
-     "location": "Tokyo, Japan",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8383986",
-     "firstPublished": "2026-11-13"
-    }
-   ]
-  },
-  "detroit": {
-   "count": 5,
-   "firstPublished": "2026-08-05",
-   "examples": [
-    {
-     "id": 8315980,
-     "title": "Industrialization Engineer",
-     "location": "Mountain View, CA, USA; Novi, MI, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8315980",
-     "firstPublished": "2026-10-30"
-    },
-    {
-     "id": 8275507,
-     "title": "Senior SDS Component Homologation Engineer",
-     "location": "Mountain View, CA, USA; Novi, MI,USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8275507",
-     "firstPublished": "2026-10-14"
-    },
-    {
-     "id": 8222061,
-     "title": "Product Quality Engineer, Vehicle Systems",
-     "location": "Mountain View, CA, USA; Novi, MI, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8222061",
-     "firstPublished": "2026-09-22"
-    },
-    {
-     "id": 8110214,
-     "title": "Senior Vehicle Interior Engineer",
-     "location": "Mountain View, CA USA; Novi, MI, USA",
-     "url": "https://careers.withwaymo.com/jobs?gh_jid=8110214",
-     "firstPublished": "2026-08-10"
     }
    ]
   },
@@ -489,6 +455,33 @@
      "location": "Mountain View, CA, US; San Francisco, CA, US; Kirkland, WA, US",
      "url": "https://careers.withwaymo.com/jobs?gh_jid=8075587",
      "firstPublished": "2026-08-03"
+    }
+   ]
+  },
+  "detroit": {
+   "count": 3,
+   "firstPublished": "2026-08-05",
+   "examples": [
+    {
+     "id": 8275507,
+     "title": "Senior SDS Component Homologation Engineer",
+     "location": "Mountain View, CA, USA; Novi, MI,USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8275507",
+     "firstPublished": "2026-10-14"
+    },
+    {
+     "id": 8110214,
+     "title": "Senior Vehicle Interior Engineer",
+     "location": "Mountain View, CA USA; Novi, MI, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8110214",
+     "firstPublished": "2026-08-10"
+    },
+    {
+     "id": 8109523,
+     "title": "Technical Program Manager, Product Security",
+     "location": "Mountain View, CA, USA; San Francisco, CA, USA; Novi, MI, USA",
+     "url": "https://careers.withwaymo.com/jobs?gh_jid=8109523",
+     "firstPublished": "2026-08-05"
     }
    ]
   }
