@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-27",
-  "about": "Hand-checked from company filings, company pages and named news reports, 27 Nov 2026. Company-reported figures are labeled. A dash means the company has not published it.",
+  "checkedAt": "2026-12-21",
+  "about": "Hand-checked from company filings, company pages and named news reports, 21 Dec 2026. Company-reported figures are labeled. A dash means the company has not published it.",
   "categories": [
     {"id": "us", "label": "US robotaxis"},
     {"id": "global", "label": "China & global"},
-    {"id": "platform", "label": "Car-agnostic, software & platforms"}
+    {"id": "platform", "label": "Driver assistance, software & platforms"}
   ],
   "companies": [
     {
@@ -16,7 +16,7 @@
         "status": {"t": "__TESLA_STATUS__", "s": ["tesla-safety"]},
         "markets": {"t": "__TESLA_MARKETS__", "s": ["tesla-safety"]},
         "scale": {"t": "Tesla doesn't publish a Robotaxi fleet count or ride numbers.", "s": []},
-        "hardware": {"t": "Model Y, plus Cybercab (no steering wheel or pedals) in Austin and Dallas", "s": ["teslarati-cybercab"]}
+        "hardware": {"t": "Model Y, plus Cybercab (no steering wheel or pedals) in Austin, Dallas and Miami", "s": ["teslarati-cybercab", "teslarati-cybercab-miami"]}
       },
       "specs": [
         {"k": "Live markets", "v": "__TESLA_LIVE__", "s": ["tesla-safety"]},
@@ -25,6 +25,7 @@
         {"k": "Sensors", "v": "Cameras only", "s": ["reuters-tesla-approach"]}
       ],
       "milestones": [
+        {"date": "2026-12-10", "title": "Cybercab public rides open in Miami", "text": "Miami becomes the third Cybercab city and the first outside Texas. Tesla said all Cybercab rides there are $5 for now, and NBC 6 reported more than 200 Cybercabs in Miami-Dade.", "s": ["nbc6-cybercab-miami", "teslarati-cybercab-miami"]},
         {"date": "2026-11-19", "title": "Cybercab public rides reach Dallas", "text": "The steering-wheel-free Cybercab starts carrying public riders in Dallas, after Austin in September.", "s": ["teslarati-cybercab"]},
         {"date": "2026-11-09", "title": "Robotaxi launches in San Antonio", "text": "Tesla's biggest launch zone yet, about 274 sq mi.", "s": ["tc-tesla-sa"]},
         {"date": "2026-11-02", "title": "Unsupervised rides in Fort Worth", "text": "Fort Worth joins Dallas as a live Robotaxi market.", "s": ["nota-fw"]}
@@ -49,6 +50,7 @@
         {"k": "Sensors", "v": "Lidar, imaging radar, 17 MP cameras, external audio", "s": ["waymo-6th"]}
       ],
       "milestones": [
+        {"date": "2026-12-08", "title": "Five metros expand by 230+ sq mi", "text": "Waymo grows its fully autonomous service areas in Miami, Orlando, Tampa, Dallas and Houston, adding more than 230 square miles in total (company figure).", "s": ["waymo-dec8"]},
         {"date": "2026-11-17", "title": "Freeway rides paused nationwide", "text": "After a California DMV restriction issued 11 Nov, Waymo stopped freeway trips in every market while it evaluates performance. Surface-street service continues.", "s": ["tc-waymo-freeway"]},
         {"date": "2026-11-16", "title": "Mapping Tampa International Airport", "text": "First step toward airport service in Tampa. Waymo cites 4,000+ vehicles and 500,000+ paid trips a week.", "s": ["tbbj-waymo"]},
         {"date": "2026-05-28", "title": "First public riders in the Ojai", "text": "Select riders in SF, Phoenix and LA get free Ojai rides, with Denver, Las Vegas and San Diego next.", "s": ["waymo-ojai"]}
@@ -198,6 +200,32 @@
       "link": {"label": "comma.ai", "u": "https://comma.ai/"}
     },
     {
+      "id": "rivian", "name": "Rivian Autonomy+", "parent": "Rivian (Nasdaq: RIVN)", "cat": ["platform"],
+      "badge": "adas", "badgeLabel": "Supervised driver assist",
+      "blurb": "Rivian's in-house driver assistance for its own R1 and R2. Universal Hands-Free already covers marked roads, and Point to Point, its supervised answer to Tesla FSD, started reaching invited owners on 16 Dec 2026. A driverless D2 robotaxi for Uber is planned for 2028.",
+      "rows": {
+        "approach": {"t": "Supervised (Level 2) driver assistance from an end-to-end Large Driving Model. Cameras + radar, no lidar needed for Point to Point", "s": ["rivian-ai-day-2026", "rivian-p2p-faq"]},
+        "status": {"t": "Universal Hands-Free available with Autonomy+. Point to Point rolling out to invited Autonomy Early Access Program owners since 16 Dec 2026, full rollout expected by mid 2027.", "s": ["rivian-p2p-faq", "rivian-r2-roadmap"]},
+        "markets": {"t": "Universal Hands-Free: US and Canada. Point to Point early access starts with owners in California and Florida. US and Canada launch planned together for mid 2027.", "s": ["rivian-eap", "rivian-p2p-faq"]},
+        "scale": {"t": "Rivian says tens of thousands of R1 (model year 2025 or later) and R2 vehicles already on the road are capable of Point to Point.", "s": ["rivian-p2p-faq"]},
+        "hardware": {"t": "Gen 2 R1 and R2: 11 cameras, 5 radars, driver-facing camera. Lidar and the RAP1-based Gen 3 Autonomy Computer are planned for future R2 models.", "s": ["rivian-platform", "rivian-ai-day-2025"]}
+      },
+      "specs": [
+        {"k": "Autonomy+ price", "v": "$49.99/month or $2,500 one-time (company)", "s": ["rivian-r2-roadmap"]},
+        {"k": "Hands-free roads", "v": "3.5 million miles in US and Canada (company)", "s": ["rivian-r2-roadmap"]},
+        {"k": "Point to Point", "v": "Early access since 16 Dec 2026, full rollout by mid 2027", "s": ["rivian-p2p-faq"]},
+        {"k": "Sensors", "v": "11 cameras, 5 radars, 12 ultrasonic, driver-facing camera", "s": ["rivian-platform"]},
+        {"k": "Eligible vehicles", "v": "R2 and R1 model year 2025 or later", "s": ["rivian-p2p-faq"]},
+        {"k": "Robotaxi plan", "v": "D2 with Uber, planned for 2028 (company)", "s": ["rivian-ai-day-2026"]}
+      ],
+      "milestones": [
+        {"date": "2026-12-16", "title": "Point to Point starts reaching early access owners", "text": "Rivian begins rolling out Point to Point, supervised hands-free driving from address to address on city streets, back roads and highways, to invited Autonomy Early Access Program participants. It expects a full rollout by mid 2027.", "s": ["rivian-p2p-faq"]},
+        {"date": "2026-12-09", "title": "Autonomy & AI Day: Point to Point, D2 robotaxi with Uber", "text": "Rivian says Point to Point early access opens the following week, unveils D2, its first driverless rideshare vehicle, planned to launch exclusively on Uber in 2028, and shows the STAR card, which uses its RAP1 chip for AI simulation.", "s": ["rivian-ai-day-2026"]},
+        {"date": "2025-12-11", "title": "First Autonomy & AI Day: RAP1 chip, lidar plans, Autonomy+ pricing", "text": "Rivian unveils its RAP1 custom chip and Gen 3 Autonomy Computer (1,600 sparse INT8 TOPS, company figure), says lidar will come to future R2 models, and prices Autonomy+ at $2,500 one-time or $49.99 a month.", "s": ["rivian-ai-day-2025"]}
+      ],
+      "link": {"label": "rivian.com/autonomy", "u": "https://rivian.com/autonomy"}
+    },
+    {
       "id": "wayve", "name": "Wayve", "parent": "Independent (UK)", "cat": ["platform"],
       "badge": "pilot", "badgeLabel": "Pilot / testing",
       "blurb": "London's embodied-AI bet. A mapless, hardware-agnostic AI Driver that automakers and Uber can drop into different cars.",
@@ -279,6 +307,15 @@
     "uber-wayve": {"p": "Uber press release, 3 Sep 2026", "u": "https://investor.uber.com/news-events/news/press-release-details/2026/Wayve-and-Uber-Launch-First-Ever-Autonomous-Rides-in-the-UK-2026-VoFQI1WbQi/default.aspx"},
     "wayve-nissan": {"p": "Wayve press, Nissan agreement (10 Dec 2025)", "u": "https://wayve.ai/press/nissan-wayve-sign-definitive-agreements/"},
     "mbly-q3": {"p": "Mobileye Q3 2026 results, 29 Oct 2026 (SEC)", "u": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926119830/tm2628197d1_ex99-1.htm"},
-    "reuters-moia": {"p": "Reuters, 24 Sep 2026", "u": "https://www.reuters.com/business/moia-america-beep-begin-passenger-rides-orlando-2026-09-24/"}
+    "reuters-moia": {"p": "Reuters, 24 Sep 2026", "u": "https://www.reuters.com/business/moia-america-beep-begin-passenger-rides-orlando-2026-09-24/"},
+    "nbc6-cybercab-miami": {"p": "NBC 6 South Florida, 10 Dec 2026", "u": "https://www.nbcmiami.com/news/local/tesla-launches-cybercab-service-in-miami-with-5-rides/3899184/"},
+    "teslarati-cybercab-miami": {"p": "Teslarati, Dec 2026", "u": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/"},
+    "waymo-dec8": {"p": "Waymo blog, 8 Dec 2026", "u": "https://waymo.com/blog/shorts/holidays-expansion-26/"},
+    "rivian-ai-day-2026": {"p": "Rivian Autonomy & AI Day 2026 recap, 9 Dec 2026", "u": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026"},
+    "rivian-p2p-faq": {"p": "Rivian, Point to Point FAQ, 16 Dec 2026", "u": "https://rivian.com/stories/point-to-point-questions-answered"},
+    "rivian-eap": {"p": "Rivian Support, Autonomy Early Access Program", "u": "https://rivian.com/support/article/autonomy-early-access-program"},
+    "rivian-r2-roadmap": {"p": "Rivian, R2 Autonomy+ Roadmap, 14 Aug 2026", "u": "https://rivian.com/stories/r2-autonomy-roadmap-software"},
+    "rivian-platform": {"p": "Rivian Support, Rivian Autonomy Platform", "u": "https://rivian.com/support/article/what-is-the-rivian-autonomy-platform"},
+    "rivian-ai-day-2025": {"p": "Rivian Autonomy & AI Day 2025 recap, 11 Dec 2025", "u": "https://rivian.com/stories/rivian-autonomy-ai-day-2025"}
   }
 }

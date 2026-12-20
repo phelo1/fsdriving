@@ -47,6 +47,7 @@ ${topHeader('competitors')}
 <div class="ctabs" role="tablist" aria-label="Filter by category">${tabs.map(([id, l], i) => `<button role="tab" data-f="${id}" aria-selected="${i === 0}">${esc(l)}</button>`).join('')}</div>
 <section class="csec" aria-labelledby="ctab-h"><h2 id="ctab-h" class="ch2">Side by side</h2>
 <p class="cnote">Tesla stays pinned as the benchmark. Tap &#8599; for the source behind any cell.</p>
+<p class="cswipe" aria-hidden="true">Swipe the table sideways to see every column &#8594;</p>
 <div class="ctwrap" tabindex="0" aria-label="Comparison table, scrolls sideways"><table class="ctable"><thead><tr><th scope="col">Company</th>${cols.map(([, l]) => `<th scope="col">${l}</th>`).join('')}<th scope="col">Latest verified milestone</th></tr></thead>
 <tbody>${rows}</tbody></table></div></section>
 <section class="csec" aria-labelledby="ccards-h"><h2 id="ccards-h" class="ch2">Up close</h2>
@@ -55,8 +56,18 @@ ${topHeader('competitors')}
 </main>
 ${footerHtml}
 <script>(()=>{const tabs=[...document.querySelectorAll('.ctabs button')],items=[...document.querySelectorAll('[data-cat]')];
-function go(f){tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.f===f));items.forEach(el=>{const c=el.dataset.cat.split(' ');el.hidden=!(f==='all'||c.includes('all')||c.includes(f))});
-history.replaceState(null,'',f==='all'?location.pathname:'#'+f)}
-tabs.forEach(b=>b.onclick=()=>go(b.dataset.f));const h=location.hash.slice(1);if(tabs.some(b=>b.dataset.f===h))go(h);})();</script>
+const isTab=h=>tabs.some(b=>b.dataset.f===h);
+function go(f,push){tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.f===f));items.forEach(el=>{const c=el.dataset.cat.split(' ');el.hidden=!(f==='all'||c.includes('all')||c.includes(f))});
+const h=location.hash.slice(1);if(push&&h!==f&&!(f==='all'&&h===''))history.pushState(null,'',f==='all'?location.pathname+location.search:'#'+f)}
+function scrollToCard(id){const el=document.getElementById(id);if(!el)return;const hdr=document.querySelector('header'),tb=document.querySelector('.ctabs');
+const off=(hdr?hdr.getBoundingClientRect().height:0)+(tb?tb.getBoundingClientRect().height:0)+14;
+window.scrollTo({top:Math.max(0,el.getBoundingClientRect().top+scrollY-off),behavior:'instant'})}
+function fromHash(first){const h=location.hash.slice(1);
+if(isTab(h))go(h,false);else if(h.startsWith('c-')&&document.getElementById(h)){go('all',false);scrollToCard(h)}else if(first)go('all',false);else if(h==='')go('all',false)}
+tabs.forEach(b=>b.onclick=()=>go(b.dataset.f,true));
+document.addEventListener('click',e=>{const a=e.target.closest('a.cname');if(!a)return;const id=a.getAttribute('href').slice(1);
+if(location.hash!=='#'+id)history.pushState(null,'','#'+id);go('all',false);scrollToCard(id);e.preventDefault()});
+addEventListener('hashchange',()=>fromHash(false));addEventListener('popstate',()=>fromHash(false));
+fromHash(true);addEventListener('load',()=>{const h=location.hash.slice(1);if(h.startsWith('c-'))scrollToCard(h)});})();</script>
 </body></html>`;
 }

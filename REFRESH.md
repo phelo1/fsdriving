@@ -335,7 +335,11 @@ errors; writes shots/{desktop,mobile}-map-*.png). Deep links: `/#place=<id>` (e.
   live markets, coming-soon list and open-role counts are filled in at build time from launches.json + jobs.json
   (`__TESLA_*__` placeholders). Page builder: `tools/competitors_page.mjs`, styles in the "/competitors" CSS block.
 - Covered: Tesla (benchmark), Waymo, Zoox, May Mobility, Baidu Apollo Go, WeRide, Pony.ai, comma.ai (featured,
-  aftermarket), Wayve, Mobileye. Tabs: All / US robotaxis / China & global / Car-agnostic, software & platforms.
+  aftermarket), Rivian Autonomy+ (added 21 Dec 2026), Wayve, Mobileye. Tabs: All / US robotaxis / China & global /
+  Driver assistance, software & platforms (renamed from Car-agnostic, software & platforms on 21 Dec 2026).
+- Fixes 21 Dec 2026: company-name links in the table now land the card below the sticky header and tabs; tab and card
+  hashes are handled on hashchange/popstate (so #platform etc. work without a reload, and Back steps through filters);
+  a swipe hint shows above the table on screens up to 1100px wide.
 - Rules: never invent numbers; label company-reported figures; use "-" when unpublished; update `checkedAt` and the
   milestone lists when re-checking (newest first is automatic). No em dashes.
 - Routing: tools/pack.mjs serves `/x` and `/x/` from `dist/x/index.html` with 200 (no redirect).
