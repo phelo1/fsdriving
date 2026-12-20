@@ -981,6 +981,46 @@
     "VA": 2,
     "WA": 2
    }
+  },
+  {
+   "date": "2026-12-20",
+   "checkedAt": "2026-12-20T08:51:54+03:00",
+   "supervisor": 51,
+   "all": 118,
+   "supervisorCities": 47,
+   "allCities": 54,
+   "byState": {
+    "AZ": 1,
+    "CA": 3,
+    "FL": 16,
+    "GA": 2,
+    "LA": 1,
+    "MA": 1,
+    "NC": 2,
+    "NV": 2,
+    "SC": 1,
+    "TN": 3,
+    "TX": 16,
+    "VA": 2,
+    "WA": 1
+   },
+   "byStateAll": {
+    "AZ": 3,
+    "CA": 9,
+    "FL": 34,
+    "GA": 2,
+    "LA": 1,
+    "MA": 2,
+    "MI": 1,
+    "NC": 3,
+    "NV": 4,
+    "PA": 2,
+    "SC": 1,
+    "TN": 4,
+    "TX": 48,
+    "VA": 2,
+    "WA": 2
+   }
   }
  ]
 }
