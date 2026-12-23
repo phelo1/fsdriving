@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-20T05:56:08Z",
+ "checkedAt": "2026-12-23T12:45:36Z",
  "about": "Automated vehicles registered to each operator on the Texas DMV automated motor vehicle list. Registered, not necessarily on the road at the same time.",
  "sources": {
   "txdmv": {
@@ -24,18 +24,18 @@
  "operators": {
   "tesla": {
    "txdmvModels": {
-    "Cybercab": 1712,
+    "Cybercab": 2128,
     "Model Y": 734
    },
-   "txdmvModelsAt": "2026-12-20T05:56:08Z",
+   "txdmvModelsAt": "2026-12-23T12:45:36Z",
    "cybercabVin": {
-    "highestSerial": 6278,
+    "highestSerial": 6719,
     "lowestSerial": 1291,
-    "registeredCount": 1712,
-    "registrationRatePct": 27.3,
+    "registeredCount": 2128,
+    "registrationRatePct": 31.7,
     "modelYears": {
      "2026": 573,
-     "2027": 1139
+     "2027": 1555
     },
     "bucketSize": 500,
     "buckets": [
@@ -131,17 +131,25 @@
       "label": "#5,501 to #6,000",
       "start": 5501,
       "end": 6000,
-      "registered": 249,
+      "registered": 331,
       "batchSize": 500,
-      "pct": 49.8
+      "pct": 66.2
      },
      {
-      "label": "#6,001 to #6,278",
+      "label": "#6,001 to #6,500",
       "start": 6001,
-      "end": 6278,
-      "registered": 177,
-      "batchSize": 278,
-      "pct": 63.7
+      "end": 6500,
+      "registered": 414,
+      "batchSize": 500,
+      "pct": 82.8
+     },
+     {
+      "label": "#6,501 to #6,719",
+      "start": 6501,
+      "end": 6719,
+      "registered": 97,
+      "batchSize": 219,
+      "pct": 44.3
      }
     ],
     "history": [
@@ -370,10 +378,17 @@
       "src": "tracker"
      },
      {
-      "t": "2026-12-20T05:56:08Z",
-      "highestSerial": 6278,
-      "registeredCount": 1712,
-      "registrationRatePct": 27.3,
+      "t": "2026-12-23T12:09:41.844Z",
+      "highestSerial": 6719,
+      "registeredCount": 2128,
+      "registrationRatePct": 31.7,
+      "src": "tracker"
+     },
+     {
+      "t": "2026-12-23T12:45:36Z",
+      "highestSerial": 6719,
+      "registeredCount": 2128,
+      "registrationRatePct": 31.7,
       "src": "txdmv"
      }
     ],
@@ -424,12 +439,12 @@
    "name": "Tesla Robotaxi, LLC",
    "av": "AV8313426653583",
    "grantedAt": "2026-05-14T20:25:27.417266+00:00",
-   "txdmvTotal": 2446,
-   "txdmvAt": "2026-12-20T05:56:08Z",
-   "trackerTotal": 2446,
-   "trackerCheckedAt": "2026-12-20T05:55:42.447Z",
+   "txdmvTotal": 2862,
+   "txdmvAt": "2026-12-23T12:45:36Z",
+   "trackerTotal": 2862,
+   "trackerCheckedAt": "2026-12-23T12:45:10.089Z",
    "models": {
-    "Cybercab": 1712,
+    "Cybercab": 2128,
     "Model Y": 734
    },
    "series": [
@@ -664,8 +679,13 @@
      "src": "tracker"
     },
     {
-     "t": "2026-12-20T05:56:08Z",
-     "n": 2446,
+     "t": "2026-12-23T12:09:41.844Z",
+     "n": 2862,
+     "src": "tracker"
+    },
+    {
+     "t": "2026-12-23T12:45:36Z",
+     "n": 2862,
      "src": "txdmv"
     }
    ],
@@ -675,13 +695,13 @@
    "name": "Waymo LLC",
    "av": "AV8712526941758",
    "grantedAt": "2026-05-05T21:48:01.185924+00:00",
-   "txdmvTotal": 1608,
-   "txdmvAt": "2026-12-20T05:56:08Z",
-   "trackerTotal": 1608,
-   "trackerCheckedAt": "2026-12-20T05:55:42.447Z",
+   "txdmvTotal": 1612,
+   "txdmvAt": "2026-12-23T12:45:36Z",
+   "trackerTotal": 1612,
+   "trackerCheckedAt": "2026-12-23T12:45:39.256Z",
    "models": {
-    "I-PACE": 934,
-    "RT": 674
+    "RT": 677,
+    "I-PACE": 935
    },
    "series": [
     {
@@ -885,8 +905,13 @@
      "src": "tracker"
     },
     {
-     "t": "2026-12-20T05:56:08Z",
-     "n": 1608,
+     "t": "2026-12-20T19:54:41.162Z",
+     "n": 1612,
+     "src": "tracker"
+    },
+    {
+     "t": "2026-12-23T12:45:36Z",
+     "n": 1612,
      "src": "txdmv"
     }
    ],

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-23",
   "about": "Hand-checked Tesla FSD, Robotaxi and Cybercab news. Every item links to its source. Status labels: Confirmed (happened, on the record), Pending (scheduled or officially planned, not done), Rumour (reported or hoped for, not confirmed), Debunked (claim shown false by the sources), Under review (disputed or under investigation).",
   "lead": {
     "id": "eu-tcmv-dec15",
@@ -60,6 +60,40 @@
     ]
   },
   "items": [
+    {
+      "id": "tesla-txdmv-2862-dec2026",
+      "kind": "confirmed",
+      "status": "Confirmed",
+      "date": "2026-12-23",
+      "title": "Tesla registers a record 416 Cybercabs in Texas, taking the Robotaxi list to 2,862",
+      "summary": "Texas DMV's public automated motor vehicle registry (official government registry) for Tesla Robotaxi, LLC shows 2,862 registered vehicles as of our 23 Dec 2026 check: 2,128 Cybercabs and 734 Model Ys. That is 416 more than the 2,446 total (1,712 Cybercabs and 734 Model Ys) recorded on 18 Dec 2026 and confirmed on our 20 Dec check, and every one of the 416 added vehicles is a Cybercab. Derived from the Texas DMV VIN list: Cybercabs now make up 74.4% of Tesla's Texas list (up 17.0% in this update), and the highest registered Cybercab VIN serial reached 6,719 (5YJAJEEU0VA006719, up from 6,278 on 18 Dec; 31.7% registration rate against the highest serial). Texas AV Tracker, which snapshots the same DMV registry, first logged the 2,862 count at 12:09 UTC (16:09 Dubai) on 23 Dec 2026. Comparing its snapshots, +416 is the biggest single Cybercab jump on record, passing the previous 337 record on 12 Dec 2026 (derived). Direct Texas DMV checks on 23 Dec also show Waymo LLC at 1,612 registered vehicles (935 Jaguar I-PACE and 677 Zeekr RT, putting Tesla ahead by 1,250 on the Texas roster, derived) and Zoox, Inc. at 173 (127 Zoox robotaxis and 46 Toyota Highlanders). @Tslachan on X flagged the same figures in a chart posted at 12:11 UTC on 23 Dec 2026. These are statewide DMV registrations, including vehicles that may be parked, charging or not yet in service, not a count of cars giving rides.",
+      "sources": [
+        {
+          "label": "Texas DMV, Tesla Robotaxi LLC automated vehicle list",
+          "url": "https://txmccs.txdmv.gov/automated-vehicles/operators/AV8313426653583",
+          "primary": true
+        },
+        {
+          "label": "Texas DMV, Waymo LLC automated vehicle list",
+          "url": "https://txmccs.txdmv.gov/automated-vehicles/operators/AV8712526941758",
+          "primary": true
+        },
+        {
+          "label": "Texas DMV, Zoox, Inc. automated vehicle list",
+          "url": "https://txmccs.txdmv.gov/automated-vehicles/operators/AV1112826519229",
+          "primary": true
+        },
+        {
+          "label": "Texas AV Tracker (TxDMV snapshots)",
+          "url": "https://texasavtracker.com/tesla"
+        },
+        {
+          "label": "@Tslachan on X (tip/chart reporting the same counts)",
+          "url": "https://x.com/Tslachan/status/2135709840840524158"
+        }
+      ],
+      "link": "/#fleet"
+    },
     {
       "id": "tesla-txdmv-2295-dec2026",
       "kind": "confirmed",
